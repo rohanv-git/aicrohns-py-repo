@@ -370,7 +370,7 @@ else:
                     pval = res_df.iloc[i]['NOM p-val']
                     fdr = res_df.iloc[i]['FDR q-val']
                     leading_edge = res_df.iloc[i].get('Lead_genes', '')
-                    pathway_name = res_df.iloc[i].get('Term', f"Pathway_{i}")
+                    pathway_name = res_df.iloc[i].get('Term')
                     
                     # Extract pathway source (KEGG, Hallmark, Reactome)
                     if '_' in str(pathway_name):
@@ -380,7 +380,7 @@ else:
                     
                     gsea_results_list.append({
                         'cell_type': celltype,
-                        'pathway': i,
+                        'pathway': pathway_name,
                         'pathway_name': pathway_name,
                         'pathway_source': pathway_source,
                         'nes': nes,
@@ -390,8 +390,8 @@ else:
                     })
                     
                     # Store in pathway lookup
-                    if i not in pathway_lookup:
-                        pathway_lookup[i] = {
+                    if pathway_name not in pathway_lookup:
+                        pathway_lookup[pathway_name] = {
                             'name': pathway_name,
                             'source': pathway_source,
                             'genes': gene_sets_dict.get(pathway_name, [])

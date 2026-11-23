@@ -1,0 +1,76 @@
+==============================================================================
+Small intestine: /Users/rvellamcheti/Documents/AI Project - Python/checkpoints/P2_gsea_results.pkl
+==============================================================================
+  rows=103,088  cell_types=68  int IDs=1516  unique pathway_names=1516
+
+  (1) Integer IDs mapping to >1 pathway_name: 1516 / 1516 (100.0%)
+      distinct names per ID: min=37 median=66 max=68
+      Reverse: pathway_names with >1 integer ID: 1516 / 1516 (100.0%)
+
+  (2) Example conflicts (first 5 IDs):
+      ID 0: 37 different pathways
+          Hallmark_Epithelial Mesenchymal Transition  <- SIP syncytium fibroblast
+          Hallmark_TNF-alpha Signaling via NF-kB  <- Monocyte-HSP-hi, Neutrophils
+          KEGG_Autoimmune thyroid disease  <- Trophocyte
+      ID 1: 46 different pathways
+          Hallmark_Inflammatory Response  <- Monocyte-HSP-hi
+          Hallmark_Interferon Gamma Response  <- Monocyte-FPR1-hi
+          KEGG_Allograft rejection  <- Trophocyte
+      ID 2: 45 different pathways
+          Hallmark_Inflammatory Response  <- Neutrophils
+          KEGG_Autoimmune thyroid disease  <- Myofibroblasts, SIP syncytium fibroblast (+1 more)
+          KEGG_Bile secretion  <- Enterocytes-MT-hi
+      ID 3: 49 different pathways
+          Hallmark_Epithelial Mesenchymal Transition  <- Myofibroblasts
+          Hallmark_Myc Targets V1  <- Stem-like cells-OLFM4-hi
+          Hallmark_Myogenesis  <- Contractile pericytes
+      ID 4: 42 different pathways
+          KEGG_Allograft rejection  <- Trophocyte-TGFBI hi
+          KEGG_Cardiac muscle contraction  <- Goblet cells-DEF-hi, Stem-like cells-OLFM4-hi
+          KEGG_Coronavirus disease  <- Plasma cells-IgG
+
+  (3) Sort order of saved rows, per cell type (68 cell types):
+      FDR ascending     : 0/68 cell types
+      NES descending    : 0/68 cell types
+      |NES| descending  : 68/68 cell types
+      NES ascending     : 0/68 cell types
+      FDR descending    : 0/68 cell types
+
+==============================================================================
+Colon: /Users/rvellamcheti/Documents/AI Project - Python/checkpoints/colon/P2_gsea_results.pkl
+==============================================================================
+  rows=92,476  cell_types=61  int IDs=1516  unique pathway_names=1516
+
+  (1) Integer IDs mapping to >1 pathway_name: 1516 / 1516 (100.0%)
+      distinct names per ID: min=35 median=60 max=61
+      Reverse: pathway_names with >1 integer ID: 1516 / 1516 (100.0%)
+
+  (2) Example conflicts (first 5 IDs):
+      ID 0: 36 different pathways
+          Hallmark_Allograft Rejection  <- CXCR6-hi CD4 T cells
+          Hallmark_Epithelial Mesenchymal Transition  <- Enteric glia, Inflammatory fibroblasts (+4 more)
+          Hallmark_Inflammatory Response  <- NAMPThi-Neutrophils
+      ID 1: 43 different pathways
+          Hallmark_Epithelial Mesenchymal Transition  <- Collagen-hi tissue fibroblast, Myofibroblasts
+          Hallmark_Inflammatory Response  <- Neutrophils
+          Hallmark_TNF-alpha Signaling via NF-kB  <- Monocyte, NAMPThi-Neutrophils
+      ID 2: 44 different pathways
+          Hallmark_Oxidative Phosphorylation  <- Lymphatic endothelium
+          Hallmark_TNF-alpha Signaling via NF-kB  <- Neutrophils
+          KEGG_Allograft rejection  <- Enteric glia
+      ID 3: 43 different pathways
+          Hallmark_Inflammatory Response  <- Monocyte
+          Hallmark_Myogenesis  <- Contractile pericytes
+          KEGG_Allograft rejection  <- Tissue macrophage, Tissue macrophage-KRT-hi
+      ID 4: 42 different pathways
+          Hallmark_Coagulation  <- Telocyte
+          Hallmark_TNF-alpha Signaling via NF-kB  <- Monocyte-IL1B-hi
+          KEGG_Coronavirus disease  <- ILCs
+
+  (3) Sort order of saved rows, per cell type (61 cell types):
+      FDR ascending     : 0/61 cell types
+      NES descending    : 0/61 cell types
+      |NES| descending  : 61/61 cell types
+      NES ascending     : 0/61 cell types
+      FDR descending    : 0/61 cell types
+

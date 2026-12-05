@@ -333,15 +333,15 @@ filtered_pathway_lookup = {
 
 # Try to load full pathway database for richer metadata
 try:
-    with open(CHECKPOINT_DIR / 'P2_pathway_database.pkl', 'rb') as f:
+    with open(CHECKPOINT_DIR / 'P2_gsea_results_pathway_lookup.pkl', 'rb') as f:
         full_pathway_db = pickle.load(f)
     filtered_pathway_lookup = {
         pathway: full_pathway_db.get(pathway, {'name': pathway})
         for pathway in significant_pathways
     }
-    print(f"      Loaded pathway metadata from P2_pathway_database.pkl")
+    print(f"      Loaded pathway metadata from P2_gsea_results_pathway_lookup.pkl")
 except FileNotFoundError:
-    print(f"      Using minimal pathway lookup (only names)")
+    raise FileNotFoundError("Missing file, run SI_GSEA.py")
 
 # Verification checks
 assert len(filtered_pathway_lookup) == len(significant_pathways), \

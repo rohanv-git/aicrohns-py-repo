@@ -1,0 +1,77 @@
+label,in_annotation2v2,in_old_annotation
+Activated T cells,False,True
+Arterial endothelium,True,False
+B cells,True,True
+CCR7hi CD4 T cells,True,False
+CD4 T cells,True,False
+CD63+CD81+ macrophage,True,False
+CD69+ CD4 T cells,True,False
+CD8 intraepithelial cells,True,False
+CXCR6-hi CD4 T cells,True,False
+Collagen-hi tissue fibroblast,True,False
+Colonocytes-CAECAM-hi,True,True
+Colonocytes-LGALS4-hi,True,True
+Contractile pericytes,True,False
+Cycling B cells,True,True
+Cycling T cells,True,True
+Cycling endothelium,True,False
+Cycling myeloid,True,False
+Dendritic cell - CCR7-hi,True,False
+Dendritic cell - cDC1,True,False
+Dendritic cell - cDC2,True,False
+Endothelial cells,False,True
+Enteric glia,True,False
+Enterocyte-ANPEP-hi,True,True
+Enterocyte-FABP-hi,True,True
+Enterocyte-mito-hi,True,True
+Enterocytes-COX-hi,True,True
+Enterocytes-FTL-hi,True,True
+Enterocytes-FTL-hi2,True,True
+Enterocytes-MT-hi,True,True
+Enteroendocrine cells,True,True
+Fibroblasts-C1R-hi,False,True
+Fibroblasts-COL-hi,False,True
+Follicular helper T cells,True,False
+GZMB-hi B cell,True,False
+GZMK-hi CD8 T cells,True,False
+Goblet cells,True,True
+Goblet cells-DEF-hi,True,True
+ILCs,True,False
+Inflammatory fibroblasts,True,False
+Intraepithelial Tgd,True,False
+LP-associated NK-Tgd,True,False
+Lymphatic endothelium,True,True
+Lyve1 macrophage,True,False
+M2-like macrophage,True,False
+M2-like macrophage-A2M-hi,True,False
+Mast cells,True,True
+Mito-hi endothelium,True,False
+Monocyte,True,False
+Monocyte-CCL3-4-hi,True,False
+Monocyte-FPR1-hi,True,False
+Monocyte-HSP-hi,True,False
+Monocyte-IL1B-hi,True,False
+Myeloid cells,False,True
+Myofibroblasts,True,False
+NAMPThi-Neutrophils,True,False
+Neutrophils,True,True
+PLGC2-hi T cells,True,False
+Paneth cells,True,True
+Pericyte,False,True
+Pericytes,True,False
+Plasma cells-IgA,True,True
+Plasma cells-IgG,True,True
+Regulatory T cells,True,False
+Ribo-hi subset,True,True
+SIP syncytium fibroblast,True,False
+Stem-like cells-OLFM4-hi,True,True
+T cells-AREG-hi,False,True
+T cells-IL7R-hi,False,True
+Telocyte,True,False
+Tissue fibroblast,True,False
+Tissue macrophage,True,False
+Tissue macrophage-KRT-hi,True,False
+Trophocyte,True,False
+Trophocyte-TGFBI hi,True,False
+Tuft cells,True,True
+Venous endothelium,True,False

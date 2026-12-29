@@ -1,0 +1,28 @@
+donor_id,seed,fold,disease,procedure,y,n_cells
+100397,43,6,Crohn's disease,resection,1,10309
+100629,43,4,Crohn's disease,resection,1,8396
+103292,43,4,Crohn's disease,biopsy,1,2089
+105387,43,8,Crohn's disease,resection,1,13602
+105446,43,6,Crohn's disease,biopsy,1,1097
+105569,43,5,Crohn's disease,resection,1,10279
+110201,43,3,Crohn's disease,resection,1,12056
+1107081,43,4,normal,biopsy,0,2345
+110748,43,3,Crohn's disease,resection,1,33550
+110763,43,0,normal,resection,0,6186
+1108107,43,8,normal,biopsy,0,3583
+1108108,43,5,normal,biopsy,0,8432
+1108121,43,6,normal,biopsy,0,4798
+1108152,43,3,normal,biopsy,0,742
+1108156,43,2,normal,biopsy,0,13823
+111891,43,7,normal,resection,0,4948
+112584,43,1,Crohn's disease,resection,1,21236
+115284,43,7,Crohn's disease,resection,1,7213
+117351,43,1,Crohn's disease,resection,1,25675
+123696,43,1,normal,resection,0,10251
+127643,43,8,Crohn's disease,biopsy,1,9309
+143371,43,5,Crohn's disease,resection,1,10505
+144119,43,2,Crohn's disease,resection,1,23055
+161862,43,0,Crohn's disease,biopsy,1,3744
+178961,43,7,Crohn's disease,biopsy,1,7035
+182097,43,0,Crohn's disease,biopsy,1,8298
+197414,43,2,Crohn's disease,biopsy,1,14126

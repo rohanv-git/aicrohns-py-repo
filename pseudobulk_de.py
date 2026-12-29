@@ -162,10 +162,37 @@ def _fragility(meta, rec):
     )
 
 
+def celltype_pseudobulk(counts, obs, cell_type, *, covariates=(), donor_col="donor_id",
+                        celltype_col="annotation2v2"):
+    """Sum raw counts per donor for one cell type (no labels used, no filtering).
+
+    Returns (summed donors x genes, meta_df, n_cells per donor), or None if no cells.
+    """
+    ct_mask = (obs[celltype_col].astype(str) == cell_type).values
+    if not ct_mask.any():
+        return None
+    meta_cols = list(dict.fromkeys([DISEASE_COL, PROCEDURE_COL, *covariates]))
+    return _pseudobulk(counts[ct_mask], obs.loc[ct_mask], donor_col, meta_cols)
+
+
 def run_celltype_de(counts, obs, cell_type, *, min_donors, covariates=(),
                     donor_col="donor_id", celltype_col="annotation2v2",
                     gene_names=None, n_cpus=4):
     """Fit one cell type. Returns (results_df or None, record dict)."""
+    pb = celltype_pseudobulk(counts, obs, cell_type, covariates=covariates,
+                             donor_col=donor_col, celltype_col=celltype_col)
+    return fit_celltype_pseudobulk(pb, cell_type, min_donors=min_donors,
+                                   covariates=covariates, gene_names=gene_names, n_cpus=n_cpus)
+
+
+def fit_celltype_pseudobulk(pb, cell_type, *, min_donors, covariates=(),
+                            gene_names=None, n_cpus=4):
+    """Fit one cell type from its per-donor pseudobulk (output of celltype_pseudobulk,
+    possibly subset to some donors). Returns (results_df or None, record dict).
+
+    rec["donors_used"] lists the donors that entered the model (cross-validation
+    leak checks rely on it).
+    """
     from pydeseq2.dds import DeseqDataSet
     from pydeseq2.ds import DeseqStats
     from pydeseq2.default_inference import DefaultInference
@@ -173,23 +200,22 @@ def run_celltype_de(counts, obs, cell_type, *, min_donors, covariates=(),
     design = "~ " + " + ".join(list(covariates) + ["disease"])
     rec = {"cell_type": cell_type, "design": design, "min_donors_per_group": min_donors}
 
-    ct_mask = (obs[celltype_col].astype(str) == cell_type).values
-    ct_obs = obs.loc[ct_mask]
-    rec["n_cells"] = int(ct_mask.sum())
-    by_group = ct_obs.groupby(DISEASE_COL, observed=True)[donor_col].nunique()
-    rec["n_donors_CD_any"] = int(by_group.get(CD_LABEL, 0))
-    rec["n_donors_normal_any"] = int(by_group.get(NORMAL_LABEL, 0))
-
     def done(status, reason, res=None):
         rec["status"], rec["reason"] = status, reason
         (log.info if status == "kept" else log.warning)("%-30s %s: %s", cell_type, status, reason)
         return res, rec
 
-    if rec["n_cells"] == 0:
+    if pb is None or int(pb[2].sum()) == 0:
+        rec["n_cells"] = 0
+        rec["n_donors_CD_any"] = rec["n_donors_normal_any"] = 0
+        rec["donors_used"] = ""
         return done("dropped", "no cells")
 
-    meta_cols = list(dict.fromkeys([DISEASE_COL, PROCEDURE_COL, *covariates]))
-    summed, meta, n_cells = _pseudobulk(counts[ct_mask], ct_obs, donor_col, meta_cols)
+    summed, meta, n_cells = pb
+    rec["n_cells"] = int(n_cells.sum())
+    rec["n_donors_CD_any"] = int((meta[DISEASE_COL] == CD_LABEL).sum())
+    rec["n_donors_normal_any"] = int((meta[DISEASE_COL] == NORMAL_LABEL).sum())
+
     small = n_cells < MIN_CELLS
     rec["n_donor_groups_lt_min_cells"] = int(small.sum())
     rec["dropped_donors_lt_min_cells"] = ";".join(n_cells.index[small])
@@ -200,6 +226,7 @@ def run_celltype_de(counts, obs, cell_type, *, min_donors, covariates=(),
     n_cd = int((meta["disease"] == "CD").sum())
     n_nm = int((meta["disease"] == "normal").sum())
     rec["n_donors_CD"], rec["n_donors_normal"] = n_cd, n_nm
+    rec["donors_used"] = ";".join(map(str, meta.index))
     rec["median_cells_per_donor"] = float(n_cells.median()) if len(n_cells) else 0.0
     _fragility(meta, rec)
 

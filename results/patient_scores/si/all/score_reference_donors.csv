@@ -1,0 +1,642 @@
+donor_id,design_used,fallback_reason,n_normal_used,n_normal_biopsy_used,n_normal_resection_used,residual_df,not_scored_reason,cell_type
+100397,~ disease + procedure,,4,1,3,16,,Arterial endothelium
+100629,~ disease + procedure,,4,1,3,16,,Arterial endothelium
+105387,~ disease + procedure,,4,1,3,16,,Arterial endothelium
+105446,~ disease + procedure,,4,1,3,16,,Arterial endothelium
+105569,~ disease + procedure,,4,1,3,16,,Arterial endothelium
+110748,~ disease + procedure,,4,1,3,16,,Arterial endothelium
+110763,~ disease + procedure,,3,1,2,16,,Arterial endothelium
+1108121,~ disease + procedure,,3,0,3,16,,Arterial endothelium
+111891,~ disease + procedure,,3,1,2,16,,Arterial endothelium
+112584,~ disease + procedure,,4,1,3,16,,Arterial endothelium
+115284,~ disease + procedure,,4,1,3,16,,Arterial endothelium
+117351,~ disease + procedure,,4,1,3,16,,Arterial endothelium
+123696,~ disease + procedure,,3,1,2,16,,Arterial endothelium
+127643,~ disease + procedure,,4,1,3,16,,Arterial endothelium
+143371,~ disease + procedure,,4,1,3,16,,Arterial endothelium
+144119,~ disease + procedure,,4,1,3,16,,Arterial endothelium
+161862,~ disease + procedure,,4,1,3,16,,Arterial endothelium
+178961,~ disease + procedure,,4,1,3,16,,Arterial endothelium
+182097,~ disease + procedure,,4,1,3,16,,Arterial endothelium
+197414,~ disease + procedure,,4,1,3,16,,Arterial endothelium
+100397,~ disease + procedure,,6,3,3,18,,B cells
+100629,~ disease + procedure,,6,3,3,18,,B cells
+103292,~ disease + procedure,,6,3,3,18,,B cells
+105446,~ disease + procedure,,6,3,3,18,,B cells
+105569,~ disease + procedure,,6,3,3,18,,B cells
+110748,~ disease + procedure,,6,3,3,18,,B cells
+110763,~ disease + procedure,,5,3,2,18,,B cells
+1108107,~ disease + procedure,,5,2,3,18,,B cells
+1108121,~ disease + procedure,,5,2,3,18,,B cells
+1108156,~ disease + procedure,,5,2,3,18,,B cells
+111891,~ disease + procedure,,5,3,2,18,,B cells
+112584,~ disease + procedure,,6,3,3,18,,B cells
+115284,~ disease + procedure,,6,3,3,18,,B cells
+117351,~ disease + procedure,,6,3,3,18,,B cells
+123696,~ disease + procedure,,5,3,2,18,,B cells
+127643,~ disease + procedure,,6,3,3,18,,B cells
+143371,~ disease + procedure,,6,3,3,18,,B cells
+144119,~ disease + procedure,,6,3,3,18,,B cells
+161862,~ disease + procedure,,6,3,3,18,,B cells
+178961,~ disease + procedure,,6,3,3,18,,B cells
+182097,~ disease + procedure,,6,3,3,18,,B cells
+197414,~ disease + procedure,,6,3,3,18,,B cells
+100397,~ disease + procedure,,5,2,3,18,,CCR7hi CD4 T cells
+100629,~ disease + procedure,,5,2,3,18,,CCR7hi CD4 T cells
+103292,~ disease + procedure,,5,2,3,18,,CCR7hi CD4 T cells
+105387,~ disease + procedure,,5,2,3,18,,CCR7hi CD4 T cells
+105446,~ disease + procedure,,5,2,3,18,,CCR7hi CD4 T cells
+105569,~ disease + procedure,,5,2,3,18,,CCR7hi CD4 T cells
+110748,~ disease + procedure,,5,2,3,18,,CCR7hi CD4 T cells
+110763,~ disease + procedure,,4,2,2,18,,CCR7hi CD4 T cells
+1108121,~ disease + procedure,,4,1,3,18,,CCR7hi CD4 T cells
+1108156,~ disease + procedure,,4,1,3,18,,CCR7hi CD4 T cells
+111891,~ disease + procedure,,4,2,2,18,,CCR7hi CD4 T cells
+112584,~ disease + procedure,,5,2,3,18,,CCR7hi CD4 T cells
+115284,~ disease + procedure,,5,2,3,18,,CCR7hi CD4 T cells
+117351,~ disease + procedure,,5,2,3,18,,CCR7hi CD4 T cells
+123696,~ disease + procedure,,4,2,2,18,,CCR7hi CD4 T cells
+127643,~ disease + procedure,,5,2,3,18,,CCR7hi CD4 T cells
+143371,~ disease + procedure,,5,2,3,18,,CCR7hi CD4 T cells
+144119,~ disease + procedure,,5,2,3,18,,CCR7hi CD4 T cells
+161862,~ disease + procedure,,5,2,3,18,,CCR7hi CD4 T cells
+178961,~ disease + procedure,,5,2,3,18,,CCR7hi CD4 T cells
+182097,~ disease + procedure,,5,2,3,18,,CCR7hi CD4 T cells
+197414,~ disease + procedure,,5,2,3,18,,CCR7hi CD4 T cells
+100397,~ disease + procedure,,8,5,3,22,,CD4 T cells
+100629,~ disease + procedure,,8,5,3,22,,CD4 T cells
+103292,~ disease + procedure,,8,5,3,22,,CD4 T cells
+105387,~ disease + procedure,,8,5,3,22,,CD4 T cells
+105446,~ disease + procedure,,8,5,3,22,,CD4 T cells
+105569,~ disease + procedure,,8,5,3,22,,CD4 T cells
+110201,~ disease + procedure,,8,5,3,22,,CD4 T cells
+110748,~ disease + procedure,,8,5,3,22,,CD4 T cells
+110763,~ disease + procedure,,7,5,2,22,,CD4 T cells
+1108107,~ disease + procedure,,7,4,3,22,,CD4 T cells
+1108108,~ disease + procedure,,7,4,3,22,,CD4 T cells
+1108121,~ disease + procedure,,7,4,3,22,,CD4 T cells
+1108152,~ disease + procedure,,7,4,3,22,,CD4 T cells
+1108156,~ disease + procedure,,7,4,3,22,,CD4 T cells
+111891,~ disease + procedure,,7,5,2,22,,CD4 T cells
+112584,~ disease + procedure,,8,5,3,22,,CD4 T cells
+115284,~ disease + procedure,,8,5,3,22,,CD4 T cells
+117351,~ disease + procedure,,8,5,3,22,,CD4 T cells
+123696,~ disease + procedure,,7,5,2,22,,CD4 T cells
+127643,~ disease + procedure,,8,5,3,22,,CD4 T cells
+143371,~ disease + procedure,,8,5,3,22,,CD4 T cells
+144119,~ disease + procedure,,8,5,3,22,,CD4 T cells
+161862,~ disease + procedure,,8,5,3,22,,CD4 T cells
+178961,~ disease + procedure,,8,5,3,22,,CD4 T cells
+182097,~ disease + procedure,,8,5,3,22,,CD4 T cells
+197414,~ disease + procedure,,8,5,3,22,,CD4 T cells
+100397,~ disease + procedure,,9,6,3,20,,CD8 intraepithelial cells
+100629,~ disease + procedure,,9,6,3,20,,CD8 intraepithelial cells
+103292,~ disease + procedure,,9,6,3,20,,CD8 intraepithelial cells
+105387,~ disease + procedure,,9,6,3,20,,CD8 intraepithelial cells
+105569,~ disease + procedure,,9,6,3,20,,CD8 intraepithelial cells
+110201,~ disease + procedure,,9,6,3,20,,CD8 intraepithelial cells
+1107081,~ disease + procedure,,8,5,3,20,,CD8 intraepithelial cells
+110748,~ disease + procedure,,9,6,3,20,,CD8 intraepithelial cells
+110763,~ disease + procedure,,8,6,2,20,,CD8 intraepithelial cells
+1108107,~ disease + procedure,,8,5,3,20,,CD8 intraepithelial cells
+1108108,~ disease + procedure,,8,5,3,20,,CD8 intraepithelial cells
+1108121,~ disease + procedure,,8,5,3,20,,CD8 intraepithelial cells
+1108152,~ disease + procedure,,8,5,3,20,,CD8 intraepithelial cells
+1108156,~ disease + procedure,,8,5,3,20,,CD8 intraepithelial cells
+111891,~ disease + procedure,,8,6,2,20,,CD8 intraepithelial cells
+112584,~ disease + procedure,,9,6,3,20,,CD8 intraepithelial cells
+115284,~ disease + procedure,,9,6,3,20,,CD8 intraepithelial cells
+117351,~ disease + procedure,,9,6,3,20,,CD8 intraepithelial cells
+123696,~ disease + procedure,,8,6,2,20,,CD8 intraepithelial cells
+127643,~ disease + procedure,,9,6,3,20,,CD8 intraepithelial cells
+143371,~ disease + procedure,,9,6,3,20,,CD8 intraepithelial cells
+144119,~ disease + procedure,,9,6,3,20,,CD8 intraepithelial cells
+178961,~ disease + procedure,,9,6,3,20,,CD8 intraepithelial cells
+197414,~ disease + procedure,,9,6,3,20,,CD8 intraepithelial cells
+100397,~ disease + procedure,,8,5,3,21,,Colonocytes-LGALS4-hi
+100629,~ disease + procedure,,8,5,3,21,,Colonocytes-LGALS4-hi
+103292,~ disease + procedure,,8,5,3,21,,Colonocytes-LGALS4-hi
+105387,~ disease + procedure,,8,5,3,21,,Colonocytes-LGALS4-hi
+105569,~ disease + procedure,,8,5,3,21,,Colonocytes-LGALS4-hi
+110201,~ disease + procedure,,8,5,3,21,,Colonocytes-LGALS4-hi
+1107081,~ disease + procedure,,7,4,3,21,,Colonocytes-LGALS4-hi
+110748,~ disease + procedure,,8,5,3,21,,Colonocytes-LGALS4-hi
+110763,~ disease + procedure,,7,5,2,21,,Colonocytes-LGALS4-hi
+1108107,~ disease + procedure,,7,4,3,21,,Colonocytes-LGALS4-hi
+1108108,~ disease + procedure,,7,4,3,21,,Colonocytes-LGALS4-hi
+1108121,~ disease + procedure,,7,4,3,21,,Colonocytes-LGALS4-hi
+1108156,~ disease + procedure,,7,4,3,21,,Colonocytes-LGALS4-hi
+111891,~ disease + procedure,,7,5,2,21,,Colonocytes-LGALS4-hi
+112584,~ disease + procedure,,8,5,3,21,,Colonocytes-LGALS4-hi
+115284,~ disease + procedure,,8,5,3,21,,Colonocytes-LGALS4-hi
+117351,~ disease + procedure,,8,5,3,21,,Colonocytes-LGALS4-hi
+123696,~ disease + procedure,,7,5,2,21,,Colonocytes-LGALS4-hi
+127643,~ disease + procedure,,8,5,3,21,,Colonocytes-LGALS4-hi
+143371,~ disease + procedure,,8,5,3,21,,Colonocytes-LGALS4-hi
+144119,~ disease + procedure,,8,5,3,21,,Colonocytes-LGALS4-hi
+161862,~ disease + procedure,,8,5,3,21,,Colonocytes-LGALS4-hi
+178961,~ disease + procedure,,8,5,3,21,,Colonocytes-LGALS4-hi
+182097,~ disease + procedure,,8,5,3,21,,Colonocytes-LGALS4-hi
+197414,~ disease + procedure,,8,5,3,21,,Colonocytes-LGALS4-hi
+100397,~ disease + procedure,,6,3,3,17,,Dendritic cell - cDC2
+100629,~ disease + procedure,,6,3,3,17,,Dendritic cell - cDC2
+103292,~ disease + procedure,,6,3,3,17,,Dendritic cell - cDC2
+105569,~ disease + procedure,,6,3,3,17,,Dendritic cell - cDC2
+110748,~ disease + procedure,,6,3,3,17,,Dendritic cell - cDC2
+110763,~ disease + procedure,,5,3,2,17,,Dendritic cell - cDC2
+1108107,~ disease + procedure,,5,2,3,17,,Dendritic cell - cDC2
+1108121,~ disease + procedure,,5,2,3,17,,Dendritic cell - cDC2
+1108156,~ disease + procedure,,5,2,3,17,,Dendritic cell - cDC2
+111891,~ disease + procedure,,5,3,2,17,,Dendritic cell - cDC2
+112584,~ disease + procedure,,6,3,3,17,,Dendritic cell - cDC2
+115284,~ disease + procedure,,6,3,3,17,,Dendritic cell - cDC2
+117351,~ disease + procedure,,6,3,3,17,,Dendritic cell - cDC2
+123696,~ disease + procedure,,5,3,2,17,,Dendritic cell - cDC2
+127643,~ disease + procedure,,6,3,3,17,,Dendritic cell - cDC2
+143371,~ disease + procedure,,6,3,3,17,,Dendritic cell - cDC2
+144119,~ disease + procedure,,6,3,3,17,,Dendritic cell - cDC2
+161862,~ disease + procedure,,6,3,3,17,,Dendritic cell - cDC2
+178961,~ disease + procedure,,6,3,3,17,,Dendritic cell - cDC2
+182097,~ disease + procedure,,6,3,3,17,,Dendritic cell - cDC2
+197414,~ disease + procedure,,6,3,3,17,,Dendritic cell - cDC2
+100397,~ disease + procedure,,9,6,3,20,,Enterocyte-ANPEP-hi
+100629,~ disease + procedure,,9,6,3,20,,Enterocyte-ANPEP-hi
+105387,~ disease + procedure,,9,6,3,20,,Enterocyte-ANPEP-hi
+105569,~ disease + procedure,,9,6,3,20,,Enterocyte-ANPEP-hi
+110201,~ disease + procedure,,9,6,3,20,,Enterocyte-ANPEP-hi
+1107081,~ disease + procedure,,8,5,3,20,,Enterocyte-ANPEP-hi
+110748,~ disease + procedure,,9,6,3,20,,Enterocyte-ANPEP-hi
+110763,~ disease + procedure,,8,6,2,20,,Enterocyte-ANPEP-hi
+1108107,~ disease + procedure,,8,5,3,20,,Enterocyte-ANPEP-hi
+1108108,~ disease + procedure,,8,5,3,20,,Enterocyte-ANPEP-hi
+1108121,~ disease + procedure,,8,5,3,20,,Enterocyte-ANPEP-hi
+1108152,~ disease + procedure,,8,5,3,20,,Enterocyte-ANPEP-hi
+1108156,~ disease + procedure,,8,5,3,20,,Enterocyte-ANPEP-hi
+111891,~ disease + procedure,,8,6,2,20,,Enterocyte-ANPEP-hi
+112584,~ disease + procedure,,9,6,3,20,,Enterocyte-ANPEP-hi
+115284,~ disease + procedure,,9,6,3,20,,Enterocyte-ANPEP-hi
+117351,~ disease + procedure,,9,6,3,20,,Enterocyte-ANPEP-hi
+123696,~ disease + procedure,,8,6,2,20,,Enterocyte-ANPEP-hi
+127643,~ disease + procedure,,9,6,3,20,,Enterocyte-ANPEP-hi
+143371,~ disease + procedure,,9,6,3,20,,Enterocyte-ANPEP-hi
+144119,~ disease + procedure,,9,6,3,20,,Enterocyte-ANPEP-hi
+161862,~ disease + procedure,,9,6,3,20,,Enterocyte-ANPEP-hi
+178961,~ disease + procedure,,9,6,3,20,,Enterocyte-ANPEP-hi
+197414,~ disease + procedure,,9,6,3,20,,Enterocyte-ANPEP-hi
+100397,~ disease + procedure,,9,6,3,19,,Enterocyte-FABP-hi
+105387,~ disease + procedure,,9,6,3,19,,Enterocyte-FABP-hi
+105569,~ disease + procedure,,9,6,3,19,,Enterocyte-FABP-hi
+110201,~ disease + procedure,,9,6,3,19,,Enterocyte-FABP-hi
+1107081,~ disease + procedure,,8,5,3,19,,Enterocyte-FABP-hi
+110748,~ disease + procedure,,9,6,3,19,,Enterocyte-FABP-hi
+110763,~ disease + procedure,,8,6,2,19,,Enterocyte-FABP-hi
+1108107,~ disease + procedure,,8,5,3,19,,Enterocyte-FABP-hi
+1108108,~ disease + procedure,,8,5,3,19,,Enterocyte-FABP-hi
+1108121,~ disease + procedure,,8,5,3,19,,Enterocyte-FABP-hi
+1108152,~ disease + procedure,,8,5,3,19,,Enterocyte-FABP-hi
+1108156,~ disease + procedure,,8,5,3,19,,Enterocyte-FABP-hi
+111891,~ disease + procedure,,8,6,2,19,,Enterocyte-FABP-hi
+112584,~ disease + procedure,,9,6,3,19,,Enterocyte-FABP-hi
+115284,~ disease + procedure,,9,6,3,19,,Enterocyte-FABP-hi
+117351,~ disease + procedure,,9,6,3,19,,Enterocyte-FABP-hi
+123696,~ disease + procedure,,8,6,2,19,,Enterocyte-FABP-hi
+127643,~ disease + procedure,,9,6,3,19,,Enterocyte-FABP-hi
+143371,~ disease + procedure,,9,6,3,19,,Enterocyte-FABP-hi
+144119,~ disease + procedure,,9,6,3,19,,Enterocyte-FABP-hi
+161862,~ disease + procedure,,9,6,3,19,,Enterocyte-FABP-hi
+178961,~ disease + procedure,,9,6,3,19,,Enterocyte-FABP-hi
+197414,~ disease + procedure,,9,6,3,19,,Enterocyte-FABP-hi
+100397,~ disease + procedure,,9,6,3,22,,Enterocyte-mito-hi
+100629,~ disease + procedure,,9,6,3,22,,Enterocyte-mito-hi
+103292,~ disease + procedure,,9,6,3,22,,Enterocyte-mito-hi
+105387,~ disease + procedure,,9,6,3,22,,Enterocyte-mito-hi
+105569,~ disease + procedure,,9,6,3,22,,Enterocyte-mito-hi
+110201,~ disease + procedure,,9,6,3,22,,Enterocyte-mito-hi
+1107081,~ disease + procedure,,8,5,3,22,,Enterocyte-mito-hi
+110748,~ disease + procedure,,9,6,3,22,,Enterocyte-mito-hi
+110763,~ disease + procedure,,8,6,2,22,,Enterocyte-mito-hi
+1108107,~ disease + procedure,,8,5,3,22,,Enterocyte-mito-hi
+1108108,~ disease + procedure,,8,5,3,22,,Enterocyte-mito-hi
+1108121,~ disease + procedure,,8,5,3,22,,Enterocyte-mito-hi
+1108152,~ disease + procedure,,8,5,3,22,,Enterocyte-mito-hi
+1108156,~ disease + procedure,,8,5,3,22,,Enterocyte-mito-hi
+111891,~ disease + procedure,,8,6,2,22,,Enterocyte-mito-hi
+112584,~ disease + procedure,,9,6,3,22,,Enterocyte-mito-hi
+115284,~ disease + procedure,,9,6,3,22,,Enterocyte-mito-hi
+117351,~ disease + procedure,,9,6,3,22,,Enterocyte-mito-hi
+123696,~ disease + procedure,,8,6,2,22,,Enterocyte-mito-hi
+127643,~ disease + procedure,,9,6,3,22,,Enterocyte-mito-hi
+143371,~ disease + procedure,,9,6,3,22,,Enterocyte-mito-hi
+144119,~ disease + procedure,,9,6,3,22,,Enterocyte-mito-hi
+161862,~ disease + procedure,,9,6,3,22,,Enterocyte-mito-hi
+178961,~ disease + procedure,,9,6,3,22,,Enterocyte-mito-hi
+182097,~ disease + procedure,,9,6,3,22,,Enterocyte-mito-hi
+197414,~ disease + procedure,,9,6,3,22,,Enterocyte-mito-hi
+100397,~ disease + procedure,,8,5,3,18,,Enteroendocrine cells
+100629,~ disease + procedure,,8,5,3,18,,Enteroendocrine cells
+105387,~ disease + procedure,,8,5,3,18,,Enteroendocrine cells
+105569,~ disease + procedure,,8,5,3,18,,Enteroendocrine cells
+110201,~ disease + procedure,,8,5,3,18,,Enteroendocrine cells
+110748,~ disease + procedure,,8,5,3,18,,Enteroendocrine cells
+110763,~ disease + procedure,,7,5,2,18,,Enteroendocrine cells
+1108107,~ disease + procedure,,7,4,3,18,,Enteroendocrine cells
+1108108,~ disease + procedure,,7,4,3,18,,Enteroendocrine cells
+1108121,~ disease + procedure,,7,4,3,18,,Enteroendocrine cells
+1108152,~ disease + procedure,,7,4,3,18,,Enteroendocrine cells
+1108156,~ disease + procedure,,7,4,3,18,,Enteroendocrine cells
+111891,~ disease + procedure,,7,5,2,18,,Enteroendocrine cells
+112584,~ disease + procedure,,8,5,3,18,,Enteroendocrine cells
+115284,~ disease + procedure,,8,5,3,18,,Enteroendocrine cells
+117351,~ disease + procedure,,8,5,3,18,,Enteroendocrine cells
+123696,~ disease + procedure,,7,5,2,18,,Enteroendocrine cells
+143371,~ disease + procedure,,8,5,3,18,,Enteroendocrine cells
+144119,~ disease + procedure,,8,5,3,18,,Enteroendocrine cells
+161862,~ disease + procedure,,8,5,3,18,,Enteroendocrine cells
+178961,~ disease + procedure,,8,5,3,18,,Enteroendocrine cells
+197414,~ disease + procedure,,8,5,3,18,,Enteroendocrine cells
+100397,~ disease + procedure,,4,2,2,11,,Follicular helper T cells
+100629,~ disease + procedure,,4,2,2,11,,Follicular helper T cells
+103292,~ disease + procedure,,4,2,2,11,,Follicular helper T cells
+105569,~ disease + procedure,,4,2,2,11,,Follicular helper T cells
+110748,~ disease + procedure,,4,2,2,11,,Follicular helper T cells
+110763,~ disease + procedure,,3,2,1,11,,Follicular helper T cells
+1108121,~ disease + procedure,,3,1,2,11,,Follicular helper T cells
+1108156,~ disease + procedure,,3,1,2,11,,Follicular helper T cells
+112584,~ disease + procedure,,4,2,2,11,,Follicular helper T cells
+115284,~ disease + procedure,,4,2,2,11,,Follicular helper T cells
+117351,~ disease + procedure,,4,2,2,11,,Follicular helper T cells
+123696,~ disease + procedure,,3,2,1,11,,Follicular helper T cells
+144119,~ disease + procedure,,4,2,2,11,,Follicular helper T cells
+161862,~ disease + procedure,,4,2,2,11,,Follicular helper T cells
+178961,~ disease + procedure,,4,2,2,11,,Follicular helper T cells
+100397,~ disease + procedure,,6,3,3,19,,GZMK-hi CD8 T cells
+100629,~ disease + procedure,,6,3,3,19,,GZMK-hi CD8 T cells
+103292,~ disease + procedure,,6,3,3,19,,GZMK-hi CD8 T cells
+105387,~ disease + procedure,,6,3,3,19,,GZMK-hi CD8 T cells
+105446,~ disease + procedure,,6,3,3,19,,GZMK-hi CD8 T cells
+105569,~ disease + procedure,,6,3,3,19,,GZMK-hi CD8 T cells
+110748,~ disease + procedure,,6,3,3,19,,GZMK-hi CD8 T cells
+110763,~ disease + procedure,,5,3,2,19,,GZMK-hi CD8 T cells
+1108107,~ disease + procedure,,5,2,3,19,,GZMK-hi CD8 T cells
+1108121,~ disease + procedure,,5,2,3,19,,GZMK-hi CD8 T cells
+1108156,~ disease + procedure,,5,2,3,19,,GZMK-hi CD8 T cells
+111891,~ disease + procedure,,5,3,2,19,,GZMK-hi CD8 T cells
+112584,~ disease + procedure,,6,3,3,19,,GZMK-hi CD8 T cells
+115284,~ disease + procedure,,6,3,3,19,,GZMK-hi CD8 T cells
+117351,~ disease + procedure,,6,3,3,19,,GZMK-hi CD8 T cells
+123696,~ disease + procedure,,5,3,2,19,,GZMK-hi CD8 T cells
+127643,~ disease + procedure,,6,3,3,19,,GZMK-hi CD8 T cells
+143371,~ disease + procedure,,6,3,3,19,,GZMK-hi CD8 T cells
+144119,~ disease + procedure,,6,3,3,19,,GZMK-hi CD8 T cells
+161862,~ disease + procedure,,6,3,3,19,,GZMK-hi CD8 T cells
+178961,~ disease + procedure,,6,3,3,19,,GZMK-hi CD8 T cells
+182097,~ disease + procedure,,6,3,3,19,,GZMK-hi CD8 T cells
+197414,~ disease + procedure,,6,3,3,19,,GZMK-hi CD8 T cells
+100397,~ disease + procedure,,9,6,3,22,,Goblet cells
+100629,~ disease + procedure,,9,6,3,22,,Goblet cells
+103292,~ disease + procedure,,9,6,3,22,,Goblet cells
+105387,~ disease + procedure,,9,6,3,22,,Goblet cells
+105569,~ disease + procedure,,9,6,3,22,,Goblet cells
+110201,~ disease + procedure,,9,6,3,22,,Goblet cells
+1107081,~ disease + procedure,,8,5,3,22,,Goblet cells
+110748,~ disease + procedure,,9,6,3,22,,Goblet cells
+110763,~ disease + procedure,,8,6,2,22,,Goblet cells
+1108107,~ disease + procedure,,8,5,3,22,,Goblet cells
+1108108,~ disease + procedure,,8,5,3,22,,Goblet cells
+1108121,~ disease + procedure,,8,5,3,22,,Goblet cells
+1108152,~ disease + procedure,,8,5,3,22,,Goblet cells
+1108156,~ disease + procedure,,8,5,3,22,,Goblet cells
+111891,~ disease + procedure,,8,6,2,22,,Goblet cells
+112584,~ disease + procedure,,9,6,3,22,,Goblet cells
+115284,~ disease + procedure,,9,6,3,22,,Goblet cells
+117351,~ disease + procedure,,9,6,3,22,,Goblet cells
+123696,~ disease + procedure,,8,6,2,22,,Goblet cells
+127643,~ disease + procedure,,9,6,3,22,,Goblet cells
+143371,~ disease + procedure,,9,6,3,22,,Goblet cells
+144119,~ disease + procedure,,9,6,3,22,,Goblet cells
+161862,~ disease + procedure,,9,6,3,22,,Goblet cells
+178961,~ disease + procedure,,9,6,3,22,,Goblet cells
+182097,~ disease + procedure,,9,6,3,22,,Goblet cells
+197414,~ disease + procedure,,9,6,3,22,,Goblet cells
+100397,~ disease + procedure,,8,5,3,16,,Intraepithelial Tgd
+105569,~ disease + procedure,,8,5,3,16,,Intraepithelial Tgd
+110201,~ disease + procedure,,8,5,3,16,,Intraepithelial Tgd
+1107081,~ disease + procedure,,7,4,3,16,,Intraepithelial Tgd
+110748,~ disease + procedure,,8,5,3,16,,Intraepithelial Tgd
+110763,~ disease + procedure,,7,5,2,16,,Intraepithelial Tgd
+1108108,~ disease + procedure,,7,4,3,16,,Intraepithelial Tgd
+1108121,~ disease + procedure,,7,4,3,16,,Intraepithelial Tgd
+1108152,~ disease + procedure,,7,4,3,16,,Intraepithelial Tgd
+1108156,~ disease + procedure,,7,4,3,16,,Intraepithelial Tgd
+111891,~ disease + procedure,,7,5,2,16,,Intraepithelial Tgd
+112584,~ disease + procedure,,8,5,3,16,,Intraepithelial Tgd
+115284,~ disease + procedure,,8,5,3,16,,Intraepithelial Tgd
+117351,~ disease + procedure,,8,5,3,16,,Intraepithelial Tgd
+123696,~ disease + procedure,,7,5,2,16,,Intraepithelial Tgd
+127643,~ disease + procedure,,8,5,3,16,,Intraepithelial Tgd
+143371,~ disease + procedure,,8,5,3,16,,Intraepithelial Tgd
+144119,~ disease + procedure,,8,5,3,16,,Intraepithelial Tgd
+178961,~ disease + procedure,,8,5,3,16,,Intraepithelial Tgd
+197414,~ disease + procedure,,8,5,3,16,,Intraepithelial Tgd
+100397,~ disease + procedure,,4,2,2,15,,LP-associated NK-Tgd
+100629,~ disease + procedure,,4,2,2,15,,LP-associated NK-Tgd
+103292,~ disease + procedure,,4,2,2,15,,LP-associated NK-Tgd
+105569,~ disease + procedure,,4,2,2,15,,LP-associated NK-Tgd
+110748,~ disease + procedure,,4,2,2,15,,LP-associated NK-Tgd
+110763,~ disease + procedure,,3,2,1,15,,LP-associated NK-Tgd
+1108107,~ disease + procedure,,3,1,2,15,,LP-associated NK-Tgd
+1108121,~ disease + procedure,,3,1,2,15,,LP-associated NK-Tgd
+111891,~ disease + procedure,,3,2,1,15,,LP-associated NK-Tgd
+112584,~ disease + procedure,,4,2,2,15,,LP-associated NK-Tgd
+115284,~ disease + procedure,,4,2,2,15,,LP-associated NK-Tgd
+117351,~ disease + procedure,,4,2,2,15,,LP-associated NK-Tgd
+127643,~ disease + procedure,,4,2,2,15,,LP-associated NK-Tgd
+143371,~ disease + procedure,,4,2,2,15,,LP-associated NK-Tgd
+144119,~ disease + procedure,,4,2,2,15,,LP-associated NK-Tgd
+161862,~ disease + procedure,,4,2,2,15,,LP-associated NK-Tgd
+178961,~ disease + procedure,,4,2,2,15,,LP-associated NK-Tgd
+182097,~ disease + procedure,,4,2,2,15,,LP-associated NK-Tgd
+197414,~ disease + procedure,,4,2,2,15,,LP-associated NK-Tgd
+100397,~ disease + procedure,,6,4,2,14,,M2-like macrophage
+100629,~ disease + procedure,,6,4,2,14,,M2-like macrophage
+105446,~ disease + procedure,,6,4,2,14,,M2-like macrophage
+110748,~ disease + procedure,,6,4,2,14,,M2-like macrophage
+110763,~ disease + procedure,,5,4,1,14,,M2-like macrophage
+1108107,~ disease + procedure,,5,3,2,14,,M2-like macrophage
+1108121,~ disease + procedure,,5,3,2,14,,M2-like macrophage
+1108152,~ disease + procedure,,5,3,2,14,,M2-like macrophage
+1108156,~ disease + procedure,,5,3,2,14,,M2-like macrophage
+115284,~ disease + procedure,,6,4,2,14,,M2-like macrophage
+123696,~ disease + procedure,,5,4,1,14,,M2-like macrophage
+127643,~ disease + procedure,,6,4,2,14,,M2-like macrophage
+143371,~ disease + procedure,,6,4,2,14,,M2-like macrophage
+144119,~ disease + procedure,,6,4,2,14,,M2-like macrophage
+161862,~ disease + procedure,,6,4,2,14,,M2-like macrophage
+178961,~ disease + procedure,,6,4,2,14,,M2-like macrophage
+182097,~ disease + procedure,,6,4,2,14,,M2-like macrophage
+197414,~ disease + procedure,,6,4,2,14,,M2-like macrophage
+100397,~ disease + procedure,,5,3,2,16,,Mast cells
+100629,~ disease + procedure,,5,3,2,16,,Mast cells
+105387,~ disease + procedure,,5,3,2,16,,Mast cells
+105446,~ disease + procedure,,5,3,2,16,,Mast cells
+105569,~ disease + procedure,,5,3,2,16,,Mast cells
+110748,~ disease + procedure,,5,3,2,16,,Mast cells
+110763,~ disease + procedure,,4,3,1,16,,Mast cells
+1108107,~ disease + procedure,,4,2,2,16,,Mast cells
+1108121,~ disease + procedure,,4,2,2,16,,Mast cells
+1108156,~ disease + procedure,,4,2,2,16,,Mast cells
+115284,~ disease + procedure,,5,3,2,16,,Mast cells
+117351,~ disease + procedure,,5,3,2,16,,Mast cells
+123696,~ disease + procedure,,4,3,1,16,,Mast cells
+127643,~ disease + procedure,,5,3,2,16,,Mast cells
+143371,~ disease + procedure,,5,3,2,16,,Mast cells
+144119,~ disease + procedure,,5,3,2,16,,Mast cells
+161862,~ disease + procedure,,5,3,2,16,,Mast cells
+178961,~ disease + procedure,,5,3,2,16,,Mast cells
+182097,~ disease + procedure,,5,3,2,16,,Mast cells
+197414,~ disease + procedure,,5,3,2,16,,Mast cells
+100397,~ disease + procedure,,3,1,2,12,,NAMPThi-Neutrophils
+100629,~ disease + procedure,,3,1,2,12,,NAMPThi-Neutrophils
+103292,~ disease + procedure,,3,1,2,12,,NAMPThi-Neutrophils
+105387,~ disease + procedure,,3,1,2,12,,NAMPThi-Neutrophils
+105569,~ disease + procedure,,3,1,2,12,,NAMPThi-Neutrophils
+110748,~ disease + procedure,,3,1,2,12,,NAMPThi-Neutrophils
+1108121,~ disease + procedure,,2,0,2,12,,NAMPThi-Neutrophils
+111891,~ disease + procedure,,2,1,1,12,,NAMPThi-Neutrophils
+112584,~ disease + procedure,,3,1,2,12,,NAMPThi-Neutrophils
+115284,~ disease + procedure,,3,1,2,12,,NAMPThi-Neutrophils
+117351,~ disease + procedure,,3,1,2,12,,NAMPThi-Neutrophils
+123696,~ disease + procedure,,2,1,1,12,,NAMPThi-Neutrophils
+127643,~ disease + procedure,,3,1,2,12,,NAMPThi-Neutrophils
+143371,~ disease + procedure,,3,1,2,12,,NAMPThi-Neutrophils
+144119,~ disease + procedure,,3,1,2,12,,NAMPThi-Neutrophils
+178961,~ disease + procedure,,3,1,2,12,,NAMPThi-Neutrophils
+100397,~ disease + procedure,,4,2,2,10,,PLGC2-hi T cells
+100629,~ disease + procedure,,4,2,2,10,,PLGC2-hi T cells
+105569,~ disease + procedure,,4,2,2,10,,PLGC2-hi T cells
+110201,~ disease + procedure,,4,2,2,10,,PLGC2-hi T cells
+1107081,~ disease + procedure,,3,1,2,10,,PLGC2-hi T cells
+110748,~ disease + procedure,,4,2,2,10,,PLGC2-hi T cells
+110763,~ disease + procedure,,3,2,1,10,,PLGC2-hi T cells
+1108107,~ disease + procedure,,3,1,2,10,,PLGC2-hi T cells
+111891,~ disease + procedure,,3,2,1,10,,PLGC2-hi T cells
+112584,~ disease + procedure,,4,2,2,10,,PLGC2-hi T cells
+117351,~ disease + procedure,,4,2,2,10,,PLGC2-hi T cells
+143371,~ disease + procedure,,4,2,2,10,,PLGC2-hi T cells
+144119,~ disease + procedure,,4,2,2,10,,PLGC2-hi T cells
+197414,~ disease + procedure,,4,2,2,10,,PLGC2-hi T cells
+100397,~ disease + procedure,,8,5,3,18,,Paneth cells
+100629,~ disease + procedure,,8,5,3,18,,Paneth cells
+105387,~ disease + procedure,,8,5,3,18,,Paneth cells
+105569,~ disease + procedure,,8,5,3,18,,Paneth cells
+110201,~ disease + procedure,,8,5,3,18,,Paneth cells
+110748,~ disease + procedure,,8,5,3,18,,Paneth cells
+110763,~ disease + procedure,,7,5,2,18,,Paneth cells
+1108107,~ disease + procedure,,7,4,3,18,,Paneth cells
+1108108,~ disease + procedure,,7,4,3,18,,Paneth cells
+1108121,~ disease + procedure,,7,4,3,18,,Paneth cells
+1108152,~ disease + procedure,,7,4,3,18,,Paneth cells
+1108156,~ disease + procedure,,7,4,3,18,,Paneth cells
+111891,~ disease + procedure,,7,5,2,18,,Paneth cells
+112584,~ disease + procedure,,8,5,3,18,,Paneth cells
+115284,~ disease + procedure,,8,5,3,18,,Paneth cells
+117351,~ disease + procedure,,8,5,3,18,,Paneth cells
+123696,~ disease + procedure,,7,5,2,18,,Paneth cells
+143371,~ disease + procedure,,8,5,3,18,,Paneth cells
+144119,~ disease + procedure,,8,5,3,18,,Paneth cells
+161862,~ disease + procedure,,8,5,3,18,,Paneth cells
+178961,~ disease + procedure,,8,5,3,18,,Paneth cells
+197414,~ disease + procedure,,8,5,3,18,,Paneth cells
+100397,~ disease + procedure,,6,4,2,20,,Plasma cells-IgA
+100629,~ disease + procedure,,6,4,2,20,,Plasma cells-IgA
+103292,~ disease + procedure,,6,4,2,20,,Plasma cells-IgA
+105387,~ disease + procedure,,6,4,2,20,,Plasma cells-IgA
+105446,~ disease + procedure,,6,4,2,20,,Plasma cells-IgA
+105569,~ disease + procedure,,6,4,2,20,,Plasma cells-IgA
+110201,~ disease + procedure,,6,4,2,20,,Plasma cells-IgA
+110748,~ disease + procedure,,6,4,2,20,,Plasma cells-IgA
+110763,~ disease + procedure,,5,4,1,20,,Plasma cells-IgA
+1108107,~ disease + procedure,,5,3,2,20,,Plasma cells-IgA
+1108121,~ disease + procedure,,5,3,2,20,,Plasma cells-IgA
+1108152,~ disease + procedure,,5,3,2,20,,Plasma cells-IgA
+1108156,~ disease + procedure,,5,3,2,20,,Plasma cells-IgA
+112584,~ disease + procedure,,6,4,2,20,,Plasma cells-IgA
+115284,~ disease + procedure,,6,4,2,20,,Plasma cells-IgA
+117351,~ disease + procedure,,6,4,2,20,,Plasma cells-IgA
+123696,~ disease + procedure,,5,4,1,20,,Plasma cells-IgA
+127643,~ disease + procedure,,6,4,2,20,,Plasma cells-IgA
+143371,~ disease + procedure,,6,4,2,20,,Plasma cells-IgA
+144119,~ disease + procedure,,6,4,2,20,,Plasma cells-IgA
+161862,~ disease + procedure,,6,4,2,20,,Plasma cells-IgA
+178961,~ disease + procedure,,6,4,2,20,,Plasma cells-IgA
+182097,~ disease + procedure,,6,4,2,20,,Plasma cells-IgA
+197414,~ disease + procedure,,6,4,2,20,,Plasma cells-IgA
+100397,~ disease + procedure,,4,3,1,16,,Plasma cells-IgG
+100629,~ disease + procedure,,4,3,1,16,,Plasma cells-IgG
+103292,~ disease + procedure,,4,3,1,16,,Plasma cells-IgG
+105446,~ disease + procedure,,4,3,1,16,,Plasma cells-IgG
+105569,~ disease + procedure,,4,3,1,16,,Plasma cells-IgG
+110748,~ disease + procedure,,4,3,1,16,,Plasma cells-IgG
+1108107,~ disease + procedure,,3,2,1,16,,Plasma cells-IgG
+1108121,~ disease + procedure,,3,2,1,16,,Plasma cells-IgG
+1108156,~ disease + procedure,,3,2,1,16,,Plasma cells-IgG
+112584,~ disease + procedure,,4,3,1,16,,Plasma cells-IgG
+115284,~ disease + procedure,,4,3,1,16,,Plasma cells-IgG
+117351,~ disease + procedure,,4,3,1,16,,Plasma cells-IgG
+123696,~ disease + procedure,,3,3,0,16,,Plasma cells-IgG
+127643,~ disease + procedure,,4,3,1,16,,Plasma cells-IgG
+143371,~ disease + procedure,,4,3,1,16,,Plasma cells-IgG
+144119,~ disease + procedure,,4,3,1,16,,Plasma cells-IgG
+161862,~ disease + procedure,,4,3,1,16,,Plasma cells-IgG
+178961,~ disease + procedure,,4,3,1,16,,Plasma cells-IgG
+182097,~ disease + procedure,,4,3,1,16,,Plasma cells-IgG
+197414,~ disease + procedure,,4,3,1,16,,Plasma cells-IgG
+100397,~ disease + procedure,,5,3,2,19,,Regulatory T cells
+100629,~ disease + procedure,,5,3,2,19,,Regulatory T cells
+103292,~ disease + procedure,,5,3,2,19,,Regulatory T cells
+105387,~ disease + procedure,,5,3,2,19,,Regulatory T cells
+105446,~ disease + procedure,,5,3,2,19,,Regulatory T cells
+105569,~ disease + procedure,,5,3,2,19,,Regulatory T cells
+110201,~ disease + procedure,,5,3,2,19,,Regulatory T cells
+110748,~ disease + procedure,,5,3,2,19,,Regulatory T cells
+110763,~ disease + procedure,,4,3,1,19,,Regulatory T cells
+1108107,~ disease + procedure,,4,2,2,19,,Regulatory T cells
+1108121,~ disease + procedure,,4,2,2,19,,Regulatory T cells
+1108156,~ disease + procedure,,4,2,2,19,,Regulatory T cells
+112584,~ disease + procedure,,5,3,2,19,,Regulatory T cells
+115284,~ disease + procedure,,5,3,2,19,,Regulatory T cells
+117351,~ disease + procedure,,5,3,2,19,,Regulatory T cells
+123696,~ disease + procedure,,4,3,1,19,,Regulatory T cells
+127643,~ disease + procedure,,5,3,2,19,,Regulatory T cells
+143371,~ disease + procedure,,5,3,2,19,,Regulatory T cells
+144119,~ disease + procedure,,5,3,2,19,,Regulatory T cells
+161862,~ disease + procedure,,5,3,2,19,,Regulatory T cells
+178961,~ disease + procedure,,5,3,2,19,,Regulatory T cells
+182097,~ disease + procedure,,5,3,2,19,,Regulatory T cells
+197414,~ disease + procedure,,5,3,2,19,,Regulatory T cells
+100397,~ disease + procedure,,9,6,3,21,,Stem-like cells-OLFM4-hi
+100629,~ disease + procedure,,9,6,3,21,,Stem-like cells-OLFM4-hi
+105387,~ disease + procedure,,9,6,3,21,,Stem-like cells-OLFM4-hi
+105569,~ disease + procedure,,9,6,3,21,,Stem-like cells-OLFM4-hi
+110201,~ disease + procedure,,9,6,3,21,,Stem-like cells-OLFM4-hi
+1107081,~ disease + procedure,,8,5,3,21,,Stem-like cells-OLFM4-hi
+110748,~ disease + procedure,,9,6,3,21,,Stem-like cells-OLFM4-hi
+110763,~ disease + procedure,,8,6,2,21,,Stem-like cells-OLFM4-hi
+1108107,~ disease + procedure,,8,5,3,21,,Stem-like cells-OLFM4-hi
+1108108,~ disease + procedure,,8,5,3,21,,Stem-like cells-OLFM4-hi
+1108121,~ disease + procedure,,8,5,3,21,,Stem-like cells-OLFM4-hi
+1108152,~ disease + procedure,,8,5,3,21,,Stem-like cells-OLFM4-hi
+1108156,~ disease + procedure,,8,5,3,21,,Stem-like cells-OLFM4-hi
+111891,~ disease + procedure,,8,6,2,21,,Stem-like cells-OLFM4-hi
+112584,~ disease + procedure,,9,6,3,21,,Stem-like cells-OLFM4-hi
+115284,~ disease + procedure,,9,6,3,21,,Stem-like cells-OLFM4-hi
+117351,~ disease + procedure,,9,6,3,21,,Stem-like cells-OLFM4-hi
+123696,~ disease + procedure,,8,6,2,21,,Stem-like cells-OLFM4-hi
+127643,~ disease + procedure,,9,6,3,21,,Stem-like cells-OLFM4-hi
+143371,~ disease + procedure,,9,6,3,21,,Stem-like cells-OLFM4-hi
+144119,~ disease + procedure,,9,6,3,21,,Stem-like cells-OLFM4-hi
+161862,~ disease + procedure,,9,6,3,21,,Stem-like cells-OLFM4-hi
+178961,~ disease + procedure,,9,6,3,21,,Stem-like cells-OLFM4-hi
+182097,~ disease + procedure,,9,6,3,21,,Stem-like cells-OLFM4-hi
+197414,~ disease + procedure,,9,6,3,21,,Stem-like cells-OLFM4-hi
+100397,~ disease + procedure,,3,1,2,11,,Telocyte
+100629,~ disease + procedure,,3,1,2,11,,Telocyte
+105446,~ disease + procedure,,3,1,2,11,,Telocyte
+110748,~ disease + procedure,,3,1,2,11,,Telocyte
+110763,~ disease + procedure,,2,1,1,11,,Telocyte
+1108156,~ disease + procedure,,2,0,2,11,,Telocyte
+112584,~ disease + procedure,,3,1,2,11,,Telocyte
+117351,~ disease + procedure,,3,1,2,11,,Telocyte
+123696,~ disease + procedure,,2,1,1,11,,Telocyte
+127643,~ disease + procedure,,3,1,2,11,,Telocyte
+143371,~ disease + procedure,,3,1,2,11,,Telocyte
+144119,~ disease + procedure,,3,1,2,11,,Telocyte
+178961,~ disease + procedure,,3,1,2,11,,Telocyte
+182097,~ disease + procedure,,3,1,2,11,,Telocyte
+197414,~ disease + procedure,,3,1,2,11,,Telocyte
+100397,~ disease + procedure,,3,0,3,8,,Tissue fibroblast
+100629,~ disease + procedure,,3,0,3,8,,Tissue fibroblast
+110748,~ disease + procedure,,3,0,3,8,,Tissue fibroblast
+110763,~ disease + procedure,,2,0,2,8,,Tissue fibroblast
+111891,~ disease + procedure,,2,0,2,8,,Tissue fibroblast
+112584,~ disease + procedure,,3,0,3,8,,Tissue fibroblast
+115284,~ disease + procedure,,3,0,3,8,,Tissue fibroblast
+117351,~ disease + procedure,,3,0,3,8,,Tissue fibroblast
+123696,~ disease + procedure,,2,0,2,8,,Tissue fibroblast
+143371,~ disease + procedure,,3,0,3,8,,Tissue fibroblast
+144119,~ disease + procedure,,3,0,3,8,,Tissue fibroblast
+197414,~ disease,procedure not separable without this donor,3,0,3,9,,Tissue fibroblast
+100397,~ disease + procedure,,6,3,3,19,,Tissue macrophage
+100629,~ disease + procedure,,6,3,3,19,,Tissue macrophage
+105387,~ disease + procedure,,6,3,3,19,,Tissue macrophage
+105446,~ disease + procedure,,6,3,3,19,,Tissue macrophage
+105569,~ disease + procedure,,6,3,3,19,,Tissue macrophage
+110201,~ disease + procedure,,6,3,3,19,,Tissue macrophage
+1107081,~ disease + procedure,,5,2,3,19,,Tissue macrophage
+110748,~ disease + procedure,,6,3,3,19,,Tissue macrophage
+110763,~ disease + procedure,,5,3,2,19,,Tissue macrophage
+1108121,~ disease + procedure,,5,2,3,19,,Tissue macrophage
+1108156,~ disease + procedure,,5,2,3,19,,Tissue macrophage
+111891,~ disease + procedure,,5,3,2,19,,Tissue macrophage
+112584,~ disease + procedure,,6,3,3,19,,Tissue macrophage
+115284,~ disease + procedure,,6,3,3,19,,Tissue macrophage
+117351,~ disease + procedure,,6,3,3,19,,Tissue macrophage
+123696,~ disease + procedure,,5,3,2,19,,Tissue macrophage
+127643,~ disease + procedure,,6,3,3,19,,Tissue macrophage
+143371,~ disease + procedure,,6,3,3,19,,Tissue macrophage
+144119,~ disease + procedure,,6,3,3,19,,Tissue macrophage
+161862,~ disease + procedure,,6,3,3,19,,Tissue macrophage
+178961,~ disease + procedure,,6,3,3,19,,Tissue macrophage
+182097,~ disease + procedure,,6,3,3,19,,Tissue macrophage
+197414,~ disease + procedure,,6,3,3,19,,Tissue macrophage
+100397,~ disease + procedure,,5,3,2,13,,Trophocyte
+100629,~ disease + procedure,,5,3,2,13,,Trophocyte
+110748,~ disease + procedure,,5,3,2,13,,Trophocyte
+110763,~ disease + procedure,,4,3,1,13,,Trophocyte
+1108107,~ disease + procedure,,4,2,2,13,,Trophocyte
+1108121,~ disease + procedure,,4,2,2,13,,Trophocyte
+1108156,~ disease + procedure,,4,2,2,13,,Trophocyte
+115284,~ disease + procedure,,5,3,2,13,,Trophocyte
+117351,~ disease + procedure,,5,3,2,13,,Trophocyte
+123696,~ disease + procedure,,4,3,1,13,,Trophocyte
+127643,~ disease + procedure,,5,3,2,13,,Trophocyte
+143371,~ disease + procedure,,5,3,2,13,,Trophocyte
+144119,~ disease + procedure,,5,3,2,13,,Trophocyte
+161862,~ disease + procedure,,5,3,2,13,,Trophocyte
+178961,~ disease + procedure,,5,3,2,13,,Trophocyte
+182097,~ disease + procedure,,5,3,2,13,,Trophocyte
+197414,~ disease + procedure,,5,3,2,13,,Trophocyte
+100397,~ disease + procedure,,7,4,3,15,,Tuft cells
+100629,~ disease + procedure,,7,4,3,15,,Tuft cells
+105387,~ disease + procedure,,7,4,3,15,,Tuft cells
+105569,~ disease + procedure,,7,4,3,15,,Tuft cells
+110201,~ disease + procedure,,7,4,3,15,,Tuft cells
+110748,~ disease + procedure,,7,4,3,15,,Tuft cells
+110763,~ disease + procedure,,6,4,2,15,,Tuft cells
+1108107,~ disease + procedure,,6,3,3,15,,Tuft cells
+1108108,~ disease + procedure,,6,3,3,15,,Tuft cells
+1108121,~ disease + procedure,,6,3,3,15,,Tuft cells
+1108156,~ disease + procedure,,6,3,3,15,,Tuft cells
+111891,~ disease + procedure,,6,4,2,15,,Tuft cells
+112584,~ disease + procedure,,7,4,3,15,,Tuft cells
+115284,~ disease + procedure,,7,4,3,15,,Tuft cells
+117351,~ disease + procedure,,7,4,3,15,,Tuft cells
+123696,~ disease + procedure,,6,4,2,15,,Tuft cells
+143371,~ disease + procedure,,7,4,3,15,,Tuft cells
+144119,~ disease + procedure,,7,4,3,15,,Tuft cells
+197414,~ disease + procedure,,7,4,3,15,,Tuft cells
+100397,~ disease + procedure,,4,2,2,11,,Venous endothelium
+100629,~ disease + procedure,,4,2,2,11,,Venous endothelium
+105446,~ disease + procedure,,4,2,2,11,,Venous endothelium
+110748,~ disease + procedure,,4,2,2,11,,Venous endothelium
+110763,~ disease + procedure,,3,2,1,11,,Venous endothelium
+1108121,~ disease + procedure,,3,1,2,11,,Venous endothelium
+1108156,~ disease + procedure,,3,1,2,11,,Venous endothelium
+117351,~ disease + procedure,,4,2,2,11,,Venous endothelium
+123696,~ disease + procedure,,3,2,1,11,,Venous endothelium
+127643,~ disease + procedure,,4,2,2,11,,Venous endothelium
+143371,~ disease + procedure,,4,2,2,11,,Venous endothelium
+144119,~ disease + procedure,,4,2,2,11,,Venous endothelium
+178961,~ disease + procedure,,4,2,2,11,,Venous endothelium
+182097,~ disease + procedure,,4,2,2,11,,Venous endothelium
+197414,~ disease + procedure,,4,2,2,11,,Venous endothelium

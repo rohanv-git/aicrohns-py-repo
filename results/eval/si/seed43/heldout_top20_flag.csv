@@ -1,0 +1,541 @@
+seed,donor_id,pathway,score,donor_pathway_activity,fold,disease,procedure,rank_within_donor
+43,100397,Reactome_EML4 And NUDC In Mitotic Spindle Formation R-HSA-9648025,1.0,0.2620513115659128,6,Crohn's disease,resection,1
+43,100397,Reactome_Mitotic Prometaphase R-HSA-68877,1.0,0.23122963173423175,6,Crohn's disease,resection,2
+43,100397,Reactome_Mitotic Spindle Checkpoint R-HSA-69618,1.0,0.26797953260440954,6,Crohn's disease,resection,3
+43,100397,Reactome_SUMOylation Of DNA Replication Proteins R-HSA-4615885,1.0,0.2280767734594821,6,Crohn's disease,resection,4
+43,100397,Reactome_TP53 Regulates Transcription Of Genes Involved In G2 Cell Cycle Arrest R-HSA-6804114,1.0,0.23846778941054675,6,Crohn's disease,resection,5
+43,100397,Reactome_Cyclin A/B1/B2 Associated Events During G2/M Transition R-HSA-69273,0.9997142857142857,0.23084701495488397,6,Crohn's disease,resection,6
+43,100397,Reactome_CTLA4 Inhibitory Signaling R-HSA-389513,0.9993555555555557,0.03841662765570151,6,Crohn's disease,resection,7
+43,100397,KEGG_Oocyte meiosis,0.9993513513513513,0.24582727677432745,6,Crohn's disease,resection,8
+43,100397,Reactome_Phosphorylation Of APC/C R-HSA-176412,0.9992000000000001,0.23089889443280315,6,Crohn's disease,resection,9
+43,100397,Reactome_G0 And Early G1 R-HSA-1538133,0.9989473684210526,0.2335968452703706,6,Crohn's disease,resection,10
+43,100397,Reactome_RHO GTPases Activate Formins R-HSA-5663220,0.9989122807017544,0.2740987737063648,6,Crohn's disease,resection,11
+43,100397,Reactome_Resolution Of Sister Chromatid Cohesion R-HSA-2500257,0.9987692307692307,0.2792534134483405,6,Crohn's disease,resection,12
+43,100397,Reactome_G1/S-Specific Transcription R-HSA-69205,0.9985684210526317,0.2238786928830189,6,Crohn's disease,resection,13
+43,100397,Reactome_Insertion Of Tail-Anchored Proteins Into Endoplasmic Reticulum Membrane R-HSA-9609523,0.9984444444444445,0.18504826641462488,6,Crohn's disease,resection,14
+43,100397,Reactome_Unattached Kinetochores Signal Amplification Via A MAD2 Inhibitory Signal R-HSA-141444,0.998,0.26885697901410455,6,Crohn's disease,resection,15
+43,100397,Reactome_Inhibition Of DNA Recombination At Telomere R-HSA-9670095,0.9974000000000001,0.19087701181428987,6,Crohn's disease,resection,16
+43,100397,Reactome_Transcription Of E2F Targets Under Negative Control By DREAM Complex R-HSA-1362277,0.9973950216450218,0.22944691623187832,6,Crohn's disease,resection,17
+43,100397,KEGG_Arginine and proline metabolism,0.9969619047619048,0.20343116270865802,6,Crohn's disease,resection,18
+43,100397,Reactome_Polo-like Kinase Mediated Events R-HSA-156711,0.9966220779220779,0.19242028853841509,6,Crohn's disease,resection,19
+43,100397,Reactome_Removal Of Flap Intermediate From C-strand R-HSA-174437,0.9962961190855928,0.21813824350160607,6,Crohn's disease,resection,20
+43,100629,KEGG_Pentose phosphate pathway,0.9947481816429186,0.21369863141457682,4,Crohn's disease,resection,1
+43,100629,Reactome_RHO GTPases Activate Formins R-HSA-5663220,0.9942805896805896,0.15600446004407414,4,Crohn's disease,resection,2
+43,100629,KEGG_Toxoplasmosis,0.9933534391534392,1.0702547123392998,4,Crohn's disease,resection,3
+43,100629,Reactome_Interferon Signaling R-HSA-913531,0.9925557997558,1.0275239641793172,4,Crohn's disease,resection,4
+43,100629,KEGG_Neutrophil extracellular trap formation,0.9896595681532802,0.03803394289080538,4,Crohn's disease,resection,5
+43,100629,Reactome_Ovarian Tumor Domain Proteases R-HSA-5689896,0.9880847596847598,-0.03435413826045981,4,Crohn's disease,resection,6
+43,100629,Reactome_Budding And Maturation Of HIV Virion R-HSA-162588,0.9872253968253969,-0.38407525112152013,4,Crohn's disease,resection,7
+43,100629,Reactome_Paradoxical Activation Of RAF Signaling By Kinase Inactive BRAF R-HSA-6802955,0.9853841269841269,0.03859435216784638,4,Crohn's disease,resection,8
+43,100629,KEGG_Steroid biosynthesis,0.9829128523664603,-0.05222885436858518,4,Crohn's disease,resection,9
+43,100629,Reactome_Chaperonin-mediated Protein Folding R-HSA-390466,0.9820935589154571,-0.09639207250754292,4,Crohn's disease,resection,10
+43,100629,KEGG_Basal cell carcinoma,0.981463681825421,-0.05751731023757841,4,Crohn's disease,resection,11
+43,100629,KEGG_Fructose and mannose metabolism,0.9807720057720057,0.03515807434929327,4,Crohn's disease,resection,12
+43,100629,KEGG_ABC transporters,0.9800868686868687,0.03609009713410291,4,Crohn's disease,resection,13
+43,100629,Reactome_Respiratory Electron Transport R-HSA-611105,0.9800021145521147,0.264602828087024,4,Crohn's disease,resection,14
+43,100629,Reactome_Protein Folding R-HSA-391251,0.979162049062049,-0.09491632772068642,4,Crohn's disease,resection,15
+43,100629,Reactome_G Alpha (Q) Signaling Events R-HSA-416476,0.9768134708428825,0.006859061390543475,4,Crohn's disease,resection,16
+43,100629,KEGG_beta-Alanine metabolism,0.9764632996632996,0.05012925310740277,4,Crohn's disease,resection,17
+43,100629,KEGG_Retinol metabolism,0.9761123934036977,0.04054544263041663,4,Crohn's disease,resection,18
+43,100629,KEGG_Cytokine-cytokine receptor interaction,0.9759017473461269,0.8739519645515605,4,Crohn's disease,resection,19
+43,100629,Reactome_Signaling By RAF1 Mutants R-HSA-9656223,0.9758625152625152,0.05719928064472417,4,Crohn's disease,resection,20
+43,103292,Reactome_Cyclin A/B1/B2 Associated Events During G2/M Transition R-HSA-69273,0.9986980392156863,0.24096863954210915,4,Crohn's disease,biopsy,1
+43,103292,Reactome_RHO GTPase Effectors R-HSA-195258,0.9980485768500948,0.29502187495091503,4,Crohn's disease,biopsy,2
+43,103292,KEGG_Oocyte meiosis,0.9966545454545455,0.2465283794424604,4,Crohn's disease,biopsy,3
+43,103292,KEGG_Pentose phosphate pathway,0.9965943354890724,0.23422956372160134,4,Crohn's disease,biopsy,4
+43,103292,Reactome_Deregulated CDK5 Triggers Neurodegenerative Pathways In Alzheimers Disease Models R-HSA-8862803,0.9961285714285715,0.1710667403508051,4,Crohn's disease,biopsy,5
+43,103292,KEGG_Inflammatory bowel disease,0.9953035087719297,0.5318531307610963,4,Crohn's disease,biopsy,6
+43,103292,"Reactome_Cell Cycle, Mitotic R-HSA-69278",0.9952888888888889,0.21342617956296464,4,Crohn's disease,biopsy,7
+43,103292,Reactome_TP53 Regulates Transcription Of Genes Involved In G2 Cell Cycle Arrest R-HSA-6804114,0.9950841698841699,0.24823322482987903,4,Crohn's disease,biopsy,8
+43,103292,Reactome_Cell Recruitment (Pro-Inflammatory Response) R-HSA-9664424,0.9939333333333334,0.19826401956078105,4,Crohn's disease,biopsy,9
+43,103292,Reactome_COPI-independent Golgi-to-ER Retrograde Traffic R-HSA-6811436,0.992883820662768,0.1575467203927717,4,Crohn's disease,biopsy,10
+43,103292,Reactome_Removal Of Flap Intermediate From C-strand R-HSA-174437,0.9920666666666668,0.20245942023197733,4,Crohn's disease,biopsy,11
+43,103292,Reactome_Acyl Chain Remodelling Of PC R-HSA-1482788,0.9917966817496229,0.16456683527732038,4,Crohn's disease,biopsy,12
+43,103292,Reactome_Translocation Of SLC2A4 (GLUT4) To Plasma Membrane R-HSA-1445148,0.991669696969697,0.15590916495112364,4,Crohn's disease,biopsy,13
+43,103292,Reactome_NOTCH1 Intracellular Domain Regulates Transcription R-HSA-2122947,0.9914821289821288,0.0,4,Crohn's disease,biopsy,14
+43,103292,KEGG_Neuroactive ligand-receptor interaction,0.9913269220312698,-0.1726193314797435,4,Crohn's disease,biopsy,15
+43,103292,Reactome_Paradoxical Activation Of RAF Signaling By Kinase Inactive BRAF R-HSA-6802955,0.9912730158730159,0.0,4,Crohn's disease,biopsy,16
+43,103292,Reactome_RHO GTPases Activate CIT R-HSA-5625900,0.9912663492063494,0.19809535788488178,4,Crohn's disease,biopsy,17
+43,103292,Hallmark_Pancreas Beta Cells,0.9912146953405018,0.0,4,Crohn's disease,biopsy,18
+43,103292,Reactome_Interferon Gamma Signaling R-HSA-877300,0.9906090282266754,0.6561083373335862,4,Crohn's disease,biopsy,19
+43,103292,Reactome_RMTs Methylate Histone Arginines R-HSA-3214858,0.9905865825151939,0.0,4,Crohn's disease,biopsy,20
+43,105387,Reactome_SLC Transporter Disorders R-HSA-5619102,0.9983003663003662,-0.002329897923821685,8,Crohn's disease,resection,1
+43,105387,Reactome_Regulation Of TP53 Activity Thru Acetylation R-HSA-6804758,0.9969438483085543,0.002548967178823707,8,Crohn's disease,resection,2
+43,105387,Reactome_Signaling By TGFB Family Members R-HSA-9006936,0.9958931216931216,0.0023475268204868585,8,Crohn's disease,resection,3
+43,105387,Reactome_SUMOylation Of DNA Damage Response And Repair Proteins R-HSA-3108214,0.9947962481962481,0.002222769982504606,8,Crohn's disease,resection,4
+43,105387,Reactome_Bile Acid And Bile Salt Metabolism R-HSA-194068,0.9946085858585858,-0.4771414398503753,8,Crohn's disease,resection,5
+43,105387,Reactome_NOTCH1 Intracellular Domain Regulates Transcription R-HSA-2122947,0.9945289277785033,0.0024475997904656573,8,Crohn's disease,resection,6
+43,105387,Reactome_Metabolism Of Lipids R-HSA-556833,0.994392906685318,-0.0023251282035183524,8,Crohn's disease,resection,7
+43,105387,Hallmark_Bile Acid Metabolism,0.9939412698412698,-0.47801601113412606,8,Crohn's disease,resection,8
+43,105387,Reactome_Budding And Maturation Of HIV Virion R-HSA-162588,0.9920200732600731,-0.06141753285193677,8,Crohn's disease,resection,9
+43,105387,"Reactome_Transport Of Bile Salts And Organic Acids, Metal Ions And Amine Compounds R-HSA-425366",0.9902661263838127,-0.0024012470389868324,8,Crohn's disease,resection,10
+43,105387,Reactome_Inhibition Of DNA Recombination At Telomere R-HSA-9670095,0.9898940476190475,-0.04386551212992794,8,Crohn's disease,resection,11
+43,105387,Reactome_SUMOylation Of Intracellular Receptors R-HSA-4090294,0.9856337450131566,-0.5230085943422765,8,Crohn's disease,resection,12
+43,105387,KEGG_Metabolism of xenobiotics by cytochrome P450,0.9807286248205378,0.0073836017895967665,8,Crohn's disease,resection,13
+43,105387,Reactome_Plasma Lipoprotein Clearance R-HSA-8964043,0.980504449233574,-0.47803656216090795,8,Crohn's disease,resection,14
+43,105387,Reactome_MyD88 Dependent Cascade Initiated On Endosome R-HSA-975155,0.9801773993930845,-0.0009774144927474585,8,Crohn's disease,resection,15
+43,105387,Reactome_Toll Like Receptor 7/8 (TLR7/8) Cascade R-HSA-168181,0.9801773993930845,-0.0009774144927474585,8,Crohn's disease,resection,16
+43,105387,Reactome_Toll Like Receptor 9 (TLR9) Cascade R-HSA-168138,0.9801773993930845,-0.0009774144927474585,8,Crohn's disease,resection,17
+43,105387,KEGG_Pentose phosphate pathway,0.9799826354909839,0.14168356257244258,8,Crohn's disease,resection,18
+43,105387,Reactome_Formation Of ATP By Chemiosmotic Coupling R-HSA-163210,0.9749710061710064,-0.2622525220674767,8,Crohn's disease,resection,19
+43,105387,Reactome_NOD1/2 Signaling Pathway R-HSA-168638,0.9748238539238536,0.04241434224986277,8,Crohn's disease,resection,20
+43,105446,Reactome_Signaling By TGF-beta Receptor Complex R-HSA-170834,0.9966,0.0,6,Crohn's disease,biopsy,1
+43,105446,Reactome_Gap-filling DNA Repair Synthesis And Ligation In TC-NER R-HSA-6782210,0.9965470085470084,-0.04458558509783448,6,Crohn's disease,biopsy,2
+43,105446,Reactome_Regulation Of TP53 Activity Thru Acetylation R-HSA-6804758,0.9965248677248678,0.0,6,Crohn's disease,biopsy,3
+43,105446,Reactome_NOTCH1 Intracellular Domain Regulates Transcription R-HSA-2122947,0.9961619047619048,0.0,6,Crohn's disease,biopsy,4
+43,105446,Reactome_Constitutive Signaling By NOTCH1 HD+PEST Domain Mutants R-HSA-2894862,0.9961,0.0,6,Crohn's disease,biopsy,5
+43,105446,Reactome_Anti-inflammatory Response Favoring Leishmania Infection R-HSA-9662851,0.9951032967032967,0.04536848823173568,6,Crohn's disease,biopsy,6
+43,105446,Reactome_Signaling By SCF-KIT R-HSA-1433557,0.9950730158730159,0.24362803783121112,6,Crohn's disease,biopsy,7
+43,105446,Reactome_Adaptive Immune System R-HSA-1280218,0.9943982683982684,0.28316851385477754,6,Crohn's disease,biopsy,8
+43,105446,KEGG_beta-Alanine metabolism,0.993969696969697,0.0,6,Crohn's disease,biopsy,9
+43,105446,Reactome_Mitophagy R-HSA-5205647,0.9937838095238095,-0.1502521678689309,6,Crohn's disease,biopsy,10
+43,105446,Reactome_Macroautophagy R-HSA-1632852,0.9936441745389112,-0.18192330173335355,6,Crohn's disease,biopsy,11
+43,105446,KEGG_Human papillomavirus infection,0.9934847585163374,0.23304035908445805,6,Crohn's disease,biopsy,12
+43,105446,Reactome_Dual Incision In TC-NER R-HSA-6782135,0.9934149824032178,-0.043250680208802995,6,Crohn's disease,biopsy,13
+43,105446,Reactome_Resolution Of D-loop Structures Thru Holliday Junction Intermediates R-HSA-5693568,0.9933854582693293,0.06020666307094639,6,Crohn's disease,biopsy,14
+43,105446,Reactome_mRNA Capping R-HSA-72086,0.9933666454013822,0.0,6,Crohn's disease,biopsy,15
+43,105446,Reactome_Kinesins R-HSA-983189,0.9933161172161173,0.058107564497272744,6,Crohn's disease,biopsy,16
+43,105446,Reactome_HIV Life Cycle R-HSA-162587,0.9932479853479856,0.0,6,Crohn's disease,biopsy,17
+43,105446,KEGG_ABC transporters,0.9930585858585859,0.0,6,Crohn's disease,biopsy,18
+43,105446,Reactome_Positive Epigenetic Regulation Of rRNA Expression R-HSA-5250913,0.9930230769230769,0.0,6,Crohn's disease,biopsy,19
+43,105446,Reactome_Signaling By NTRKs R-HSA-166520,0.9929502645502646,0.054828113130795865,6,Crohn's disease,biopsy,20
+43,105569,Hallmark_KRAS Signaling Up,0.9975748792270532,0.305782882175615,5,Crohn's disease,resection,1
+43,105569,KEGG_Antigen processing and presentation,0.9955238095238095,0.8993935796261477,5,Crohn's disease,resection,2
+43,105569,KEGG_Leishmaniasis,0.9952407407407406,0.7054283425636267,5,Crohn's disease,resection,3
+43,105569,Reactome_Telomere Extension By Telomerase R-HSA-171319,0.9950545454545455,0.18372206006113712,5,Crohn's disease,resection,4
+43,105569,Reactome_Signaling By Rho GTPases R-HSA-194315,0.9943333333333334,0.20263372094038498,5,Crohn's disease,resection,5
+43,105569,Reactome_Cyclin A/B1/B2 Associated Events During G2/M Transition R-HSA-69273,0.994182546583851,0.19200678222487003,5,Crohn's disease,resection,6
+43,105569,KEGG_Hematopoietic cell lineage,0.9940726139320947,0.7788755335764959,5,Crohn's disease,resection,7
+43,105569,Reactome_Protein Folding R-HSA-391251,0.9929152409681821,-0.13408188692336342,5,Crohn's disease,resection,8
+43,105569,KEGG_Oocyte meiosis,0.9923376623376624,0.1938534019826417,5,Crohn's disease,resection,9
+43,105569,Reactome_RHO GTPase Effectors R-HSA-195258,0.992225165077366,0.2652115248537841,5,Crohn's disease,resection,10
+43,105569,Hallmark_Allograft Rejection,0.9904951936951938,0.7337584059274914,5,Crohn's disease,resection,11
+43,105569,Reactome_HCMV Infection R-HSA-9609646,0.9903857057974705,0.16942181474642598,5,Crohn's disease,resection,12
+43,105569,KEGG_Inflammatory bowel disease,0.9895440115440115,0.6850314279800421,5,Crohn's disease,resection,13
+43,105569,Reactome_Association Of TriC/CCT With Target Proteins During Biosynthesis R-HSA-390471,0.9892736884947413,-0.10865647804946592,5,Crohn's disease,resection,14
+43,105569,Reactome_HDACs Deacetylate Histones R-HSA-3214815,0.9886362046538518,0.07052774670278576,5,Crohn's disease,resection,15
+43,105569,Reactome_VEGFA-VEGFR2 Pathway R-HSA-4420097,0.9884131868131869,0.25697231503778883,5,Crohn's disease,resection,16
+43,105569,Reactome_HIV Infection R-HSA-162906,0.9880430992107635,0.21473675780335685,5,Crohn's disease,resection,17
+43,105569,Reactome_Meiosis R-HSA-1500620,0.9880333333333333,0.004051712101945113,5,Crohn's disease,resection,18
+43,105569,KEGG_Toxoplasmosis,0.9876098947564065,0.6907573144902889,5,Crohn's disease,resection,19
+43,105569,Reactome_Signaling By TGFB Family Members R-HSA-9006936,0.9872483405483404,0.0036940009683782064,5,Crohn's disease,resection,20
+43,110201,KEGG_Neutrophil extracellular trap formation,0.9922811901100499,0.032549011893777555,3,Crohn's disease,resection,1
+43,110201,Reactome_Degradation Of GLI2 By Proteasome R-HSA-5610783,0.9922018804518804,0.27906904889793266,3,Crohn's disease,resection,2
+43,110201,Reactome_GLI3 Is Processed To GLI3R By Proteasome R-HSA-5610785,0.9922018804518804,0.27906904889793266,3,Crohn's disease,resection,3
+43,110201,KEGG_Inflammatory bowel disease,0.990600985221675,1.0364627230252734,3,Crohn's disease,resection,4
+43,110201,KEGG_Th17 cell differentiation,0.9894155844155844,0.7659091797240436,3,Crohn's disease,resection,5
+43,110201,Reactome_Regulation Of TP53 Activity Thru Acetylation R-HSA-6804758,0.9832623164902882,0.003278650795360158,3,Crohn's disease,resection,6
+43,110201,Reactome_Initiation Of Nuclear Envelope (NE) Reformation R-HSA-2995383,0.9826556657469699,0.07407251559036697,3,Crohn's disease,resection,7
+43,110201,Reactome_Anti-inflammatory Response Favoring Leishmania Infection R-HSA-9662851,0.982297757189684,0.02242175004814815,3,Crohn's disease,resection,8
+43,110201,KEGG_Hematopoietic cell lineage,0.9795557281798662,0.9834348025816099,3,Crohn's disease,resection,9
+43,110201,KEGG_Natural killer cell mediated cytotoxicity,0.9790032296427341,0.6145664487130403,3,Crohn's disease,resection,10
+43,110201,Reactome_Interferon Signaling R-HSA-913531,0.978257909926331,0.98053242541341,3,Crohn's disease,resection,11
+43,110201,KEGG_Epstein-Barr virus infection,0.9768214785214785,1.0312554828655043,3,Crohn's disease,resection,12
+43,110201,KEGG_Toxoplasmosis,0.9738142684262928,1.0149150295304805,3,Crohn's disease,resection,13
+43,110201,KEGG_Viral myocarditis,0.9723172679172679,1.140407895241219,3,Crohn's disease,resection,14
+43,110201,KEGG_Th1 and Th2 cell differentiation,0.9700071790999933,0.8324251499477188,3,Crohn's disease,resection,15
+43,110201,Reactome_FCGR3A-mediated IL10 Synthesis R-HSA-9664323,0.9682586160462632,0.031147368880573602,3,Crohn's disease,resection,16
+43,110201,Reactome_Toll Like Receptor 3 (TLR3) Cascade R-HSA-168164,0.9672091776367991,-0.009097839952646063,3,Crohn's disease,resection,17
+43,110201,KEGG_Systemic lupus erythematosus,0.9668087906716938,1.029054204687965,3,Crohn's disease,resection,18
+43,110201,KEGG_Inflammatory mediator regulation of TRP channels,0.9665478995726747,-0.010035838231919256,3,Crohn's disease,resection,19
+43,110201,Hallmark_Allograft Rejection,0.9656877344877345,1.0779383254183292,3,Crohn's disease,resection,20
+43,1107081,Reactome_Signaling By NOTCH1 R-HSA-1980143,0.9844367201426024,0.004787301571384256,4,normal,biopsy,1
+43,1107081,Reactome_RHOJ GTPase Cycle R-HSA-9013409,0.984029559570864,0.010568903146066013,4,normal,biopsy,2
+43,1107081,Reactome_PPARA Activates Gene Expression R-HSA-1989781,0.9837490805557956,0.008328213977809917,4,normal,biopsy,3
+43,1107081,Reactome_Regulation Of Lipid Metabolism By PPARalpha R-HSA-400206,0.9830207070707071,0.008328213977809917,4,normal,biopsy,4
+43,1107081,Reactome_Constitutive Signaling By NOTCH1 HD+PEST Domain Mutants R-HSA-2894862,0.9829937783147087,0.004895606969792885,4,normal,biopsy,5
+43,1107081,KEGG_Pentose phosphate pathway,0.9812043088490456,0.35219724392535545,4,normal,biopsy,6
+43,1107081,KEGG_Fc gamma R-mediated phagocytosis,0.9804365381643217,0.26044689253206854,4,normal,biopsy,7
+43,1107081,Reactome_RIPK1-mediated Regulated Necrosis R-HSA-5213460,0.9758355644355645,-0.008510194007649085,4,normal,biopsy,8
+43,1107081,Reactome_Regulation Of Necroptotic Cell Death R-HSA-5675482,0.9758355644355645,-0.008510194007649085,4,normal,biopsy,9
+43,1107081,Reactome_Interleukin-17 Signaling R-HSA-448424,0.9729532586667266,-0.009771082451040013,4,normal,biopsy,10
+43,1107081,Reactome_MAP Kinase Activation R-HSA-450294,0.9729532586667266,-0.009771082451040013,4,normal,biopsy,11
+43,1107081,Reactome_HSP90 Chaperone Cycle For Steroid Hormone Receptors (SHR) In Presence Of Ligand R-HSA-3371497,0.9645030724367043,-0.286499604871671,4,normal,biopsy,12
+43,1107081,KEGG_Adherens junction,0.9619691987750811,0.26570365165335463,4,normal,biopsy,13
+43,1107081,Reactome_Signaling By NOTCH R-HSA-157118,0.9619176953314885,0.3754911244746392,4,normal,biopsy,14
+43,1107081,Reactome_G2/M Checkpoints R-HSA-69481,0.9597557224910165,0.22907161317923846,4,normal,biopsy,15
+43,1107081,KEGG_Aldosterone-regulated sodium reabsorption,0.9518325398679633,-0.044399611002345886,4,normal,biopsy,16
+43,1107081,Reactome_Signaling By FGFR4 R-HSA-5654743,0.9509537805347844,-0.05730869942996417,4,normal,biopsy,17
+43,1107081,Reactome_Cell-Cell Communication R-HSA-1500931,0.9456191586191588,0.10202590930052828,4,normal,biopsy,18
+43,1107081,Reactome_Downregulation Of SMAD2/3:SMAD4 Transcriptional Activity R-HSA-2173795,0.9442595959595961,0.0,4,normal,biopsy,19
+43,1107081,KEGG_Transcriptional misregulation in cancer,0.9407418470418473,0.0,4,normal,biopsy,20
+43,110748,Reactome_Kinesins R-HSA-983189,0.9986285714285715,0.062018487902204114,3,Crohn's disease,resection,1
+43,110748,Reactome_Transcription Of E2F Targets Under Negative Control By DREAM Complex R-HSA-1362277,0.9973095238095239,0.05541139391392295,3,Crohn's disease,resection,2
+43,110748,Reactome_HDR Thru Single Strand Annealing (SSA) R-HSA-5685938,0.9964063492063493,0.05510063835178804,3,Crohn's disease,resection,3
+43,110748,KEGG_Inflammatory bowel disease,0.9959501915708812,1.012596771286981,3,Crohn's disease,resection,4
+43,110748,KEGG_Viral protein interaction with cytokine and cytokine receptor,0.9956345029239766,0.39857938252513464,3,Crohn's disease,resection,5
+43,110748,Reactome_Class A/1 (Rhodopsin-like Receptors) R-HSA-373076,0.9953555555555555,0.45548092344758717,3,Crohn's disease,resection,6
+43,110748,KEGG_Progesterone-mediated oocyte maturation,0.9952857142857143,0.06192155895971467,3,Crohn's disease,resection,7
+43,110748,KEGG_Mitophagy,0.9938087768440709,-0.06250283386372439,3,Crohn's disease,resection,8
+43,110748,Reactome_NEP/NS2 Interacts With Cellular Export Machinery R-HSA-168333,0.9927333333333332,0.05439029099817508,3,Crohn's disease,resection,9
+43,110748,Reactome_Transcription Of E2F Targets Under Negative Control By P107 (RBL1) And P130 (RBL2) In Complex With HDAC1 R-HSA-1362300,0.9922333333333333,0.06295599068197892,3,Crohn's disease,resection,10
+43,110748,Reactome_Processing Of Capped Intronless Pre-mRNA R-HSA-75067,0.9921269841269842,0.05641051236335267,3,Crohn's disease,resection,11
+43,110748,Reactome_RHO GTPases Activate Formins R-HSA-5663220,0.9920409017713365,0.19473890918103837,3,Crohn's disease,resection,12
+43,110748,Reactome_Mitotic Prophase R-HSA-68875,0.9915143434343433,0.05250368751263677,3,Crohn's disease,resection,13
+43,110748,Reactome_Positive Epigenetic Regulation Of rRNA Expression R-HSA-5250913,0.9912995670995672,0.055425464404199515,3,Crohn's disease,resection,14
+43,110748,Reactome_Phosphorylation Of APC/C R-HSA-176412,0.9904793650793651,0.0540747621320856,3,Crohn's disease,resection,15
+43,110748,Reactome_TP53 Regulates Transcription Of Cell Cycle Genes R-HSA-6791312,0.9904682539682539,0.06125229024226907,3,Crohn's disease,resection,16
+43,110748,Reactome_TP53 Regulates Transcription Of Genes Involved In G2 Cell Cycle Arrest R-HSA-6804114,0.990375916803503,0.06832114880963447,3,Crohn's disease,resection,17
+43,110748,KEGG_p53 signaling pathway,0.9900424242424241,0.05272902830665847,3,Crohn's disease,resection,18
+43,110748,Reactome_RHO GTPase Effectors R-HSA-195258,0.9889183261183261,0.21665251839548577,3,Crohn's disease,resection,19
+43,110748,Reactome_NOTCH3 Activation And Transmission Of Signal To Nucleus R-HSA-9013507,0.9887051588033333,-0.06244358730112371,3,Crohn's disease,resection,20
+43,110763,Reactome_Mitotic G1 Phase And G1/S Transition R-HSA-453279,0.9947432482721955,0.23455960954034005,0,normal,resection,1
+43,110763,Reactome_Apoptosis R-HSA-109581,0.9936021872983509,0.25429823206330116,0,normal,resection,2
+43,110763,Reactome_Interleukin-12 Family Signaling R-HSA-447115,0.9932370098271818,0.2564282556151106,0,normal,resection,3
+43,110763,Reactome_Programmed Cell Death R-HSA-5357801,0.9915042998617051,0.26041861189026594,0,normal,resection,4
+43,110763,Reactome_PPARA Activates Gene Expression R-HSA-1989781,0.9913115377060469,0.007029235837744271,0,normal,resection,5
+43,110763,Reactome_Regulation Of Lipid Metabolism By PPARalpha R-HSA-400206,0.9913115377060469,0.007029235837744271,0,normal,resection,6
+43,110763,Reactome_Formation Of Incision Complex In GG-NER R-HSA-5696395,0.9900079051383399,-0.23127163766451217,0,normal,resection,7
+43,110763,Reactome_Metalloprotease DUBs R-HSA-5689901,0.9893376623376621,-0.24573727031691284,0,normal,resection,8
+43,110763,Reactome_Mitochondrial Translation Initiation R-HSA-5368286,0.9891660609857978,-0.5226727110128696,0,normal,resection,9
+43,110763,Reactome_Mitochondrial Translation R-HSA-5368287,0.9890212197159567,-0.534393422429793,0,normal,resection,10
+43,110763,Reactome_Host Interactions Of HIV Factors R-HSA-162909,0.988548841523861,0.2950054503770907,0,normal,resection,11
+43,110763,Reactome_Recruitment And ATM-mediated Phosphorylation Of Repair And Signal Proteins At DNA Double Strand Breaks R-HSA-5693565,0.9857342284040053,-0.25110437834703936,0,normal,resection,12
+43,110763,Reactome_DNA Double Strand Break Response R-HSA-5693606,0.9857333885438233,-0.25932197970295023,0,normal,resection,13
+43,110763,Reactome_Metabolism Of Nucleotides R-HSA-15869,0.9852373262114211,0.2389832204861098,0,normal,resection,14
+43,110763,Reactome_Mitochondrial Translation Elongation R-HSA-5389840,0.9829691384638756,-0.5736269799594041,0,normal,resection,15
+43,110763,Reactome_Homologous DNA Pairing And Strand Exchange R-HSA-5693579,0.9801062049062049,0.10707237501335758,0,normal,resection,16
+43,110763,Reactome_Mitochondrial Translation Termination R-HSA-5419276,0.9795611832611831,-0.5735048706164585,0,normal,resection,17
+43,110763,Reactome_Defective Homologous Recombination Repair (HRR) Due To BRCA2 Loss Of Function R-HSA-9701190,0.9794693195693194,0.11151278788674643,0,normal,resection,18
+43,110763,Reactome_Glycosaminoglycan Metabolism R-HSA-1630316,0.9793173396249035,0.2135216624271809,0,normal,resection,19
+43,110763,Reactome_DARPP-32 Events R-HSA-180024,0.9773658181411177,0.18866654907817068,0,normal,resection,20
+43,1108107,KEGG_Chagas disease,0.9961666666666668,0.3871886151059904,8,normal,biopsy,1
+43,1108107,Hallmark_Bile Acid Metabolism,0.9956555555555555,-0.40505132548758715,8,normal,biopsy,2
+43,1108107,Reactome_RHOQ GTPase Cycle R-HSA-9013406,0.9915808754723864,0.27466146292040805,8,normal,biopsy,3
+43,1108107,Reactome_Bile Acid And Bile Salt Metabolism R-HSA-194068,0.991199062049062,-0.37195222532553734,8,normal,biopsy,4
+43,1108107,Reactome_Cell-Cell Communication R-HSA-1500931,0.9905863668306791,0.5184656634444802,8,normal,biopsy,5
+43,1108107,Reactome_Peroxisomal Protein Import R-HSA-9033241,0.9900460317460318,-0.3798585156102953,8,normal,biopsy,6
+43,1108107,Reactome_Cytosolic Sulfonation Of Small Molecules R-HSA-156584,0.9891544973544973,-0.3752740278028222,8,normal,biopsy,7
+43,1108107,Reactome_RHOB GTPase Cycle R-HSA-9013026,0.9885200662083014,0.2948643584181481,8,normal,biopsy,8
+43,1108107,KEGG_VEGF signaling pathway,0.9880276749566224,0.36172907174485686,8,normal,biopsy,9
+43,1108107,KEGG_Amino sugar and nucleotide sugar metabolism,0.9879081147610559,0.41343438518871906,8,normal,biopsy,10
+43,1108107,KEGG_Leukocyte transendothelial migration,0.9876284135918282,0.5088986818097353,8,normal,biopsy,11
+43,1108107,Reactome_Downstream Signaling Of Activated FGFR2 R-HSA-5654696,0.987532756132756,-0.3711028786087394,8,normal,biopsy,12
+43,1108107,Reactome_Regulation Of FZD By Ubiquitination R-HSA-4641263,0.985861815961816,-0.36272243226293127,8,normal,biopsy,13
+43,1108107,Reactome_Phase I - Functionalization Of Compounds R-HSA-211945,0.985430339503532,-0.5126062058139831,8,normal,biopsy,14
+43,1108107,Reactome_Negative Regulation Of FGFR4 Signaling R-HSA-5654733,0.9854251082251083,-0.5400872359018887,8,normal,biopsy,15
+43,1108107,Reactome_SUMOylation Of Intracellular Receptors R-HSA-4090294,0.9851004116798232,-0.4364258981469713,8,normal,biopsy,16
+43,1108107,Reactome_Signaling By FGFR3 R-HSA-5654741,0.984806824548001,-0.3694632325104315,8,normal,biopsy,17
+43,1108107,Reactome_Class I Peroxisomal Membrane Protein Import R-HSA-9603798,0.9843142857142857,-0.3508382510810869,8,normal,biopsy,18
+43,1108107,Reactome_Non-integrin membrane-ECM Interactions R-HSA-3000171,0.9835211506546192,0.45851792183143486,8,normal,biopsy,19
+43,1108107,Reactome_Keratinization R-HSA-6805567,0.9833681096681096,0.3847656723484976,8,normal,biopsy,20
+43,1108108,Reactome_Signaling By Nuclear Receptors R-HSA-9006931,0.9710814724900023,-0.01775633548117356,5,normal,biopsy,1
+43,1108108,Reactome_SARS-CoV-2 Infection R-HSA-9694516,0.9550678019337867,0.03845391769747843,5,normal,biopsy,2
+43,1108108,KEGG_Allograft rejection,0.9519308305975173,1.4625056145008561,5,normal,biopsy,3
+43,1108108,KEGG_Autoimmune thyroid disease,0.9505189058705313,1.4645395980946376,5,normal,biopsy,4
+43,1108108,Reactome_RHOBTB GTPase Cycle R-HSA-9706574,0.945134118513066,-0.5991524241446767,5,normal,biopsy,5
+43,1108108,Reactome_IGF1R Signaling Cascade R-HSA-2428924,0.9429844192809091,-0.11219446033691984,5,normal,biopsy,6
+43,1108108,Reactome_Signaling By Type 1 Insulin-like Growth Factor 1 Receptor (IGF1R) R-HSA-2404192,0.9429844192809091,-0.11219446033691984,5,normal,biopsy,7
+43,1108108,Reactome_Platelet Homeostasis R-HSA-418346,0.9395232045280708,-0.00020970281332676803,5,normal,biopsy,8
+43,1108108,Hallmark_UV Response Up,0.9384740908996128,0.06515459361007889,5,normal,biopsy,9
+43,1108108,Reactome_Pyruvate Metabolism And Citric Acid (TCA) Cycle R-HSA-71406,0.9345982319830397,0.09023415180530348,5,normal,biopsy,10
+43,1108108,KEGG_GABAergic synapse,0.9196194567446283,-0.01279624996963389,5,normal,biopsy,11
+43,1108108,Hallmark_TNF-alpha Signaling via NF-kB,0.9176869762695586,0.7505886824589337,5,normal,biopsy,12
+43,1108108,Hallmark_Fatty Acid Metabolism,0.9162132556332553,0.09893407863936449,5,normal,biopsy,13
+43,1108108,Reactome_Regulation Of Signaling By CBL R-HSA-912631,0.9123527157412072,0.09276017542960743,5,normal,biopsy,14
+43,1108108,Reactome_Insulin Receptor Signaling Cascade R-HSA-74751,0.9102074458874462,-0.09673225887661,5,normal,biopsy,15
+43,1108108,Reactome_Metabolism Of Steroid Hormones R-HSA-196071,0.9075370864429689,-0.09572972364723682,5,normal,biopsy,16
+43,1108108,Reactome_CD209 (DC-SIGN) Signaling R-HSA-5621575,0.9066560749192331,0.08999265276920218,5,normal,biopsy,17
+43,1108108,KEGG_Graft-versus-host disease,0.905588954913573,1.4320519533695488,5,normal,biopsy,18
+43,1108108,Reactome_Regulation Of FZD By Ubiquitination R-HSA-4641263,0.9040151535152154,-0.09701473369620121,5,normal,biopsy,19
+43,1108108,Reactome_HDMs Demethylate Histones R-HSA-3214842,0.9007435394670689,0.08869031446949552,5,normal,biopsy,20
+43,1108121,Reactome_G Alpha (Z) Signaling Events R-HSA-418597,0.9965616959064327,0.023150357371893943,6,normal,biopsy,1
+43,1108121,Reactome_Selective Autophagy R-HSA-9663891,0.9951267676767677,-0.1805334345918905,6,normal,biopsy,2
+43,1108121,Reactome_G Alpha (I) Signaling Events R-HSA-418594,0.994963492063492,0.5406238205627573,6,normal,biopsy,3
+43,1108121,Reactome_CTLA4 Inhibitory Signaling R-HSA-389513,0.9949363636363636,0.02284647518605489,6,normal,biopsy,4
+43,1108121,Reactome_Signaling By EGFR R-HSA-177929,0.9949363408521303,-0.06336154641300189,6,normal,biopsy,5
+43,1108121,Reactome_Peroxisomal Lipid Metabolism R-HSA-390918,0.9944328468466399,0.028415996901744185,6,normal,biopsy,6
+43,1108121,KEGG_Human papillomavirus infection,0.9938542124542125,0.5357389239839933,6,normal,biopsy,7
+43,1108121,Reactome_Signaling By NTRKs R-HSA-166520,0.9937945708287813,0.007599329444324832,6,normal,biopsy,8
+43,1108121,KEGG_TNF signaling pathway,0.9934342424242426,0.5105987139792328,6,normal,biopsy,9
+43,1108121,KEGG_Gap junction,0.9918805346700084,-0.06402057290169501,6,normal,biopsy,10
+43,1108121,Reactome_Cell Junction Organization R-HSA-446728,0.9915060606060605,0.44490494127321056,6,normal,biopsy,11
+43,1108121,Reactome_Transcriptional Regulation Of White Adipocyte Differentiation R-HSA-381340,0.9905330549901756,-0.05952447978843904,6,normal,biopsy,12
+43,1108121,Reactome_FCGR3A-mediated IL10 Synthesis R-HSA-9664323,0.9895519444502096,0.07671025886541515,6,normal,biopsy,13
+43,1108121,Reactome_RHOBTB2 GTPase Cycle R-HSA-9013418,0.9882723360689306,-0.020873535402342994,6,normal,biopsy,14
+43,1108121,Reactome_Peptide Ligand-Binding Receptors R-HSA-375276,0.9882272283272284,0.5705342285802704,6,normal,biopsy,15
+43,1108121,Reactome_Signaling By High-Kinase Activity BRAF Mutants R-HSA-6802948,0.988134518058431,0.031188378122645244,6,normal,biopsy,16
+43,1108121,Reactome_Global Genome Nucleotide Excision Repair (GG-NER) R-HSA-5696399,0.988,-0.2116165648906396,6,normal,biopsy,17
+43,1108121,Reactome_Gluconeogenesis R-HSA-70263,0.987551492372362,0.025924581046883537,6,normal,biopsy,18
+43,1108121,Reactome_HIV Transcription Initiation R-HSA-167161,0.9868830855939551,-0.023460511534780452,6,normal,biopsy,19
+43,1108121,Reactome_B-WICH Complex Positively Regulates rRNA Expression R-HSA-5250924,0.9868126984126986,-0.020668154931189054,6,normal,biopsy,20
+43,1108152,Reactome_Initiation Of Nuclear Envelope (NE) Reformation R-HSA-2995383,0.9836556657469699,0.07469248026949554,3,normal,biopsy,1
+43,1108152,Reactome_Developmental Biology R-HSA-1266738,0.9826245723940248,-0.10576558977770245,3,normal,biopsy,2
+43,1108152,"Reactome_Nucleotide-binding Domain, Leucine Rich Repeat Containing NLR Signaling Pathways R-HSA-168643",0.9825761793761794,0.0954294133581517,3,normal,biopsy,3
+43,1108152,Reactome_Regulation Of HSF1-mediated Heat Shock Response R-HSA-3371453,0.9790635438763141,-0.9000224666839794,3,normal,biopsy,4
+43,1108152,Reactome_HSF1-dependent Transactivation R-HSA-3371571,0.9773678873849788,-0.2651069759885634,3,normal,biopsy,5
+43,1108152,Reactome_Notch-HLH Transcription Pathway R-HSA-350054,0.9734292207792206,0.09674224579355394,3,normal,biopsy,6
+43,1108152,Reactome_Cellular Response To Heat Stress R-HSA-3371556,0.9730780488792253,-0.8849818319523394,3,normal,biopsy,7
+43,1108152,Reactome_Cholesterol Biosynthesis R-HSA-191273,0.9707068047894132,-0.5768628931622066,3,normal,biopsy,8
+43,1108152,Reactome_NOD1/2 Signaling Pathway R-HSA-168638,0.9698714160803674,0.08753580287659755,3,normal,biopsy,9
+43,1108152,Reactome_IGF1R Signaling Cascade R-HSA-2428924,0.9697269653510474,-0.08465336440792297,3,normal,biopsy,10
+43,1108152,Reactome_Signaling By Type 1 Insulin-like Growth Factor 1 Receptor (IGF1R) R-HSA-2404192,0.9697269653510474,-0.08465336440792297,3,normal,biopsy,11
+43,1108152,Reactome_G2/M DNA Damage Checkpoint R-HSA-69473,0.9662860530537001,0.06660685346033023,3,normal,biopsy,12
+43,1108152,Reactome_Mitochondrial Translation Termination R-HSA-5419276,0.9606255966255963,-0.6279636645494956,3,normal,biopsy,13
+43,1108152,Reactome_Glycosaminoglycan Metabolism R-HSA-1630316,0.9600833416583417,0.45056057551776046,3,normal,biopsy,14
+43,1108152,Reactome_Metabolism Of RNA R-HSA-8953854,0.953059091636333,-0.1220419903931751,3,normal,biopsy,15
+43,1108152,Reactome_Aquaporin-mediated Transport R-HSA-445717,0.9473697226150289,0.00817104603988863,3,normal,biopsy,16
+43,1108152,Reactome_Vasopressin Regulates Renal Water Homeostasis Via Aquaporins R-HSA-432040,0.9473697226150289,0.00817104603988863,3,normal,biopsy,17
+43,1108152,Hallmark_G2-M Checkpoint,0.9430890786036028,0.04743460071557497,3,normal,biopsy,18
+43,1108152,Reactome_Unattached Kinetochores Signal Amplification Via A MAD2 Inhibitory Signal R-HSA-141444,0.9417514374514375,0.07663550264802028,3,normal,biopsy,19
+43,1108152,KEGG_Complement and coagulation cascades,0.9413945504993801,1.522930076035643,3,normal,biopsy,20
+43,1108156,Reactome_Regulation Of MECP2 Expression And Activity R-HSA-9022692,0.9974772486772486,-0.008625632994747624,2,normal,biopsy,1
+43,1108156,KEGG_Dopaminergic synapse,0.9972285714285714,-0.005105586939578353,2,normal,biopsy,2
+43,1108156,KEGG_Phosphatidylinositol signaling system,0.9967777777777778,-0.007859781628435482,2,normal,biopsy,3
+43,1108156,Reactome_Ion Transport By P-type ATPases R-HSA-936837,0.9956190476190477,0.10248076972812571,2,normal,biopsy,4
+43,1108156,Reactome_Post NMDA Receptor Activation Events R-HSA-438064,0.9949950310559007,-0.008611192208828762,2,normal,biopsy,5
+43,1108156,Reactome_Paracetamol ADME R-HSA-9753281,0.9931,0.015092403279187889,2,normal,biopsy,6
+43,1108156,KEGG_Shigellosis,0.992316217116217,0.2552134183360191,2,normal,biopsy,7
+43,1108156,Reactome_DNA Damage Bypass R-HSA-73893,0.9922906910083381,0.008851745531236669,2,normal,biopsy,8
+43,1108156,Reactome_IGF1R Signaling Cascade R-HSA-2428924,0.9922857142857143,-0.10844159322164798,2,normal,biopsy,9
+43,1108156,Reactome_Signaling By Type 1 Insulin-like Growth Factor 1 Receptor (IGF1R) R-HSA-2404192,0.9922857142857143,-0.10844159322164798,2,normal,biopsy,10
+43,1108156,Reactome_Synthesis Of PC R-HSA-1483191,0.9922454545454544,0.10011670338705382,2,normal,biopsy,11
+43,1108156,Reactome_Mitochondrial Calcium Ion Transport R-HSA-8949215,0.9921665223665225,0.10441022979148662,2,normal,biopsy,12
+43,1108156,KEGG_GnRH signaling pathway,0.9918133376427495,-0.005456117134371149,2,normal,biopsy,13
+43,1108156,Reactome_mTORC1-mediated Signaling R-HSA-166208,0.9914857142857144,0.10059934782564285,2,normal,biopsy,14
+43,1108156,Reactome_RHO GTPases Activate PAKs R-HSA-5627123,0.9913956376956378,0.09924911394506702,2,normal,biopsy,15
+43,1108156,Hallmark_Pancreas Beta Cells,0.9913006792554657,0.0011944947417950329,2,normal,biopsy,16
+43,1108156,KEGG_Chemical carcinogenesis,0.9912727755904226,-0.005293347562142536,2,normal,biopsy,17
+43,1108156,KEGG_Melanogenesis,0.9912214158390629,-0.005262672162284068,2,normal,biopsy,18
+43,1108156,Reactome_Formation Of Early Elongation Complex R-HSA-113418,0.9907728937728939,-0.014677425611774616,2,normal,biopsy,19
+43,1108156,KEGG_Aminoacyl-tRNA biosynthesis,0.9906190476190476,-0.012987272314560282,2,normal,biopsy,20
+43,111891,Reactome_Mitochondrial Translation Elongation R-HSA-5389840,1.0,-0.5187058177458717,7,normal,resection,1
+43,111891,Reactome_PINK1-PRKN Mediated Mitophagy R-HSA-5205685,0.9984262462175507,-0.5874342860015066,7,normal,resection,2
+43,111891,Reactome_MHC Class II Antigen Presentation R-HSA-2132295,0.9941046861184791,1.0424839551550584,7,normal,resection,3
+43,111891,KEGG_Staphylococcus aureus infection,0.9940846548188652,1.1558836532423107,7,normal,resection,4
+43,111891,KEGG_Intestinal immune network for IgA production,0.9925072672425613,1.0697548599635136,7,normal,resection,5
+43,111891,Reactome_Interferon Gamma Signaling R-HSA-877300,0.9906832092638543,1.350382672074039,7,normal,resection,6
+43,111891,Hallmark_Interferon Gamma Response,0.9901136005546101,1.475059448809716,7,normal,resection,7
+43,111891,KEGG_Type I diabetes mellitus,0.9898917748917748,1.4386019490945694,7,normal,resection,8
+43,111891,KEGG_Cell adhesion molecules,0.9880753222197347,1.3790508418472371,7,normal,resection,9
+43,111891,KEGG_Rheumatoid arthritis,0.9870968404144876,1.2637364617570161,7,normal,resection,10
+43,111891,KEGG_Inflammatory bowel disease,0.986353058535667,1.14907272939308,7,normal,resection,11
+43,111891,Reactome_Protein Localization R-HSA-9609507,0.984290233227385,-0.4455400705267524,7,normal,resection,12
+43,111891,KEGG_Th1 and Th2 cell differentiation,0.9842733766233766,1.028267232359248,7,normal,resection,13
+43,111891,KEGG_Systemic lupus erythematosus,0.9816667106287243,1.1841378745409534,7,normal,resection,14
+43,111891,KEGG_Amyotrophic lateral sclerosis,0.9816058316080054,-0.3628583389944917,7,normal,resection,15
+43,111891,Reactome_Mitochondrial Translation R-HSA-5368287,0.9801658514538449,-0.3804157020572176,7,normal,resection,16
+43,111891,Reactome_Mitochondrial Translation Termination R-HSA-5419276,0.9792054463836817,-0.7136543614489076,7,normal,resection,17
+43,111891,Reactome_rRNA Modification In Nucleus And Cytosol R-HSA-6790901,0.9771525464731349,-0.7352902593951731,7,normal,resection,18
+43,111891,KEGG_Hematopoietic cell lineage,0.9766806371990582,1.1321185268295273,7,normal,resection,19
+43,111891,Reactome_Role Of Nef In HIV-1 Replication And Disease Pathogenesis R-HSA-164952,0.9764854519749255,0.5629920816956367,7,normal,resection,20
+43,112584,KEGG_Oocyte meiosis,1.0,0.23560136478581795,1,Crohn's disease,resection,1
+43,112584,Reactome_M Phase R-HSA-68886,0.9997142857142858,0.22727873985101094,1,Crohn's disease,resection,2
+43,112584,Reactome_Ub-specific Processing Proteases R-HSA-5689880,0.9994285714285714,0.19411540255065418,1,Crohn's disease,resection,3
+43,112584,Reactome_G2/M Transition R-HSA-69275,0.9992000000000001,0.22556091012496257,1,Crohn's disease,resection,4
+43,112584,Reactome_Diseases Of Programmed Cell Death R-HSA-9645723,0.9990980392156862,0.20973729946346997,1,Crohn's disease,resection,5
+43,112584,Reactome_Apoptotic Factor-Mediated Response R-HSA-111471,0.9989401709401708,0.18932882356354258,1,Crohn's disease,resection,6
+43,112584,Hallmark_Protein Secretion,0.9985333333333334,0.19203547429351675,1,Crohn's disease,resection,7
+43,112584,KEGG_Pyrimidine metabolism,0.9985321321321321,0.2314584918796501,1,Crohn's disease,resection,8
+43,112584,Reactome_Mitotic G2-G2/M Phases R-HSA-453274,0.9984485645933014,0.22727958748335442,1,Crohn's disease,resection,9
+43,112584,Reactome_Branched-chain Amino Acid Catabolism R-HSA-70895,0.9982888888888889,0.19068523064517776,1,Crohn's disease,resection,10
+43,112584,Reactome_Aggrephagy R-HSA-9646399,0.9982857142857143,0.20626863361012016,1,Crohn's disease,resection,11
+43,112584,Reactome_NOTCH2 Activation And Transmission Of Signal To Nucleus R-HSA-2979096,0.997968253968254,0.1952248835061236,1,Crohn's disease,resection,12
+43,112584,Reactome_MAPK Family Signaling Cascades R-HSA-5683057,0.99775,0.19020742672897845,1,Crohn's disease,resection,13
+43,112584,Reactome_Activation Of BH3-only Proteins R-HSA-114452,0.9973174603174604,0.20829008155183878,1,Crohn's disease,resection,14
+43,112584,Reactome_CTLA4 Inhibitory Signaling R-HSA-389513,0.9972952380952381,0.18776903178544777,1,Crohn's disease,resection,15
+43,112584,Reactome_Cyclin A/B1/B2 Associated Events During G2/M Transition R-HSA-69273,0.9971333333333333,0.20241259636654838,1,Crohn's disease,resection,16
+43,112584,Reactome_MAPK1/MAPK3 Signaling R-HSA-5684996,0.997004329004329,0.2074009680637402,1,Crohn's disease,resection,17
+43,112584,Reactome_RHO GTPases Activate Formins R-HSA-5663220,0.9969399099352659,0.20867894980617613,1,Crohn's disease,resection,18
+43,112584,Reactome_RHO GTPase Effectors R-HSA-195258,0.9967394126341496,0.2839368678200817,1,Crohn's disease,resection,19
+43,112584,KEGG_Central carbon metabolism in cancer,0.9965285714285714,0.2145833311344749,1,Crohn's disease,resection,20
+43,115284,KEGG_Progesterone-mediated oocyte maturation,1.0,0.16516918924295365,7,Crohn's disease,resection,1
+43,115284,Reactome_G0 And Early G1 R-HSA-1538133,1.0,0.18946184174978165,7,Crohn's disease,resection,2
+43,115284,Reactome_SUMOylation Of DNA Replication Proteins R-HSA-4615885,1.0,0.19206692869451167,7,Crohn's disease,resection,3
+43,115284,Reactome_Transcription Of E2F Targets Under Negative Control By P107 (RBL1) And P130 (RBL2) In Complex With HDAC1 R-HSA-1362300,1.0,0.16909944777072802,7,Crohn's disease,resection,4
+43,115284,Reactome_Cyclin A/B1/B2 Associated Events During G2/M Transition R-HSA-69273,0.9996666666666667,0.1885968450085052,7,Crohn's disease,resection,5
+43,115284,Reactome_DNA Strand Elongation R-HSA-69190,0.9992000000000001,0.18347702274586888,7,Crohn's disease,resection,6
+43,115284,Reactome_Apoptotic Factor-Mediated Response R-HSA-111471,0.9988571428571429,0.162182790026123,7,Crohn's disease,resection,7
+43,115284,KEGG_Pyrimidine metabolism,0.9988,0.1988043241028705,7,Crohn's disease,resection,8
+43,115284,Reactome_Telomere C-strand (Lagging Strand) Synthesis R-HSA-174417,0.9986741854636592,0.17562338429865618,7,Crohn's disease,resection,9
+43,115284,KEGG_Starch and sucrose metabolism,0.9986666666666666,0.16324057061860828,7,Crohn's disease,resection,10
+43,115284,Reactome_Initiation Of Nuclear Envelope (NE) Reformation R-HSA-2995383,0.9986285714285714,0.16612802006547453,7,Crohn's disease,resection,11
+43,115284,KEGG_Galactose metabolism,0.9985333333333333,0.16322691585103993,7,Crohn's disease,resection,12
+43,115284,"KEGG_Alanine, aspartate and glutamate metabolism",0.998488888888889,0.18227785823414322,7,Crohn's disease,resection,13
+43,115284,Reactome_TP53 Regulates Transcription Of Genes Involved In G2 Cell Cycle Arrest R-HSA-6804114,0.9983228070175438,0.1856012947796217,7,Crohn's disease,resection,14
+43,115284,Reactome_Lagging Strand Synthesis R-HSA-69186,0.9978080808080808,0.16237753369563546,7,Crohn's disease,resection,15
+43,115284,Reactome_Diseases Of Programmed Cell Death R-HSA-9645723,0.9976285714285715,0.1641093254664442,7,Crohn's disease,resection,16
+43,115284,Reactome_HCMV Infection R-HSA-9609646,0.9973142857142858,0.16300432264050435,7,Crohn's disease,resection,17
+43,115284,Reactome_Late SARS-CoV-2 Infection Events R-HSA-9772573,0.9972833333333334,0.1550341922260992,7,Crohn's disease,resection,18
+43,115284,Reactome_Resolution Of Sister Chromatid Cohesion R-HSA-2500257,0.9972799999999999,0.24829351078943065,7,Crohn's disease,resection,19
+43,115284,Reactome_Ion Transport By P-type ATPases R-HSA-936837,0.9972222222222221,0.16820001913593494,7,Crohn's disease,resection,20
+43,117351,Reactome_Metabolism Of Steroids R-HSA-8957322,0.9983831168831169,0.02644320175322701,1,Crohn's disease,resection,1
+43,117351,Reactome_Activation Of Gene Expression By SREBF (SREBP) R-HSA-2426168,0.9983333333333333,0.02845263136273806,1,Crohn's disease,resection,2
+43,117351,Reactome_VLDLR Internalisation And Degradation R-HSA-8866427,0.9982222222222221,0.029794711791128553,1,Crohn's disease,resection,3
+43,117351,KEGG_Arginine biosynthesis,0.9976666666666667,0.026933929370808914,1,Crohn's disease,resection,4
+43,117351,KEGG_Fatty acid elongation,0.9972666666666665,0.029858508735935083,1,Crohn's disease,resection,5
+43,117351,Reactome_Pyruvate Metabolism R-HSA-70268,0.9964222222222221,0.030271177772791348,1,Crohn's disease,resection,6
+43,117351,KEGG_Porphyrin and chlorophyll metabolism,0.9953217893217894,0.026794681624730702,1,Crohn's disease,resection,7
+43,117351,KEGG_Glycosaminoglycan degradation,0.9951635610766046,0.029264989822102596,1,Crohn's disease,resection,8
+43,117351,Reactome_Regulation Of Cholesterol Biosynthesis By SREBP (SREBF) R-HSA-1655829,0.9944560224089637,0.026517305357361163,1,Crohn's disease,resection,9
+43,117351,Reactome_Metabolism Of Vitamins And Cofactors R-HSA-196854,0.9941777777777778,0.029107037495399477,1,Crohn's disease,resection,10
+43,117351,KEGG_Biosynthesis of unsaturated fatty acids,0.994017094017094,0.02988055288020125,1,Crohn's disease,resection,11
+43,117351,Reactome_Signaling By Retinoic Acid R-HSA-5362517,0.9932809523809524,0.02553962658523664,1,Crohn's disease,resection,12
+43,117351,KEGG_Folate biosynthesis,0.993255538579068,0.026507655591709926,1,Crohn's disease,resection,13
+43,117351,Reactome_RHO GTPases Activate NADPH Oxidases R-HSA-5668599,0.993204826546003,0.026413295088023758,1,Crohn's disease,resection,14
+43,117351,Reactome_Glycogen Metabolism R-HSA-8982491,0.9927777777777778,0.025310551077564705,1,Crohn's disease,resection,15
+43,117351,Reactome_Sphingolipid Metabolism R-HSA-428157,0.9927719298245614,0.025580560121135316,1,Crohn's disease,resection,16
+43,117351,Reactome_MHC Class II Antigen Presentation R-HSA-2132295,0.9926299888517278,0.9372506051626639,1,Crohn's disease,resection,17
+43,117351,KEGG_Pentose phosphate pathway,0.9924666666666666,0.10628794205507167,1,Crohn's disease,resection,18
+43,117351,Reactome_Termination Of Translesion DNA Synthesis R-HSA-5656169,0.9917602433602433,0.016210874222829096,1,Crohn's disease,resection,19
+43,117351,Hallmark_Allograft Rejection,0.9916857142857142,1.0284305519609422,1,Crohn's disease,resection,20
+43,123696,Reactome_VLDLR Internalisation And Degradation R-HSA-8866427,0.9982222222222221,0.03513803610902923,1,normal,resection,1
+43,123696,KEGG_Fatty acid elongation,0.9972666666666665,0.0352132742709545,1,normal,resection,2
+43,123696,Reactome_Activation Of Gene Expression By SREBF (SREBP) R-HSA-2426168,0.9962424242424242,0.03355526964749735,1,normal,resection,3
+43,123696,Reactome_Pyruvate Metabolism R-HSA-70268,0.9944222222222221,0.035699950551624254,1,normal,resection,4
+43,123696,Reactome_Eukaryotic Translation Termination R-HSA-72764,0.9940904761904763,-0.1282396212208812,1,normal,resection,5
+43,123696,KEGG_Arginine biosynthesis,0.9936666666666667,0.031764206662717946,1,normal,resection,6
+43,123696,KEGG_Regulation of lipolysis in adipocytes,0.9933691532409799,-0.01103499252142578,1,normal,resection,7
+43,123696,Reactome_G-protein Mediated Events R-HSA-112040,0.9929481632683583,0.05867378675121195,1,normal,resection,8
+43,123696,Reactome_Eukaryotic Translation Elongation R-HSA-156842,0.9926285714285715,-0.09998324621121067,1,normal,resection,9
+43,123696,KEGG_Glycosaminoglycan degradation,0.9924968944099379,0.03451331485628255,1,normal,resection,10
+43,123696,Reactome_Metabolism Of Steroids R-HSA-8957322,0.9914331168831167,0.03118547293080029,1,normal,resection,11
+43,123696,Reactome_Viral mRNA Translation R-HSA-192823,0.9913311688311687,-0.1514084787913197,1,normal,resection,12
+43,123696,Reactome_Regulation Of Cholesterol Biosynthesis By SREBP (SREBF) R-HSA-1655829,0.9911226890756303,0.03127286612782562,1,normal,resection,13
+43,123696,Reactome_RHO GTPases Activate NADPH Oxidases R-HSA-5668599,0.991061969403146,0.03115020286377701,1,normal,resection,14
+43,123696,Reactome_Signaling By Retinoic Acid R-HSA-5362517,0.9909476190476189,0.03011985239039549,1,normal,resection,15
+43,123696,KEGG_Porphyrin and chlorophyll metabolism,0.9908266912825736,0.03159998650297625,1,normal,resection,16
+43,123696,Reactome_Selenocysteine Synthesis R-HSA-2408557,0.9907301587301586,-0.14353743952465303,1,normal,resection,17
+43,123696,KEGG_Biosynthesis of unsaturated fatty acids,0.9906837606837606,0.03523927176818311,1,normal,resection,18
+43,123696,KEGG_Folate biosynthesis,0.9906093847329142,0.031261485792406576,1,normal,resection,19
+43,123696,Reactome_Nonsense Mediated Decay (NMD) Independent Of Exon Junction Complex (EJC) R-HSA-975956,0.9905333333333333,-0.12643080103657695,1,normal,resection,20
+43,127643,Reactome_Resolution Of D-Loop Structures R-HSA-5693537,0.9995944931163955,0.06793044464343531,8,Crohn's disease,biopsy,1
+43,127643,Reactome_Resolution Of D-loop Structures Thru Holliday Junction Intermediates R-HSA-5693568,0.9995944931163955,0.06793044464343531,8,Crohn's disease,biopsy,2
+43,127643,Reactome_Mitotic Prometaphase R-HSA-68877,0.9993202614379084,0.15317284291037392,8,Crohn's disease,biopsy,3
+43,127643,Reactome_Resolution Of Sister Chromatid Cohesion R-HSA-2500257,0.9978218487394959,0.17121204022536135,8,Crohn's disease,biopsy,4
+43,127643,KEGG_Cell cycle,0.9976904761904762,0.15123889331494503,8,Crohn's disease,biopsy,5
+43,127643,Reactome_Unattached Kinetochores Signal Amplification Via A MAD2 Inhibitory Signal R-HSA-141444,0.9974000000000001,0.16087259350076705,8,Crohn's disease,biopsy,6
+43,127643,"Reactome_Cell Cycle, Mitotic R-HSA-69278",0.9965454545454545,0.15707576750697047,8,Crohn's disease,biopsy,7
+43,127643,Reactome_G0 And Early G1 R-HSA-1538133,0.9964769166317554,0.14077561816852144,8,Crohn's disease,biopsy,8
+43,127643,Reactome_EML4 And NUDC In Mitotic Spindle Formation R-HSA-9648025,0.9960999236058061,0.15731998035284733,8,Crohn's disease,biopsy,9
+43,127643,Reactome_SLC Transporter Disorders R-HSA-5619102,0.9959670329670329,-0.0005375319565076676,8,Crohn's disease,biopsy,10
+43,127643,Reactome_Regulation Of TP53 Activity Thru Acetylation R-HSA-6804758,0.9959438483085543,0.0005880735377709189,8,Crohn's disease,biopsy,11
+43,127643,Reactome_RHO GTPase Effectors R-HSA-195258,0.9957185676392575,0.23126937027795322,8,Crohn's disease,biopsy,12
+43,127643,Reactome_Signaling By TGFB Family Members R-HSA-9006936,0.9950857142857142,0.00054159912838615,8,Crohn's disease,biopsy,13
+43,127643,Reactome_G1/S-Specific Transcription R-HSA-69205,0.9946246779002844,0.14097137283991157,8,Crohn's disease,biopsy,14
+43,127643,Reactome_HDR Thru Homologous Recombination (HRR) Or Single Strand Annealing (SSA) R-HSA-5693567,0.9937583137330505,0.10611192948250538,8,Crohn's disease,biopsy,15
+43,127643,Reactome_Budding And Maturation Of HIV Virion R-HSA-162588,0.9937343589743589,-0.05519922424863594,8,Crohn's disease,biopsy,16
+43,127643,Reactome_Homology Directed Repair R-HSA-5693538,0.9928065818638667,0.10900149496194719,8,Crohn's disease,biopsy,17
+43,127643,KEGG_Type II diabetes mellitus,0.9926056704733176,0.033444800029953405,8,Crohn's disease,biopsy,18
+43,127643,Reactome_DNA Strand Elongation R-HSA-69190,0.9924483516483517,0.14487384406494053,8,Crohn's disease,biopsy,19
+43,127643,Reactome_NOTCH1 Intracellular Domain Regulates Transcription R-HSA-2122947,0.9924178166673921,0.0005646870151112484,8,Crohn's disease,biopsy,20
+43,143371,Reactome_EML4 And NUDC In Mitotic Spindle Formation R-HSA-9648025,1.0,0.15678139734288532,5,Crohn's disease,resection,1
+43,143371,Reactome_Resolution Of Sister Chromatid Cohesion R-HSA-2500257,0.9991555555555556,0.17318335314239686,5,Crohn's disease,resection,2
+43,143371,"Reactome_Cell Cycle, Mitotic R-HSA-69278",0.9980333333333333,0.14882303749753129,5,Crohn's disease,resection,3
+43,143371,Reactome_RHO GTPases Activate Formins R-HSA-5663220,0.998,0.16827804552012426,5,Crohn's disease,resection,4
+43,143371,Reactome_Mitotic Spindle Checkpoint R-HSA-69618,0.9947359307359307,0.15693396819577207,5,Crohn's disease,resection,5
+43,143371,Reactome_Signaling By Rho GTPases R-HSA-194315,0.9935555555555556,0.18232625513604836,5,Crohn's disease,resection,6
+43,143371,Reactome_Cyclin A/B1/B2 Associated Events During G2/M Transition R-HSA-69273,0.9927222291235335,0.17687167023004133,5,Crohn's disease,resection,7
+43,143371,Reactome_Unattached Kinetochores Signal Amplification Via A MAD2 Inhibitory Signal R-HSA-141444,0.9924658119658119,0.16138423084361056,5,Crohn's disease,resection,8
+43,143371,KEGG_Oocyte meiosis,0.9918043290043291,0.1807110739418039,5,Crohn's disease,resection,9
+43,143371,Hallmark_KRAS Signaling Up,0.9914674311196052,0.4751497546731507,5,Crohn's disease,resection,10
+43,143371,Reactome_Mitotic Prometaphase R-HSA-68877,0.9903041847041847,0.12734315885155342,5,Crohn's disease,resection,11
+43,143371,Reactome_RHO GTPase Effectors R-HSA-195258,0.9896332236854246,0.24279144875223158,5,Crohn's disease,resection,12
+43,143371,Reactome_HS-GAG Biosynthesis R-HSA-2022928,0.988936090225564,0.1826203890289984,5,Crohn's disease,resection,13
+43,143371,Reactome_Telomere Extension By Telomerase R-HSA-171319,0.9876545454545455,0.17460765897191696,5,Crohn's disease,resection,14
+43,143371,Reactome_HCMV Infection R-HSA-9609646,0.9876142772260419,0.1575458193340057,5,Crohn's disease,resection,15
+43,143371,Reactome_HDACs Deacetylate Histones R-HSA-3214815,0.9872951790128264,0.03466953230061065,5,Crohn's disease,resection,16
+43,143371,Reactome_G0 And Early G1 R-HSA-1538133,0.9863238095238095,0.12789906567774834,5,Crohn's disease,resection,17
+43,143371,Reactome_APC/C-mediated Degradation Of Cell Cycle Proteins R-HSA-174143,0.9850521145521146,0.254608781100108,5,Crohn's disease,resection,18
+43,143371,Reactome_G Alpha (S) Signaling Events R-HSA-418555,0.9848696969696972,0.16722377935909824,5,Crohn's disease,resection,19
+43,143371,KEGG_Non-small cell lung cancer,0.9847367585761096,0.03330610099777085,5,Crohn's disease,resection,20
+43,144119,Reactome_Ion Transport By P-type ATPases R-HSA-936837,0.9969523809523809,0.10745751293167771,2,Crohn's disease,resection,1
+43,144119,Reactome_RHO GTPases Activate PAKs R-HSA-5627123,0.993528971028971,0.10406891920799637,2,Crohn's disease,resection,2
+43,144119,Reactome_Apoptotic Factor-Mediated Response R-HSA-111471,0.9929958414134885,0.11409086809689328,2,Crohn's disease,resection,3
+43,144119,Reactome_Synthesis Of PC R-HSA-1483191,0.9926999999999999,0.1049786411385499,2,Crohn's disease,resection,4
+43,144119,Reactome_N-glycan Trimming In ER And Calnexin/Calreticulin Cycle R-HSA-532668,0.9926159634688517,0.09374555188721302,2,Crohn's disease,resection,5
+43,144119,Reactome_Mitochondrial Calcium Ion Transport R-HSA-8949215,0.9921665223665225,0.10948067279142316,2,Crohn's disease,resection,6
+43,144119,Reactome_Intrinsic Pathway For Apoptosis R-HSA-109606,0.9912412698412697,0.11422105859851289,2,Crohn's disease,resection,7
+43,144119,Hallmark_PI3K/AKT/mTOR  Signaling,0.9911666666666668,0.11320782919162671,2,Crohn's disease,resection,8
+43,144119,Reactome_Vasopressin Regulates Renal Water Homeostasis Via Aquaporins R-HSA-432040,0.9910232323232323,0.11343384691054743,2,Crohn's disease,resection,9
+43,144119,Reactome_mTORC1-mediated Signaling R-HSA-166208,0.9907857142857144,0.10548472409575908,2,Crohn's disease,resection,10
+43,144119,Reactome_GPER1 Signaling R-HSA-9634597,0.989052380952381,0.10726418093957596,2,Crohn's disease,resection,11
+43,144119,Reactome_Sema4D Induced Cell Migration And Growth-Cone Collapse R-HSA-416572,0.9886683982683983,0.10670916649606767,2,Crohn's disease,resection,12
+43,144119,KEGG_Endocrine and other factor-regulated calcium reabsorption,0.9878248196248196,0.11691531843812568,2,Crohn's disease,resection,13
+43,144119,Reactome_Glucagon Signaling In Metabolic Regulation R-HSA-163359,0.9877222222222223,0.10937279382206072,2,Crohn's disease,resection,14
+43,144119,Reactome_Potassium Channels R-HSA-1296071,0.9876293650793652,0.11463958751158963,2,Crohn's disease,resection,15
+43,144119,Reactome_Extension Of Telomeres R-HSA-180786,0.9871412443765385,0.1350275780072112,2,Crohn's disease,resection,16
+43,144119,Reactome_Clathrin-mediated Endocytosis R-HSA-8856828,0.9869095238095238,0.11663456299145032,2,Crohn's disease,resection,17
+43,144119,Reactome_Inactivation Of CSF3 (G-CSF) Signaling R-HSA-9705462,0.9860419993387736,0.11036368613283012,2,Crohn's disease,resection,18
+43,144119,Reactome_Telomere Extension By Telomerase R-HSA-171319,0.9855576312576312,0.11447227970829849,2,Crohn's disease,resection,19
+43,144119,Reactome_Vif-mediated Degradation Of APOBEC3G R-HSA-180585,0.9842682539682539,0.5198793633978891,2,Crohn's disease,resection,20
+43,161862,Reactome_MyD88 Dependent Cascade Initiated On Endosome R-HSA-975155,1.0,0.16923272735707148,0,Crohn's disease,biopsy,1
+43,161862,Reactome_Signaling By High-Kinase Activity BRAF Mutants R-HSA-6802948,1.0,0.1638881923402147,0,Crohn's disease,biopsy,2
+43,161862,Reactome_Toll Like Receptor 7/8 (TLR7/8) Cascade R-HSA-168181,1.0,0.16923272735707148,0,Crohn's disease,biopsy,3
+43,161862,Reactome_Ephrin Signaling R-HSA-3928664,0.9996363636363637,0.16447251480147362,0,Crohn's disease,biopsy,4
+43,161862,Reactome_Diseases Of Signal Transduction By Growth Factor Receptors And Second Messengers R-HSA-5663202,0.9993055555555556,0.1650050297007467,0,Crohn's disease,biopsy,5
+43,161862,Reactome_MyD88 Cascade Initiated On Plasma Membrane R-HSA-975871,0.9992727272727272,0.17260421188608344,0,Crohn's disease,biopsy,6
+43,161862,Reactome_Glucagon-like Peptide-1 (GLP1) Regulates Insulin Secretion R-HSA-381676,0.9992000000000001,0.1764594264475123,0,Crohn's disease,biopsy,7
+43,161862,Reactome_Ub-specific Processing Proteases R-HSA-5689880,0.9992000000000001,0.16521204652033974,0,Crohn's disease,biopsy,8
+43,161862,Reactome_Signal Amplification R-HSA-392518,0.999178947368421,0.16382495774159797,0,Crohn's disease,biopsy,9
+43,161862,Reactome_Toll Like Receptor 9 (TLR9) Cascade R-HSA-168138,0.9987619047619049,0.1691819629683406,0,Crohn's disease,biopsy,10
+43,161862,Reactome_MyD88:MAL(TIRAP) Cascade Initiated On Plasma Membrane R-HSA-166058,0.9986285714285715,0.16538988669380406,0,Crohn's disease,biopsy,11
+43,161862,Reactome_RHO GTPases Activate PKNs R-HSA-5625740,0.9985333333333334,0.15840531778569253,0,Crohn's disease,biopsy,12
+43,161862,Reactome_Phosphorylation Of APC/C R-HSA-176412,0.9984274509803921,0.1940119221239257,0,Crohn's disease,biopsy,13
+43,161862,Reactome_TRAF6 Mediated Induction Of NFkB And MAP Kinases Upon TLR7/8 Or 9 Activation R-HSA-975138,0.9984000000000001,0.1719102681929859,0,Crohn's disease,biopsy,14
+43,161862,Reactome_Removal Of Flap Intermediate From C-strand R-HSA-174437,0.9983571428571429,0.1786683892658226,0,Crohn's disease,biopsy,15
+43,161862,Reactome_Telomere Extension By Telomerase R-HSA-171319,0.998322807017544,0.2102190548050928,0,Crohn's disease,biopsy,16
+43,161862,Reactome_MAPK Family Signaling Cascades R-HSA-5683057,0.9982857142857143,0.16233548254825167,0,Crohn's disease,biopsy,17
+43,161862,Reactome_Potassium Channels R-HSA-1296071,0.9981904761904763,0.18327518407678134,0,Crohn's disease,biopsy,18
+43,161862,Reactome_Initiation Of Nuclear Envelope (NE) Reformation R-HSA-2995383,0.9980024681201152,0.1998188258494688,0,Crohn's disease,biopsy,19
+43,161862,Reactome_Inactivation Of APC/C Via Direct Inhibition Of APC/C Complex R-HSA-141430,0.9979285714285715,0.16569887669128566,0,Crohn's disease,biopsy,20
+43,178961,KEGG_Progesterone-mediated oocyte maturation,1.0,0.1634397703985337,7,Crohn's disease,biopsy,1
+43,178961,Reactome_G0 And Early G1 R-HSA-1538133,1.0,0.18710220726598226,7,Crohn's disease,biopsy,2
+43,178961,Reactome_SUMOylation Of DNA Replication Proteins R-HSA-4615885,1.0,0.19008327177843706,7,Crohn's disease,biopsy,3
+43,178961,Reactome_Cyclin A/B1/B2 Associated Events During G2/M Transition R-HSA-69273,0.9996666666666667,0.18658136452993737,7,Crohn's disease,biopsy,4
+43,178961,Reactome_DNA Strand Elongation R-HSA-69190,0.9992000000000001,0.1810552804814085,7,Crohn's disease,biopsy,5
+43,178961,Reactome_Transcription Of E2F Targets Under Negative Control By P107 (RBL1) And P130 (RBL2) In Complex With HDAC1 R-HSA-1362300,0.9992000000000001,0.16714492243749374,7,Crohn's disease,biopsy,6
+43,178961,Reactome_Apoptotic Factor-Mediated Response R-HSA-111471,0.9988571428571429,0.1633690445259213,7,Crohn's disease,biopsy,7
+43,178961,KEGG_Pyrimidine metabolism,0.9988,0.19756321779671052,7,Crohn's disease,biopsy,8
+43,178961,Reactome_Telomere C-strand (Lagging Strand) Synthesis R-HSA-174417,0.9986741854636592,0.1740211417719478,7,Crohn's disease,biopsy,9
+43,178961,KEGG_Starch and sucrose metabolism,0.9986666666666666,0.16443456204898615,7,Crohn's disease,biopsy,10
+43,178961,Reactome_Initiation Of Nuclear Envelope (NE) Reformation R-HSA-2995383,0.9986285714285714,0.167343131183698,7,Crohn's disease,biopsy,11
+43,178961,KEGG_Galactose metabolism,0.9985333333333333,0.16442080740627402,7,Crohn's disease,biopsy,12
+43,178961,"KEGG_Alanine, aspartate and glutamate metabolism",0.998488888888889,0.18361109420516714,7,Crohn's disease,biopsy,13
+43,178961,Reactome_TP53 Regulates Transcription Of Genes Involved In G2 Cell Cycle Arrest R-HSA-6804114,0.9983228070175438,0.18357384125141424,7,Crohn's disease,biopsy,14
+43,178961,Reactome_Lagging Strand Synthesis R-HSA-69186,0.9978080808080808,0.16061912183664323,7,Crohn's disease,biopsy,15
+43,178961,Reactome_Diseases Of Programmed Cell Death R-HSA-9645723,0.9976285714285715,0.16530967123532678,7,Crohn's disease,biopsy,16
+43,178961,Reactome_HCMV Infection R-HSA-9609646,0.9973142857142858,0.16124550122377238,7,Crohn's disease,biopsy,17
+43,178961,Reactome_Late SARS-CoV-2 Infection Events R-HSA-9772573,0.9972833333333334,0.15616815969651443,7,Crohn's disease,biopsy,18
+43,178961,Reactome_Resolution Of Sister Chromatid Cohesion R-HSA-2500257,0.9972799999999999,0.24608313761750147,7,Crohn's disease,biopsy,19
+43,178961,Reactome_Ion Transport By P-type ATPases R-HSA-936837,0.9972222222222221,0.16943028548869665,7,Crohn's disease,biopsy,20
+43,182097,Reactome_SUMO E3 Ligases SUMOylate Target Proteins R-HSA-3108232,1.0,0.0011473800319910768,0,Crohn's disease,biopsy,1
+43,182097,Reactome_SUMOylation R-HSA-2990846,1.0,0.0011473800319910768,0,Crohn's disease,biopsy,2
+43,182097,Reactome_SUMOylation Of DNA Damage Response And Repair Proteins R-HSA-3108214,0.999118881118881,0.001170185464082048,0,Crohn's disease,biopsy,3
+43,182097,Reactome_RNA Polymerase II Pre-transcription Events R-HSA-674695,0.9977364518364519,0.0011368172279094596,0,Crohn's disease,biopsy,4
+43,182097,Hallmark_Pancreas Beta Cells,0.9972953454591384,0.001232708859167207,0,Crohn's disease,biopsy,5
+43,182097,Reactome_Chromatin Modifying Enzymes R-HSA-3247509,0.9972059523809523,0.0009970918334046078,0,Crohn's disease,biopsy,6
+43,182097,Reactome_Deadenylation Of mRNA R-HSA-429947,0.9970929221316318,0.0009796381308469818,0,Crohn's disease,biopsy,7
+43,182097,Reactome_Signaling By ALK Fusions And Activated Point Mutants R-HSA-9725370,0.9963626373626373,0.0009523982502955078,0,Crohn's disease,biopsy,8
+43,182097,KEGG_Th17 cell differentiation,0.9956387028176502,0.51339597711083,0,Crohn's disease,biopsy,9
+43,182097,KEGG_Toxoplasmosis,0.9953316017316016,0.6064625668234318,0,Crohn's disease,biopsy,10
+43,182097,Reactome_Regulation Of TP53 Activity Thru Acetylation R-HSA-6804758,0.9949419913419915,0.000982109271635404,0,Crohn's disease,biopsy,11
+43,182097,Reactome_Epigenetic Regulation Of Gene Expression R-HSA-212165,0.9947436019223744,0.000952234536923103,0,Crohn's disease,biopsy,12
+43,182097,Hallmark_Allograft Rejection,0.9931333333333333,0.4882995744986915,0,Crohn's disease,biopsy,13
+43,182097,KEGG_Hematopoietic cell lineage,0.9926788828257938,0.5052475995864554,0,Crohn's disease,biopsy,14
+43,182097,KEGG_Inflammatory bowel disease,0.9921903429903429,0.6292546363302284,0,Crohn's disease,biopsy,15
+43,182097,KEGG_Systemic lupus erythematosus,0.990477990430622,0.5119114792038636,0,Crohn's disease,biopsy,16
+43,182097,KEGG_Leishmaniasis,0.9890229104229102,0.6444389536680117,0,Crohn's disease,biopsy,17
+43,182097,KEGG_N-Glycan biosynthesis,0.9890089947089946,0.1633900772744834,0,Crohn's disease,biopsy,18
+43,182097,Reactome_Homologous DNA Pairing And Strand Exchange R-HSA-5693579,0.9889533910533911,0.04445461990473059,0,Crohn's disease,biopsy,19
+43,182097,KEGG_Th1 and Th2 cell differentiation,0.9877556323604711,0.5378723333699653,0,Crohn's disease,biopsy,20
+43,197414,KEGG_Antigen processing and presentation,0.995604761904762,1.0411575446881927,2,Crohn's disease,biopsy,1
+43,197414,KEGG_Aminoacyl-tRNA biosynthesis,0.99495670995671,-0.10843200880143913,2,Crohn's disease,biopsy,2
+43,197414,Reactome_IGF1R Signaling Cascade R-HSA-2428924,0.9926857142857143,-0.22745875792138331,2,Crohn's disease,biopsy,3
+43,197414,Reactome_Signaling By Type 1 Insulin-like Growth Factor 1 Receptor (IGF1R) R-HSA-2404192,0.9926857142857143,-0.22745875792138331,2,Crohn's disease,biopsy,4
+43,197414,Reactome_TP53 Regulates Transcription Of DNA Repair Genes R-HSA-6796648,0.9919725537620274,-0.11114292913195727,2,Crohn's disease,biopsy,5
+43,197414,Reactome_Protein Folding R-HSA-391251,0.9914653919130515,-0.1039681561950917,2,Crohn's disease,biopsy,6
+43,197414,Reactome_Formation Of Early Elongation Complex R-HSA-113418,0.9903533333333332,-0.12254326424911789,2,Crohn's disease,biopsy,7
+43,197414,Reactome_Cross-presentation Of Soluble Exogenous Antigens (Endosomes) R-HSA-1236978,0.9902076701076701,0.42579493908017996,2,Crohn's disease,biopsy,8
+43,197414,Reactome_Interferon Alpha/Beta Signaling R-HSA-909733,0.9881541465070879,1.0662947914994299,2,Crohn's disease,biopsy,9
+43,197414,Reactome_TRAF6 Mediated NF-kB Activation R-HSA-933542,0.9881444444444445,0.10692966811859043,2,Crohn's disease,biopsy,10
+43,197414,Reactome_Formation Of HIV Elongation Complex In Absence Of HIV Tat R-HSA-167152,0.9870952380952379,-0.11889503463577188,2,Crohn's disease,biopsy,11
+43,197414,Reactome_Regulation Of Ornithine Decarboxylase (ODC) R-HSA-350562,0.9865251082251081,0.4529302632869178,2,Crohn's disease,biopsy,12
+43,197414,Reactome_Signaling By NOTCH2 R-HSA-1980145,0.9854127025953112,-0.1014867535893862,2,Crohn's disease,biopsy,13
+43,197414,Reactome_Interferon Signaling R-HSA-913531,0.9848553602275342,0.8056744058371994,2,Crohn's disease,biopsy,14
+43,197414,Reactome_Signaling By FGFR2 IIIa TM R-HSA-8851708,0.9847890126332034,-0.10008601112371418,2,Crohn's disease,biopsy,15
+43,197414,Reactome_Vif-mediated Degradation Of APOBEC3G R-HSA-180585,0.9846861559493139,0.33718910903044147,2,Crohn's disease,biopsy,16
+43,197414,Reactome_Interleukin-4 And Interleukin-13 Signaling R-HSA-6785807,0.9842360938578331,0.5337007146850059,2,Crohn's disease,biopsy,17
+43,197414,Reactome_P75 NTR Receptor-Mediated Signaling R-HSA-193704,0.9840812409812411,0.10674120918815438,2,Crohn's disease,biopsy,18
+43,197414,KEGG_Th17 cell differentiation,0.9840022718500139,0.6574359908684575,2,Crohn's disease,biopsy,19
+43,197414,Reactome_Interferon Gamma Signaling R-HSA-877300,0.9838351616855049,0.9682782744744517,2,Crohn's disease,biopsy,20

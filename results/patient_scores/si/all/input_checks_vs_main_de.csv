@@ -1,0 +1,32 @@
+cell_type,n_donors,n_donors_de,n_genes,n_genes_de,lowcount_rule,lowcount_rule_de,donors_match_de,genes_match_de
+Arterial endothelium,20,20,7044,7044,>=10 counts in >=4 donors,>=10 counts in >=4 donors,True,True
+B cells,22,22,9702,9702,>=10 counts in >=6 donors,>=10 counts in >=6 donors,True,True
+CCR7hi CD4 T cells,22,22,7901,7901,>=10 counts in >=5 donors,>=10 counts in >=5 donors,True,True
+CD4 T cells,26,26,6982,6982,>=10 counts in >=8 donors,>=10 counts in >=8 donors,True,True
+CD8 intraepithelial cells,24,24,4289,4289,>=10 counts in >=9 donors,>=10 counts in >=9 donors,True,True
+Colonocytes-LGALS4-hi,25,25,6221,6221,>=10 counts in >=8 donors,>=10 counts in >=8 donors,True,True
+Dendritic cell - cDC2,21,21,6290,6290,>=10 counts in >=6 donors,>=10 counts in >=6 donors,True,True
+Enterocyte-ANPEP-hi,24,24,12282,12282,>=10 counts in >=9 donors,>=10 counts in >=9 donors,True,True
+Enterocyte-FABP-hi,23,23,6437,6437,>=10 counts in >=9 donors,>=10 counts in >=9 donors,True,True
+Enterocyte-mito-hi,26,26,11677,11677,>=10 counts in >=9 donors,>=10 counts in >=9 donors,True,True
+Enteroendocrine cells,22,22,4233,4233,>=10 counts in >=8 donors,>=10 counts in >=8 donors,True,True
+Follicular helper T cells,15,15,4389,4389,>=10 counts in >=4 donors,>=10 counts in >=4 donors,True,True
+GZMK-hi CD8 T cells,23,23,4506,4506,>=10 counts in >=6 donors,>=10 counts in >=6 donors,True,True
+Goblet cells,26,26,11271,11271,>=10 counts in >=9 donors,>=10 counts in >=9 donors,True,True
+Intraepithelial Tgd,20,20,1725,1725,>=10 counts in >=8 donors,>=10 counts in >=8 donors,True,True
+LP-associated NK-Tgd,19,19,5339,5339,>=10 counts in >=4 donors,>=10 counts in >=4 donors,True,True
+M2-like macrophage,18,18,7061,7061,>=10 counts in >=6 donors,>=10 counts in >=6 donors,True,True
+Mast cells,20,20,3418,3418,>=10 counts in >=5 donors,>=10 counts in >=5 donors,True,True
+NAMPThi-Neutrophils,16,16,7029,7029,>=10 counts in >=3 donors,>=10 counts in >=3 donors,True,True
+PLGC2-hi T cells,14,14,1483,1483,>=10 counts in >=4 donors,>=10 counts in >=4 donors,True,True
+Paneth cells,22,22,5525,5525,>=10 counts in >=8 donors,>=10 counts in >=8 donors,True,True
+Plasma cells-IgA,24,24,11154,11154,>=10 counts in >=6 donors,>=10 counts in >=6 donors,True,True
+Plasma cells-IgG,20,20,8614,8614,>=10 counts in >=4 donors,>=10 counts in >=4 donors,True,True
+Regulatory T cells,23,23,5862,5862,>=10 counts in >=5 donors,>=10 counts in >=5 donors,True,True
+Stem-like cells-OLFM4-hi,25,25,13837,13837,>=10 counts in >=9 donors,>=10 counts in >=9 donors,True,True
+Telocyte,15,15,5003,5003,>=10 counts in >=3 donors,>=10 counts in >=3 donors,True,True
+Tissue fibroblast,12,12,7505,7505,>=10 counts in >=3 donors,>=10 counts in >=3 donors,True,True
+Tissue macrophage,23,23,2168,2168,>=10 counts in >=6 donors,>=10 counts in >=6 donors,True,True
+Trophocyte,17,17,8129,8129,>=10 counts in >=5 donors,>=10 counts in >=5 donors,True,True
+Tuft cells,19,19,983,983,>=10 counts in >=7 donors,>=10 counts in >=7 donors,True,True
+Venous endothelium,15,15,5467,5467,>=10 counts in >=4 donors,>=10 counts in >=4 donors,True,True

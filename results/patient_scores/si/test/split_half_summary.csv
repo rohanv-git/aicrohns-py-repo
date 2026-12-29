@@ -1,0 +1,2 @@
+cell_type,n_donors,mean_r_self,mean_r_other,mean_r_same_disease_other,frac_self_beats_all,frac_self_beats_all_min_seed,chance
+B cells,22,0.5017829172568458,0.08141061530212988,0.07896866855658316,0.8227272727272726,0.7272727272727273,0.023255813953488372

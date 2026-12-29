@@ -1,0 +1,2 @@
+cell_type,n_donors,n_donors_de,n_genes,n_genes_de,lowcount_rule,lowcount_rule_de,donors_match_de,genes_match_de
+B cells,22,22,9702,9702,>=10 counts in >=6 donors,>=10 counts in >=6 donors,True,True

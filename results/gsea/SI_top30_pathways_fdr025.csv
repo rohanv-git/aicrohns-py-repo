@@ -1,0 +1,31 @@
+pathway,rank,n_celltypes_significant,mean_abs_nes_significant,n_up,n_down
+Reactome_Eukaryotic Translation Elongation R-HSA-156842,1,24,2.4660796601069683,8,16
+Reactome_Formation Of A Pool Of Free 40S Subunits R-HSA-72689,2,24,2.418817452871744,8,16
+Reactome_Peptide Chain Elongation R-HSA-156902,3,23,2.4987971688583515,7,16
+Reactome_Eukaryotic Translation Termination R-HSA-72764,4,23,2.4851300034839277,7,16
+Reactome_Viral mRNA Translation R-HSA-192823,5,23,2.4336064441939707,7,16
+Reactome_GTP Hydrolysis And Joining Of 60S Ribosomal Subunit R-HSA-72706,6,23,2.3847016379069945,7,16
+Reactome_L13a-mediated Translational Silencing Of Ceruloplasmin Expression R-HSA-156827,7,23,2.3841513754309367,7,16
+Reactome_Cap-dependent Translation Initiation R-HSA-72737,8,23,2.3450466270856993,7,16
+Reactome_Nonsense Mediated Decay (NMD) Independent Of Exon Junction Complex (EJC) R-HSA-975956,9,22,2.4708120139517957,6,16
+Reactome_Selenocysteine Synthesis R-HSA-2408557,10,21,2.567118788037627,5,16
+KEGG_Ribosome,11,21,2.4548420645966083,7,14
+Reactome_SRP-dependent Cotranslational Protein Targeting To Membrane R-HSA-1799339,12,21,2.375298298322015,7,14
+Reactome_Regulation Of Expression Of SLITs And ROBOs R-HSA-9010553,13,21,2.2606685275720366,8,13
+KEGG_Phagosome,14,21,2.0403314648515853,20,1
+Hallmark_TNF-alpha Signaling via NF-kB,15,21,1.8727651055289045,9,12
+Reactome_Selenoamino Acid Metabolism R-HSA-2408522,16,20,2.5389346395537014,4,16
+Reactome_Nonsense Mediated Decay (NMD) Enhanced By Exon Junction Complex (EJC) R-HSA-975957,17,20,2.4851465578724654,4,16
+Reactome_rRNA Processing In Nucleus And Cytosol R-HSA-8868773,18,20,2.389027633050878,5,15
+Reactome_Major Pathway Of rRNA Processing In Nucleolus And Cytosol R-HSA-6791226,19,20,2.3835198632375354,5,15
+Reactome_rRNA Processing R-HSA-72312,20,20,2.3600964720646482,5,15
+Hallmark_Interferon Gamma Response,21,20,2.2210420589745996,20,0
+"Reactome_Formation Of Ternary Complex, And Subsequently, 43S Complex R-HSA-72695",22,20,2.1195661758862228,7,13
+Reactome_Response Of EIF2AK4 (GCN2) To Amino Acid Deficiency R-HSA-9633012,23,19,2.6164099792956175,3,16
+Reactome_Influenza Viral RNA Transcription And Replication R-HSA-168273,24,19,2.387721303503971,4,15
+Reactome_Cellular Response To Starvation R-HSA-9711097,25,19,2.3663769621601665,4,15
+Reactome_Signaling By ROBO Receptors R-HSA-376176,26,19,2.110572943114288,6,13
+Hallmark_Myc Targets V1,27,19,2.079281122459618,8,11
+Reactome_Translation R-HSA-72766,28,18,2.311623567499009,7,11
+KEGG_Antigen processing and presentation,29,18,2.2511265198972827,17,1
+Reactome_Ribosomal Scanning And Start Codon Recognition R-HSA-72702,30,18,2.1370883613742797,5,13

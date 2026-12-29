@@ -1,0 +1,69 @@
+cell_type,status_main,status_refactor,reason_match,same_genes,max_abs_diff_wald
+Arterial endothelium,kept,kept,True,True,0.0
+B cells,kept,kept,True,True,0.0
+CCR7hi CD4 T cells,kept,kept,True,True,0.0
+CD4 T cells,kept,kept,True,True,0.0
+CD63+CD81+ macrophage,dropped,dropped,True,,
+CD69+ CD4 T cells,dropped,dropped,True,,
+CD8 intraepithelial cells,kept,kept,True,True,0.0
+CXCR6-hi CD4 T cells,dropped,dropped,True,,
+Collagen-hi tissue fibroblast,dropped,dropped,True,,
+Colonocytes-CAECAM-hi,dropped,dropped,True,,
+Colonocytes-LGALS4-hi,kept,kept,True,True,0.0
+Contractile pericytes,dropped,dropped,True,,
+Cycling B cells,dropped,dropped,True,,
+Cycling T cells,dropped,dropped,True,,
+Cycling endothelium,dropped,dropped,True,,
+Cycling myeloid,dropped,dropped,True,,
+Dendritic cell - CCR7-hi,dropped,dropped,True,,
+Dendritic cell - cDC1,dropped,dropped,True,,
+Dendritic cell - cDC2,kept,kept,True,True,0.0
+Enteric glia,dropped,dropped,True,,
+Enterocyte-ANPEP-hi,kept,kept,True,True,0.0
+Enterocyte-FABP-hi,kept,kept,True,True,0.0
+Enterocyte-mito-hi,kept,kept,True,True,0.0
+Enterocytes-COX-hi,dropped,dropped,True,,
+Enterocytes-FTL-hi,dropped,dropped,True,,
+Enterocytes-FTL-hi2,dropped,dropped,True,,
+Enterocytes-MT-hi,dropped,dropped,True,,
+Enteroendocrine cells,kept,kept,True,True,0.0
+Follicular helper T cells,kept,kept,True,True,0.0
+GZMB-hi B cell,dropped,dropped,True,,
+GZMK-hi CD8 T cells,kept,kept,True,True,0.0
+Goblet cells,kept,kept,True,True,0.0
+Goblet cells-DEF-hi,dropped,dropped,True,,
+ILCs,dropped,dropped,True,,
+Inflammatory fibroblasts,dropped,dropped,True,,
+Intraepithelial Tgd,kept,kept,True,True,0.0
+LP-associated NK-Tgd,kept,kept,True,True,0.0
+Lymphatic endothelium,dropped,dropped,True,,
+Lyve1 macrophage,dropped,dropped,True,,
+M2-like macrophage,kept,kept,True,True,0.0
+M2-like macrophage-A2M-hi,dropped,dropped,True,,
+Mast cells,kept,kept,True,True,0.0
+Mito-hi endothelium,dropped,dropped,True,,
+Monocyte,dropped,dropped,True,,
+Monocyte-CCL3-4-hi,dropped,dropped,True,,
+Monocyte-FPR1-hi,dropped,dropped,True,,
+Monocyte-HSP-hi,dropped,dropped,True,,
+Monocyte-IL1B-hi,dropped,dropped,True,,
+Myofibroblasts,dropped,dropped,True,,
+NAMPThi-Neutrophils,kept,kept,True,True,0.0
+Neutrophils,dropped,dropped,True,,
+PLGC2-hi T cells,kept,kept,True,True,0.0
+Paneth cells,kept,kept,True,True,0.0
+Pericytes,dropped,dropped,True,,
+Plasma cells-IgA,kept,kept,True,True,0.0
+Plasma cells-IgG,kept,kept,True,True,0.0
+Regulatory T cells,kept,kept,True,True,0.0
+Ribo-hi subset,dropped,dropped,True,,
+SIP syncytium fibroblast,dropped,dropped,True,,
+Stem-like cells-OLFM4-hi,kept,kept,True,True,0.0
+Telocyte,kept,kept,True,True,0.0
+Tissue fibroblast,kept,kept,True,True,0.0
+Tissue macrophage,kept,kept,True,True,0.0
+Tissue macrophage-KRT-hi,dropped,dropped,True,,
+Trophocyte,kept,kept,True,True,0.0
+Trophocyte-TGFBI hi,dropped,dropped,True,,
+Tuft cells,kept,kept,True,True,0.0
+Venous endothelium,kept,kept,True,True,0.0

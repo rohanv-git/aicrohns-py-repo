@@ -1,0 +1,28 @@
+donor_id,fold,n_overlap_top20,jaccard_top20,disease,procedure
+100397,0,0,0.0,Crohn's disease,resection
+100629,0,0,0.0,Crohn's disease,resection
+103292,4,0,0.0,Crohn's disease,biopsy
+105387,2,0,0.0,Crohn's disease,resection
+105446,1,0,0.0,Crohn's disease,biopsy
+105569,6,0,0.0,Crohn's disease,resection
+110201,8,0,0.0,Crohn's disease,resection
+1107081,8,0,0.0,normal,biopsy
+110748,7,0,0.0,Crohn's disease,resection
+110763,2,0,0.0,normal,resection
+1108107,0,0,0.0,normal,biopsy
+1108108,6,0,0.0,normal,biopsy
+1108121,7,0,0.0,normal,biopsy
+1108152,5,0,0.0,normal,biopsy
+1108156,3,0,0.0,normal,biopsy
+111891,1,0,0.0,normal,resection
+112584,5,0,0.0,Crohn's disease,resection
+115284,1,0,0.0,Crohn's disease,resection
+117351,4,0,0.0,Crohn's disease,resection
+123696,4,7,0.21212121212121213,normal,resection
+127643,8,0,0.0,Crohn's disease,biopsy
+143371,2,0,0.0,Crohn's disease,resection
+144119,6,0,0.0,Crohn's disease,resection
+161862,3,0,0.0,Crohn's disease,biopsy
+178961,5,0,0.0,Crohn's disease,biopsy
+182097,7,0,0.0,Crohn's disease,biopsy
+197414,3,0,0.0,Crohn's disease,biopsy

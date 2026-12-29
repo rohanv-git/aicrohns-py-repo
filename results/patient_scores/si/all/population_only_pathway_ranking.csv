@@ -1,0 +1,1152 @@
+pathway,rank,n_celltypes_significant,mean_abs_nes_significant,n_up,n_down
+Reactome_Eukaryotic Translation Elongation R-HSA-156842,1,24,2.4660796601069683,8,16
+Reactome_Formation Of A Pool Of Free 40S Subunits R-HSA-72689,2,24,2.418817452871744,8,16
+Reactome_Peptide Chain Elongation R-HSA-156902,3,23,2.4987971688583515,7,16
+Reactome_Eukaryotic Translation Termination R-HSA-72764,4,23,2.4851300034839277,7,16
+Reactome_Viral mRNA Translation R-HSA-192823,5,23,2.4336064441939707,7,16
+Reactome_GTP Hydrolysis And Joining Of 60S Ribosomal Subunit R-HSA-72706,6,23,2.3847016379069945,7,16
+Reactome_L13a-mediated Translational Silencing Of Ceruloplasmin Expression R-HSA-156827,7,23,2.3841513754309367,7,16
+Reactome_Cap-dependent Translation Initiation R-HSA-72737,8,23,2.3450466270856993,7,16
+Reactome_Nonsense Mediated Decay (NMD) Independent Of Exon Junction Complex (EJC) R-HSA-975956,9,22,2.4708120139517957,6,16
+Reactome_Selenocysteine Synthesis R-HSA-2408557,10,21,2.567118788037627,5,16
+KEGG_Ribosome,11,21,2.4548420645966083,7,14
+Reactome_SRP-dependent Cotranslational Protein Targeting To Membrane R-HSA-1799339,12,21,2.375298298322015,7,14
+Reactome_Regulation Of Expression Of SLITs And ROBOs R-HSA-9010553,13,21,2.2606685275720366,8,13
+KEGG_Phagosome,14,21,2.0403314648515853,20,1
+Hallmark_TNF-alpha Signaling via NF-kB,15,21,1.8727651055289045,9,12
+Reactome_Selenoamino Acid Metabolism R-HSA-2408522,16,20,2.5389346395537014,4,16
+Reactome_Nonsense Mediated Decay (NMD) Enhanced By Exon Junction Complex (EJC) R-HSA-975957,17,20,2.4851465578724654,4,16
+Reactome_rRNA Processing In Nucleus And Cytosol R-HSA-8868773,18,20,2.389027633050878,5,15
+Reactome_Major Pathway Of rRNA Processing In Nucleolus And Cytosol R-HSA-6791226,19,20,2.383519863237536,5,15
+Reactome_rRNA Processing R-HSA-72312,20,20,2.3600964720646482,5,15
+Hallmark_Interferon Gamma Response,21,20,2.2210420589745996,20,0
+"Reactome_Formation Of Ternary Complex, And Subsequently, 43S Complex R-HSA-72695",22,20,2.1195661758862228,7,13
+Reactome_Response Of EIF2AK4 (GCN2) To Amino Acid Deficiency R-HSA-9633012,23,19,2.6164099792956175,3,16
+Reactome_Influenza Viral RNA Transcription And Replication R-HSA-168273,24,19,2.387721303503971,4,15
+Reactome_Cellular Response To Starvation R-HSA-9711097,25,19,2.3663769621601665,4,15
+Reactome_Signaling By ROBO Receptors R-HSA-376176,26,19,2.110572943114288,6,13
+Hallmark_Myc Targets V1,27,19,2.079281122459618,8,11
+Reactome_Translation R-HSA-72766,28,18,2.311623567499009,7,11
+KEGG_Antigen processing and presentation,29,18,2.2511265198972827,17,1
+Reactome_Ribosomal Scanning And Start Codon Recognition R-HSA-72702,30,18,2.1370883613742797,5,13
+KEGG_Viral myocarditis,31,18,2.1362418245636032,17,1
+Reactome_Translation Initiation Complex Formation R-HSA-72649,32,18,2.116650692798859,6,12
+KEGG_Coronavirus disease,33,18,2.10746679430648,4,14
+"Reactome_mRNA Activation Upon Binding Of Cap-Binding Complex And eIFs, Subsequent Binding To 43S R-HSA-72662",34,18,2.102237539496622,6,12
+Reactome_Interferon Gamma Signaling R-HSA-877300,35,18,2.094874398688131,18,0
+Reactome_Interferon Alpha/Beta Signaling R-HSA-909733,36,18,2.089218119131228,18,0
+Reactome_Influenza Infection R-HSA-168255,37,17,2.375068086423633,4,13
+Hallmark_Interferon Alpha Response,38,17,2.3257766318559794,17,0
+KEGG_Systemic lupus erythematosus,39,17,2.132381935590688,16,1
+Reactome_Metabolism Of Amino Acids And Derivatives R-HSA-71291,40,17,2.1054542169677823,5,12
+KEGG_Cell adhesion molecules,41,17,2.095692666414457,17,0
+Hallmark_Allograft Rejection,42,17,2.0073226306127854,17,0
+Reactome_Antigen processing-Cross Presentation R-HSA-1236975,43,17,1.9941498960658086,16,1
+Reactome_SARS-CoV-2 Modulates Host Translation Machinery R-HSA-9754678,44,16,2.29235093805558,3,13
+KEGG_Type I diabetes mellitus,45,16,2.261391219600429,15,1
+KEGG_Rheumatoid arthritis,46,16,2.047722779861622,14,2
+KEGG_Leishmaniasis,47,16,1.9622835791525646,15,1
+Reactome_Cross-presentation Of Soluble Exogenous Antigens (Endosomes) R-HSA-1236978,48,16,1.8897363698708587,14,2
+KEGG_Hematopoietic cell lineage,49,15,2.012170945278118,14,1
+KEGG_Inflammatory bowel disease,50,15,2.005278535686109,14,1
+Reactome_Attenuation Phase R-HSA-3371568,51,15,1.9661490146479217,1,14
+"Reactome_Respiratory Electron Transport, ATP Synthesis By Chemiosmotic Coupling, Heat Production By Uncoupling Proteins R-HSA-163200",52,15,1.9172076452373725,7,8
+Reactome_HSF1 Activation R-HSA-3371511,53,15,1.815346935695408,3,12
+KEGG_Staphylococcus aureus infection,54,14,2.2681528373796955,14,0
+KEGG_Allograft rejection,55,14,2.2151501578939845,13,1
+Reactome_ER-Phagosome Pathway R-HSA-1236974,56,14,2.0834898711179166,12,2
+"Reactome_Antigen Presentation: Folding, Assembly, Peptide Loading Of Class I MHC R-HSA-983170",57,14,1.962279459120498,13,1
+KEGG_Proteasome,58,14,1.9483186377113106,12,2
+KEGG_Epstein-Barr virus infection,59,14,1.9215651655689958,14,0
+Reactome_HSF1-dependent Transactivation R-HSA-3371571,60,14,1.9214724535153433,1,13
+Reactome_Interferon Signaling R-HSA-913531,61,14,1.9177477636564446,14,0
+Reactome_Regulation Of Ornithine Decarboxylase (ODC) R-HSA-350562,62,14,1.914746126197573,12,2
+Reactome_Axon Guidance R-HSA-422475,63,14,1.8804996043212063,4,10
+Reactome_Nervous System Development R-HSA-9675108,64,14,1.8584269229325268,4,10
+KEGG_Parkinson disease,65,14,1.85086350273466,8,6
+Reactome_MHC Class II Antigen Presentation R-HSA-2132295,66,14,1.8434511400150784,14,0
+KEGG_Autoimmune thyroid disease,67,13,2.28036518627553,13,0
+KEGG_Graft-versus-host disease,68,13,2.2187376915562154,12,1
+KEGG_Oxidative phosphorylation,69,13,2.0394880204419095,8,5
+KEGG_Toxoplasmosis,70,13,1.9362835771468707,13,0
+Reactome_Mitochondrial Translation Termination R-HSA-5419276,71,13,1.926066145310591,3,10
+Reactome_Metabolism Of Polyamines R-HSA-351202,72,13,1.8950636890700159,11,2
+Reactome_Respiratory Electron Transport R-HSA-611105,73,13,1.886755933927296,5,8
+Reactome_Citric Acid (TCA) Cycle And Respiratory Electron Transport R-HSA-1428517,74,13,1.8798209594020554,7,6
+Reactome_Cooperation Of Prefoldin And TriC/CCT In Actin And Tubulin Folding R-HSA-389958,75,13,1.8792740149878593,4,9
+Hallmark_Complement,76,13,1.8381261761729077,13,0
+Hallmark_Coagulation,77,13,1.8138493051855695,13,0
+Hallmark_IL-6/JAK/STAT3 Signaling,78,13,1.7508426220286166,13,0
+Reactome_Synthesis Of DNA R-HSA-69239,79,13,1.7190496836052642,9,4
+Hallmark_Oxidative Phosphorylation,80,12,1.9946206461505753,8,4
+KEGG_Lysosome,81,12,1.9708040135740885,12,0
+Reactome_Neutrophil Degranulation R-HSA-6798695,82,12,1.9670517924998332,12,0
+Reactome_Mitochondrial Translation Elongation R-HSA-5389840,83,12,1.9631824916112348,3,9
+Reactome_Mitochondrial Translation R-HSA-5368287,84,12,1.9508644833871447,3,9
+KEGG_Tuberculosis,85,12,1.9404815720522317,12,0
+Reactome_Ubiquitin-dependent Degradation Of Cyclin D R-HSA-75815,86,12,1.9186217119778064,10,2
+Reactome_Vif-mediated Degradation Of APOBEC3G R-HSA-180585,87,12,1.9049525605149682,10,2
+Reactome_Prefoldin Mediated Transfer Of Substrate To CCT/TriC R-HSA-389957,88,12,1.8741622167778882,3,9
+KEGG_Th1 and Th2 cell differentiation,89,12,1.8664748053666005,12,0
+KEGG_Prion disease,90,12,1.8615893191335477,6,6
+KEGG_Th17 cell differentiation,91,12,1.8017533799500614,11,1
+Reactome_Formation Of ATP By Chemiosmotic Coupling R-HSA-163210,92,12,1.757552916848958,8,4
+Reactome_Host Interactions Of HIV Factors R-HSA-162909,93,12,1.755856610222916,12,0
+Reactome_Interleukin-4 And Interleukin-13 Signaling R-HSA-6785807,94,12,1.7165686490690988,11,1
+Reactome_DNA Replication R-HSA-69306,95,12,1.6927510060005753,8,4
+KEGG_Intestinal immune network for IgA production,96,11,2.3039682997990467,11,0
+Hallmark_E2F Targets,97,11,2.0340779949174195,6,5
+Reactome_Mitochondrial Translation Initiation R-HSA-5368286,98,11,1.9824437996658744,3,8
+Reactome_rRNA Modification In Nucleus And Cytosol R-HSA-6790901,99,11,1.9523716246945584,3,8
+Reactome_Immunoregulatory Interactions Between A Lymphoid And A non-Lymphoid Cell R-HSA-198933,100,11,1.9437223603384526,10,1
+KEGG_Complement and coagulation cascades,101,11,1.9244502042529603,11,0
+Reactome_Ubiquitin Mediated Degradation Of Phosphorylated Cdc25A R-HSA-69601,102,11,1.9226300318305383,9,2
+Reactome_Autodegradation Of E3 Ubiquitin Ligase COP1 R-HSA-349425,103,11,1.9175208221594224,9,2
+Reactome_Vpu Mediated Degradation Of CD4 R-HSA-180534,104,11,1.8943683052086429,9,2
+Reactome_Regulation Of IGF Transport And Uptake By IGFBPs R-HSA-381426,105,11,1.8855359343151405,11,0
+KEGG_Cytokine-cytokine receptor interaction,106,11,1.885301350420712,11,0
+Reactome_Degradation Of DVL R-HSA-4641258,107,11,1.8727609457569374,9,2
+Reactome_Hh Mutants Are Degraded By ERAD R-HSA-5362768,108,11,1.8725959169997068,9,2
+Hallmark_Myc Targets V2,109,11,1.871624433158801,3,8
+Reactome_FBXL7 Down-Regulates AURKA During Mitotic Entry And In Early Mitosis R-HSA-8854050,110,11,1.8688108498690534,9,2
+Reactome_SCF-beta-TrCP Mediated Degradation Of Emi1 R-HSA-174113,111,11,1.86845939578149,9,2
+Hallmark_Epithelial Mesenchymal Transition,112,11,1.8664491887134476,9,2
+Hallmark_Inflammatory Response,113,11,1.8562726939950116,9,2
+Reactome_Degradation Of AXIN R-HSA-4641257,114,11,1.8506547360528047,9,2
+Reactome_Regulation Of RUNX3 Expression And Activity R-HSA-8941858,115,11,1.8405787415489525,9,2
+Reactome_Orc1 Removal From Chromatin R-HSA-68949,116,11,1.8396821857821004,9,2
+Reactome_Cytokine Signaling In Immune System R-HSA-1280215,117,11,1.8244266120423376,11,0
+Reactome_NIK To Noncanonical NF-kB Signaling R-HSA-5676590,118,11,1.8047665178711674,9,2
+Reactome_TNFR2 Non-Canonical NF-kB Pathway R-HSA-5668541,119,11,1.7946927192400848,9,2
+Reactome_Costimulation By CD28 Family R-HSA-388841,120,11,1.786487619988791,11,0
+Reactome_G1/S DNA Damage Checkpoints R-HSA-69615,121,11,1.7830433481381045,9,2
+Reactome_Mitochondrial Protein Import R-HSA-1268020,122,11,1.7751585792149809,3,8
+Reactome_APC/C-mediated Degradation Of Cell Cycle Proteins R-HSA-174143,123,11,1.7633017731865666,9,2
+Reactome_Activation Of NF-kappaB In B Cells R-HSA-1169091,124,11,1.7615566719927775,8,3
+Reactome_FCERI Mediated NF-kB Activation R-HSA-2871837,125,11,1.755180188385853,9,2
+Reactome_Regulation Of HSF1-mediated Heat Shock Response R-HSA-3371453,126,11,1.7526769082075353,0,11
+Reactome_TCR Signaling R-HSA-202403,127,11,1.6998800498235922,10,1
+Reactome_Degradation Of Extracellular Matrix R-HSA-1474228,128,10,1.9707930148770643,10,0
+Reactome_Regulation Of Activated PAK-2p34 By Proteasome Mediated Degradation R-HSA-211733,129,10,1.9583812651796666,8,2
+Reactome_Regulation Of Apoptosis R-HSA-169911,130,10,1.9479530922886457,8,2
+KEGG_Mineral absorption,131,10,1.9347110831438528,1,9
+KEGG_Huntington disease,132,10,1.9253826599576338,7,3
+Reactome_Hh Mutants Abrogate Ligand Secretion R-HSA-5387390,133,10,1.9048573893260645,8,2
+Reactome_Complex I Biogenesis R-HSA-6799198,134,10,1.8885740707567193,6,4
+Hallmark_Apical Junction,135,10,1.8862382741655879,10,0
+Reactome_Asymmetric Localization Of PCP Proteins R-HSA-4608870,136,10,1.885615727080241,8,2
+Reactome_AUF1 (hnRNP D0) Binds And Destabilizes mRNA R-HSA-450408,137,10,1.883528342686229,7,3
+Reactome_Stabilization Of P53 R-HSA-69541,138,10,1.8791955719380495,8,2
+Reactome_Activation Of APC/C And APC/C:Cdc20 Mediated Degradation Of Mitotic Proteins R-HSA-176814,139,10,1.8697304714955627,8,2
+Reactome_APC/C:Cdc20 Mediated Degradation Of Mitotic Proteins R-HSA-176409,140,10,1.8623664043269408,8,2
+Reactome_Regulation Of Complement Cascade R-HSA-977606,141,10,1.859734495913515,10,0
+Reactome_Oxygen-dependent Proline Hydroxylation Of Hypoxia-inducible Factor Alpha R-HSA-1234176,142,10,1.8469808836636663,8,2
+Reactome_Degradation Of GLI2 By Proteasome R-HSA-5610783,143,10,1.8354592122554299,8,2
+Reactome_GLI3 Is Processed To GLI3R By Proteasome R-HSA-5610785,144,10,1.8354592122554299,8,2
+Reactome_APC:Cdc20 Mediated Degradation Of Cell Cycle Proteins Before Cycle Checkpoint Satisfied R-HSA-179419,145,10,1.8345322964167612,8,2
+Reactome_RUNX1 Regulates Transcription Of Genes Involved In Differentiation Of HSCs R-HSA-8939236,146,10,1.8343663627100693,8,2
+Reactome_Complement Cascade R-HSA-166658,147,10,1.827355486861815,10,0
+Reactome_Dectin-1 Mediated Noncanonical NF-kB Signaling R-HSA-5607761,148,10,1.8262224364478232,8,2
+Reactome_Degradation Of GLI1 By Proteasome R-HSA-5610780,149,10,1.8261754160265755,8,2
+Reactome_Post-translational Protein Phosphorylation R-HSA-8957275,150,10,1.8241618002537092,10,0
+Reactome_Cellular Response To Heat Stress R-HSA-3371556,151,10,1.8110487725076634,0,10
+Reactome_p53-Dependent G1 DNA Damage Response R-HSA-69563,152,10,1.808704317999109,8,2
+Reactome_Downstream TCR Signaling R-HSA-202424,153,10,1.7860340411485969,9,1
+Reactome_Switching Of Origins To A Post-Replicative State R-HSA-69052,154,10,1.7665149469378068,8,2
+Reactome_Interleukin-1 Signaling R-HSA-9020702,155,10,1.7571371363358665,9,1
+Reactome_Cristae Formation R-HSA-8949613,156,10,1.7498638963120545,6,4
+Reactome_DNA Replication Pre-Initiation R-HSA-69002,157,10,1.7425344040496387,8,2
+Reactome_Hedgehog Off State R-HSA-5610787,158,10,1.7424456251609328,8,2
+Reactome_Extracellular Matrix Organization R-HSA-1474244,159,9,2.073892761939491,9,0
+KEGG_Spliceosome,160,9,1.9985607696781134,0,9
+Reactome_Role Of GTSE1 In G2/M Progression After G2 Checkpoint R-HSA-8852276,161,9,1.9955169763432474,6,3
+Reactome_GSK3B And BTRC:CUL1-mediated-degradation Of NFE2L2 R-HSA-9762114,162,9,1.9477896913402424,7,2
+KEGG_Diabetic cardiomyopathy,163,9,1.928872012743182,6,3
+KEGG_Herpes simplex virus 1 infection,164,9,1.9141120077866303,8,1
+Reactome_SCF(Skp2)-mediated Degradation Of P27/P21 R-HSA-187577,165,9,1.9090445801771823,6,3
+Reactome_Cell Junction Organization R-HSA-446728,166,9,1.8953157524917255,8,1
+Reactome_Formation Of Tubulin Folding Intermediates By CCT/TriC R-HSA-389960,167,9,1.8852814808147673,1,8
+Reactome_Hedgehog Ligand Biogenesis R-HSA-5358346,168,9,1.8812393204901605,7,2
+KEGG_Viral protein interaction with cytokine and cytokine receptor,169,9,1.8670192951819504,9,0
+Reactome_Cdc20:Phospho-APC/C Mediated Degradation Of Cyclin A R-HSA-174184,170,9,1.8619436397664846,7,2
+Reactome_PCP/CE Pathway R-HSA-4086400,171,9,1.8485411087865673,8,1
+KEGG_Human immunodeficiency virus 1 infection,172,9,1.8345665843860581,9,0
+Reactome_Cellular Responses To Stimuli R-HSA-8953897,173,9,1.8340771112254606,1,8
+Reactome_APC/C:Cdc20 Mediated Degradation Of Securin R-HSA-174154,174,9,1.8319844524515925,7,2
+Reactome_CDK-mediated Phosphorylation And Removal Of Cdc6 R-HSA-69017,175,9,1.828199671311034,7,2
+Reactome_Regulation Of APC/C Activators Between G1/S And Early Anaphase R-HSA-176408,176,9,1.826863696953753,7,2
+Reactome_Metabolism Of RNA R-HSA-8953854,177,9,1.824297299092321,2,7
+KEGG_Alzheimer disease,178,9,1.8053071462176409,7,2
+KEGG_Amyotrophic lateral sclerosis,179,9,1.803030732102564,5,4
+Reactome_Cellular Responses To Stress R-HSA-2262752,180,9,1.795056839322911,1,8
+Reactome_Assembly Of Pre-Replicative Complex R-HSA-68867,181,9,1.7909280500948215,7,2
+KEGG_Human papillomavirus infection,182,9,1.7619099792201025,9,0
+Reactome_Peptide Ligand-Binding Receptors R-HSA-375276,183,9,1.7358291055126787,9,0
+Reactome_Transcription-Coupled Nucleotide Excision Repair (TC-NER) R-HSA-6781827,184,9,1.730339408841228,0,9
+Reactome_Class A/1 (Rhodopsin-like Receptors) R-HSA-373076,185,9,1.7208157151866053,9,0
+KEGG_NOD-like receptor signaling pathway,186,9,1.7117690114503932,9,0
+Reactome_Downstream Signaling Events Of B Cell Receptor (BCR) R-HSA-1168372,187,9,1.711262521205278,7,2
+Reactome_GPCR Ligand Binding R-HSA-500792,188,9,1.6793549874986513,8,1
+KEGG_Influenza A,189,8,2.0313900907990865,8,0
+Reactome_Defective CFTR Causes Cystic Fibrosis R-HSA-5678895,190,8,1.9601977218361182,6,2
+Reactome_Processing Of Capped Intron-Containing Pre-mRNA R-HSA-72203,191,8,1.9498920391282946,0,8
+Reactome_mRNA Splicing R-HSA-72172,192,8,1.9362774933881892,0,8
+Reactome_Collagen Formation R-HSA-1474290,193,8,1.9197577218433914,7,1
+Reactome_Negative Regulation Of NOTCH4 Signaling R-HSA-9604323,194,8,1.8927043439095668,6,2
+Hallmark_mTORC1 Signaling,195,8,1.8885135958719208,3,5
+Reactome_Autodegradation Of Cdh1 By Cdh1:APC/C R-HSA-174084,196,8,1.8834805195211746,6,2
+KEGG_Bacterial invasion of epithelial cells,197,8,1.8814796995402678,8,0
+Reactome_APC/C:Cdh1 Mediated Degradation Of Cdc20 And APC/C:Cdh1 Targets In Late Mitosis/Early G1 R-HSA-174178,198,8,1.8779316103881944,6,2
+Reactome_ABC Transporter Disorders R-HSA-5619084,199,8,1.873506119591465,7,1
+Reactome_Assembly Of Collagen Fibrils And Other Multimeric Structures R-HSA-2022090,200,8,1.8726666692922738,8,0
+Reactome_Regulation Of RAS By GAPs R-HSA-5658442,201,8,1.8703621018232228,6,2
+Reactome_Regulation Of RUNX2 Expression And Activity R-HSA-8939902,202,8,1.8420157844774399,7,1
+Reactome_Developmental Biology R-HSA-1266738,203,8,1.8063071541005997,2,6
+Reactome_Nuclear Events Mediated By NFE2L2 R-HSA-9759194,204,8,1.7999416214181259,6,2
+Reactome_G2/M Checkpoints R-HSA-69481,205,8,1.7880157813640918,6,2
+KEGG_Human T-cell leukemia virus 1 infection,206,8,1.7847275794816797,8,0
+KEGG_Human cytomegalovirus infection,207,8,1.7811273981350806,8,0
+Reactome_ABC-family Proteins Mediated Transport R-HSA-382556,208,8,1.7807206788369876,6,2
+KEGG_Ribosome biogenesis in eukaryotes,209,8,1.7729881546572437,1,7
+Reactome_Signaling By Interleukins R-HSA-449147,210,8,1.7721926515793909,7,1
+Reactome_HSP90 Chaperone Cycle For Steroid Hormone Receptors (SHR) In Presence Of Ligand R-HSA-3371497,211,8,1.7670727864007016,0,8
+KEGG_Protein processing in endoplasmic reticulum,212,8,1.7640796357005575,3,5
+Reactome_Role Of Nef In HIV-1 Replication And Disease Pathogenesis R-HSA-164952,213,8,1.763583404531271,8,0
+Reactome_Regulation Of PTEN Stability And Activity R-HSA-8948751,214,8,1.7614359536232398,8,0
+KEGG_Non-alcoholic fatty liver disease,215,8,1.759210627715536,4,4
+KEGG_Thermogenesis,216,8,1.7570466856805076,6,2
+Hallmark_KRAS Signaling Up,217,8,1.7463647381653153,8,0
+Reactome_Regulation Of mRNA Stability By Proteins That Bind AU-rich Elements R-HSA-450531,218,8,1.737323937886115,6,2
+Reactome_Interleukin-2 Family Signaling R-HSA-451927,219,8,1.7328926557929312,8,0
+Reactome_Formation Of TC-NER Pre-Incision Complex R-HSA-6781823,220,8,1.7097872277462782,0,8
+KEGG_TNF signaling pathway,221,8,1.7074414441322487,5,3
+Reactome_Nucleotide Excision Repair R-HSA-5696398,222,8,1.701030231524909,0,8
+Reactome_Transcriptional Regulation By RUNX2 R-HSA-8878166,223,8,1.6974903057699129,7,1
+KEGG_Tight junction,224,8,1.6849524251174084,6,2
+Reactome_Cooperation Of PDCL (PhLP1) And TRiC/CCT In G-protein Beta Folding R-HSA-6814122,225,8,1.6747121365132709,2,6
+KEGG_Legionellosis,226,8,1.6710621222641802,4,4
+Reactome_Nuclear Envelope (NE) Reassembly R-HSA-2995410,227,8,1.6707312569633517,2,6
+Reactome_Gene And Protein Expression By JAK-STAT Signaling After Interleukin-12 Stimulation R-HSA-8950505,228,8,1.6699458862637984,4,4
+Reactome_Antigen Activates B Cell Receptor Leading To Second Messenger Generation R-HSA-983695,229,8,1.6684514333553417,6,2
+Hallmark_Estrogen Response Early,230,8,1.6621296945724002,3,5
+Reactome_Interleukin-12 Signaling R-HSA-9020591,231,8,1.6395352191549142,5,3
+Reactome_Global Genome Nucleotide Excision Repair (GG-NER) R-HSA-5696399,232,8,1.6248586234420328,1,7
+KEGG_ECM-receptor interaction,233,7,2.058013152348949,7,0
+Reactome_mRNA Splicing - Major Pathway R-HSA-72163,234,7,2.0250806521521776,0,7
+Reactome_Interleukin-10 Signaling R-HSA-6783783,235,7,2.002029207219161,7,0
+Reactome_Diseases Of Glycosylation R-HSA-3781865,236,7,1.9790471171549908,7,0
+Reactome_Cell-Cell Communication R-HSA-1500931,237,7,1.972021709814639,7,0
+Reactome_O-linked Glycosylation R-HSA-5173105,238,7,1.9267557730238771,7,0
+Reactome_EPH-Ephrin Signaling R-HSA-2682334,239,7,1.9198881065310693,7,0
+Reactome_Antimicrobial Peptides R-HSA-6803157,240,7,1.917252128399592,7,0
+Reactome_mRNA 3-End Processing R-HSA-72187,241,7,1.9065246097820208,0,7
+KEGG_Natural killer cell mediated cytotoxicity,242,7,1.879649101493627,7,0
+KEGG_Pertussis,243,7,1.8749316121761836,6,1
+Reactome_PINK1-PRKN Mediated Mitophagy R-HSA-5205685,244,7,1.8693176988791034,0,7
+Hallmark_Glycolysis,245,7,1.8559213998639088,7,0
+Reactome_Pyroptosis R-HSA-5620971,246,7,1.8537928123472889,5,2
+Reactome_Interleukin-1 Family Signaling R-HSA-446652,247,7,1.8335858188623533,7,0
+Reactome_Cellular Response To Hypoxia R-HSA-1234174,248,7,1.8334542077348372,5,2
+Reactome_Generation Of Second Messenger Molecules R-HSA-202433,249,7,1.8278048092859331,6,1
+Reactome_FCGR3A-mediated Phagocytosis R-HSA-9664422,250,7,1.8260626980054349,7,0
+Reactome_Gap-filling DNA Repair Synthesis And Ligation In TC-NER R-HSA-6782210,251,7,1.798437660970453,0,7
+KEGG_NF-kappa B signaling pathway,252,7,1.796696865805415,6,1
+KEGG_Glycolysis / Gluconeogenesis,253,7,1.7962533540950718,6,1
+Hallmark_Unfolded Protein Response,254,7,1.790178877734012,0,7
+Reactome_PERK Regulates Gene Expression R-HSA-381042,255,7,1.7839145337137257,0,7
+Reactome_Hedgehog On State R-HSA-5632684,256,7,1.779902642362573,5,2
+Reactome_Cyclin E Associated Events During G1/S Transition R-HSA-69202,257,7,1.7727690189402865,4,3
+Reactome_Cyclin A:Cdk2-associated Events At S Phase Entry R-HSA-69656,258,7,1.7691261372567106,4,3
+Reactome_Glycosaminoglycan Metabolism R-HSA-1630316,259,7,1.7655352409499356,6,1
+Reactome_SARS-CoV-2 Activates/Modulates Innate And Adaptive Immune Responses R-HSA-9705671,260,7,1.7533998776425705,7,0
+Reactome_Platelet Degranulation R-HSA-114608,261,7,1.7499868735479338,7,0
+Reactome_Signaling By B Cell Receptor (BCR) R-HSA-983705,262,7,1.7492268369675048,6,1
+Reactome_APC/C:Cdc20 Mediated Degradation Of Cyclin B R-HSA-174048,263,7,1.716420840544723,1,6
+Reactome_Selective Autophagy R-HSA-9663891,264,7,1.7153040650708722,0,7
+Reactome_Apoptosis R-HSA-109581,265,7,1.708252311726197,7,0
+Reactome_Interleukin-12 Family Signaling R-HSA-447115,266,7,1.703805345227704,5,2
+Reactome_SARS-CoV-2-host Interactions R-HSA-9705683,267,7,1.6985204571582497,1,6
+Reactome_CLEC7A (Dectin-1) Signaling R-HSA-5607764,268,7,1.6955419856428156,6,1
+Reactome_Programmed Cell Death R-HSA-5357801,269,7,1.6851438177222267,7,0
+Reactome_Cell Surface Interactions At Vascular Wall R-HSA-202733,270,7,1.6805103595554713,7,0
+Reactome_Transcriptional Regulation By RUNX3 R-HSA-8878159,271,7,1.65057938240106,6,1
+Hallmark_DNA Repair,272,7,1.6436842778746406,2,5
+Reactome_APC-Cdc20 Mediated Degradation Of Nek2A R-HSA-179409,273,7,1.6316263744064454,1,6
+KEGG_Pancreatic secretion,274,7,1.6301488361789087,7,0
+Reactome_HIV Infection R-HSA-162906,275,7,1.6246411950809645,6,1
+Reactome_O-linked Glycosylation Of Mucins R-HSA-913709,276,6,2.1320251843022096,6,0
+Hallmark_G2-M Checkpoint,277,6,2.0090751627583576,3,3
+Reactome_RNA Polymerase II Transcription Termination R-HSA-73856,278,6,1.9714620373098157,0,6
+Reactome_Transport Of Mature mRNA Derived From An Intron-Containing Transcript R-HSA-159236,279,6,1.9501419118238656,0,6
+Reactome_Chromosome Maintenance R-HSA-73886,280,6,1.8820497098344369,3,3
+KEGG_Regulation of actin cytoskeleton,281,6,1.8811483300538019,6,0
+Reactome_G1/S Transition R-HSA-69206,282,6,1.867428976464242,4,2
+Reactome_ECM Proteoglycans R-HSA-3000178,283,6,1.8673454019492421,6,0
+Reactome_Signaling By NOTCH4 R-HSA-9013694,284,6,1.8474276529319704,5,1
+Reactome_EPHB-mediated Forward Signaling R-HSA-3928662,285,6,1.8393538557349098,6,0
+KEGG_Pathways of neurodegeneration,286,6,1.8291148076667876,4,2
+Reactome_C-type Lectin Receptors (CLRs) R-HSA-5621481,287,6,1.8277721309422752,5,1
+Reactome_Mitophagy R-HSA-5205647,288,6,1.827752125020193,0,6
+KEGG_JAK-STAT signaling pathway,289,6,1.8216525098058363,6,0
+KEGG_Adherens junction,290,6,1.8198159881682432,6,0
+Reactome_Detoxification Of Reactive Oxygen Species R-HSA-3299685,291,6,1.8179227213887106,5,1
+Reactome_RHO GTPases Activate WASPs And WAVEs R-HSA-5663213,292,6,1.811305448356541,6,0
+KEGG_Pathogenic Escherichia coli infection,293,6,1.8048803556379578,6,0
+Reactome_Response To Elevated Platelet Cytosolic Ca2+ R-HSA-76005,294,6,1.7906388955502373,6,0
+Reactome_Dual Incision In TC-NER R-HSA-6782135,295,6,1.7893480793615166,0,6
+KEGG_Focal adhesion,296,6,1.7879958762651693,6,0
+Reactome_Degradation Of Beta-Catenin By Destruction Complex R-HSA-195253,297,6,1.7858140557756723,5,1
+Reactome_Cholesterol Biosynthesis R-HSA-191273,298,6,1.7784108822333657,1,5
+Reactome_KEAP1-NFE2L2 Pathway R-HSA-9755511,299,6,1.7533408907245709,5,1
+Reactome_Fcgamma Receptor (FCGR) Dependent Phagocytosis R-HSA-2029480,300,6,1.744160581163441,6,0
+KEGG_PPAR signaling pathway,301,6,1.7440267689982045,3,3
+Reactome_Hemostasis R-HSA-109582,302,6,1.7393028867454785,6,0
+Hallmark_Angiogenesis,303,6,1.7392660975108685,6,0
+Reactome_Late Endosomal Microautophagy R-HSA-9615710,304,6,1.7376238280547687,0,6
+Reactome_Transport To Golgi And Subsequent Modification R-HSA-948021,305,6,1.7351333950849128,6,0
+Reactome_ATF4 Activates Genes In Response To Endoplasmic Reticulum Stress R-HSA-380994,306,6,1.7301679905711644,0,6
+Reactome_UCH Proteinases R-HSA-5689603,307,6,1.7287744605028867,4,2
+Reactome_Regulation Of Actin Dynamics For Phagocytic Cup Formation R-HSA-2029482,308,6,1.726379474200252,6,0
+Reactome_Sealing Of Nuclear Envelope (NE) By ESCRT-III R-HSA-9668328,309,6,1.7190371670656048,0,6
+Reactome_Nef-mediated Downmodulation Of Cell Surface Receptors By Recruitment To Clathrin Adapters R-HSA-164938,310,6,1.7015577130692041,6,0
+Hallmark_Apoptosis,311,6,1.692465137350369,2,4
+Reactome_Metabolism Of Nucleotides R-HSA-15869,312,6,1.691828657435134,6,0
+KEGG_Yersinia infection,313,6,1.691236831552369,6,0
+KEGG_Vibrio cholerae infection,314,6,1.6859590743529322,5,1
+KEGG_Lipid and atherosclerosis,315,6,1.6826958691751948,1,5
+Reactome_Protein Localization R-HSA-9609507,316,6,1.6696442261331306,1,5
+KEGG_Glutathione metabolism,317,6,1.6625799440988667,4,2
+Reactome_TGF-beta Receptor Signaling Activates SMADs R-HSA-2173789,318,6,1.6480262682095577,0,6
+Reactome_RHOBTB GTPase Cycle R-HSA-9706574,319,6,1.6468277202026178,0,6
+KEGG_Necroptosis,320,6,1.645213341648116,6,0
+Reactome_Recognition Of DNA Damage By PCNA-containing Replication Complex R-HSA-110314,321,6,1.6422055751339695,0,6
+KEGG_Leukocyte transendothelial migration,322,6,1.6298508490600352,6,0
+Reactome_Class I MHC Mediated Antigen Processing And Presentation R-HSA-983169,323,6,1.6246384691037552,6,0
+Reactome_Leishmania Infection R-HSA-9658195,324,6,1.6123963225315325,6,0
+KEGG_Protein export,325,6,1.6035828644745589,2,4
+Reactome_Non-integrin membrane-ECM Interactions R-HSA-3000171,326,5,1.9885246759661517,5,0
+Reactome_Transport Of Mature Transcript To Cytoplasm R-HSA-72202,327,5,1.972598579968777,0,5
+KEGG_Amoebiasis,328,5,1.884800985964278,5,0
+Reactome_G Alpha (I) Signaling Events R-HSA-418594,329,5,1.884775598355342,5,0
+Reactome_Chaperonin-mediated Protein Folding R-HSA-390466,330,5,1.8685961916261102,1,4
+Reactome_Synthesis Of Substrates In N-glycan Biosythesis R-HSA-446219,331,5,1.8532820181281422,5,0
+Reactome_Protein Folding R-HSA-391251,332,5,1.8520763013591313,1,4
+KEGG_RNA transport,333,5,1.8345832022474133,0,5
+Reactome_Golgi-to-ER Retrograde Transport R-HSA-8856688,334,5,1.8317449512828918,5,0
+Reactome_ER To Golgi Anterograde Transport R-HSA-199977,335,5,1.8312359464565688,5,0
+Reactome_COPI-dependent Golgi-to-ER Retrograde Traffic R-HSA-6811434,336,5,1.8241683633741843,5,0
+Reactome_NGF-stimulated Transcription R-HSA-9031628,337,5,1.8228422121724097,0,5
+Reactome_Diseases Of Metabolism R-HSA-5668914,338,5,1.819656815354896,5,0
+KEGG_Protein digestion and absorption,339,5,1.8162669581773456,3,2
+Reactome_Cellular Response To Chemical Stress R-HSA-9711123,340,5,1.8153061935213237,4,1
+KEGG_Proteoglycans in cancer,341,5,1.79832081771068,4,1
+KEGG_Salmonella infection,342,5,1.788994685060943,4,1
+Hallmark_IL-2/STAT5 Signaling,343,5,1.7880403985574091,5,0
+Reactome_Nuclear Receptor Transcription Pathway R-HSA-383280,344,5,1.7816699395910955,0,5
+KEGG_Kaposi sarcoma-associated herpesvirus infection,345,5,1.7802709187189258,5,0
+KEGG_Retrograde endocannabinoid signaling,346,5,1.7755577647021448,2,3
+Reactome_Regulated Necrosis R-HSA-5218859,347,5,1.7508328023839639,2,3
+Reactome_Amyloid Fiber Formation R-HSA-977225,348,5,1.7503742777996336,4,1
+Reactome_Intra-Golgi And Retrograde Golgi-to-ER Traffic R-HSA-6811442,349,5,1.7401743137027252,5,0
+Reactome_Downregulation Of TGF-beta Receptor Signaling R-HSA-2173788,350,5,1.7349694843269006,0,5
+KEGG_Fc gamma R-mediated phagocytosis,351,5,1.7283702480402923,5,0
+Reactome_Intrinsic Pathway For Apoptosis R-HSA-109606,352,5,1.7258781180966938,4,1
+Reactome_Collagen Degradation R-HSA-1442490,353,5,1.7240893915731266,5,0
+Reactome_MAPK6/MAPK4 Signaling R-HSA-5687128,354,5,1.7237795968918306,4,1
+Reactome_Unfolded Protein Response (UPR) R-HSA-381119,355,5,1.7223972919129686,1,4
+Reactome_Heparan Sulfate/Heparin (HS-GAG) Metabolism R-HSA-1638091,356,5,1.7184783004509907,5,0
+Hallmark_Hypoxia,357,5,1.7146822592115925,1,4
+Reactome_ESR-mediated Signaling R-HSA-8939211,358,5,1.707907915936822,0,5
+Reactome_S Phase R-HSA-69242,359,5,1.7072736404712479,3,2
+Reactome_Estrogen-dependent Gene Expression R-HSA-9018519,360,5,1.7032921277583064,0,5
+Reactome_Signaling By NOTCH R-HSA-157118,361,5,1.6858231380781592,5,0
+KEGG_Cardiac muscle contraction,362,5,1.6741564938216513,3,2
+KEGG_Peroxisome,363,5,1.6735506373461064,5,0
+KEGG_Spinocerebellar ataxia,364,5,1.6709627259432138,4,1
+Reactome_ROS And RNS Production In Phagocytes R-HSA-1222556,365,5,1.6614638119934368,4,1
+Reactome_Senescence-Associated Secretory Phenotype (SASP) R-HSA-2559582,366,5,1.6557655333477097,0,5
+KEGG_Chemokine signaling pathway,367,5,1.646339256784535,5,0
+KEGG_Primary immunodeficiency,368,5,1.644478612716335,5,0
+Hallmark_Protein Secretion,369,5,1.643269381124118,5,0
+Reactome_VEGFA-VEGFR2 Pathway R-HSA-4420097,370,5,1.639275880629275,4,1
+Reactome_trans-Golgi Network Vesicle Budding R-HSA-199992,371,5,1.636798907566422,4,1
+KEGG_Viral carcinogenesis,372,5,1.616381694823501,5,0
+KEGG_Endocytosis,373,5,1.6156796636072674,5,0
+Reactome_Activation Of HOX Genes During Differentiation R-HSA-5619507,374,5,1.602664830467593,0,5
+Hallmark_UV Response Up,375,5,1.602239367976289,2,3
+Reactome_Aggrephagy R-HSA-9646399,376,5,1.596134268120906,0,5
+Reactome_COPII-mediated Vesicle Transport R-HSA-204005,377,5,1.588759921053436,4,1
+Reactome_Signaling By FGFR3 R-HSA-5654741,378,5,1.5649791631304069,0,5
+Reactome_Disorders Of Transmembrane Transporters R-HSA-5619115,379,5,1.5631245280648751,4,1
+Reactome_HIV Life Cycle R-HSA-162587,380,5,1.560443489042426,0,5
+Reactome_Signaling By VEGF R-HSA-194138,381,5,1.5535277839461998,4,1
+Reactome_Cell Cycle Checkpoints R-HSA-69620,382,4,2.064073832778583,2,2
+Reactome_Diseases Associated With O-glycosylation Of Proteins R-HSA-3906995,383,4,2.0167538343765843,4,0
+KEGG_DNA replication,384,4,2.0006683229590427,1,3
+Reactome_Activation Of Pre-Replicative Complex R-HSA-68962,385,4,1.9819866459728053,1,3
+Reactome_COPI-mediated Anterograde Transport R-HSA-6807878,386,4,1.9532972150425516,4,0
+Reactome_Mitotic G1 Phase And G1/S Transition R-HSA-453279,387,4,1.9482359471759672,4,0
+Reactome_Mitotic Metaphase And Anaphase R-HSA-2555396,388,4,1.9409463327523468,2,2
+Reactome_Mitotic Anaphase R-HSA-68882,389,4,1.939793377650798,2,2
+Reactome_EML4 And NUDC In Mitotic Spindle Formation R-HSA-9648025,390,4,1.909076079587256,2,2
+KEGG_Mucin type O-glycan biosynthesis,391,4,1.9054066281974698,4,0
+Reactome_Asparagine N-linked Glycosylation R-HSA-446203,392,4,1.8988415958482516,4,0
+Reactome_Separation Of Sister Chromatids R-HSA-2467813,393,4,1.8934250970568374,3,1
+Reactome_EPH-ephrin Mediated Repulsion Of Cells R-HSA-3928665,394,4,1.881903540847882,4,0
+Reactome_Mitotic Spindle Checkpoint R-HSA-69618,395,4,1.8682382904992059,2,2
+Reactome_Diseases Associated With Glycosaminoglycan Metabolism R-HSA-3560782,396,4,1.8568201670402074,4,0
+Reactome_Sensory Processing Of Sound By Outer Hair Cells Of Cochlea R-HSA-9662361,397,4,1.8547007931862185,4,0
+Reactome_G2/M DNA Damage Checkpoint R-HSA-69473,398,4,1.847242655704793,2,2
+Reactome_Nuclear Events (Kinase And Transcription Factor Activation) R-HSA-198725,399,4,1.8458055885296827,0,4
+Reactome_DNA Strand Elongation R-HSA-69190,400,4,1.8455361614573125,1,3
+"KEGG_Parathyroid hormone synthesis, secretion and action",401,4,1.8398527160609937,1,3
+"Reactome_Platelet Activation, Signaling And Aggregation R-HSA-76002",402,4,1.8277708619128548,4,0
+KEGG_Cell cycle,403,4,1.8098159286440525,3,1
+Reactome_Telomere Maintenance R-HSA-157579,404,4,1.7994287723752975,2,2
+Reactome_DAG And IP3 Signaling R-HSA-1489509,405,4,1.7992007619405193,4,0
+KEGG_Dilated cardiomyopathy,406,4,1.7939629229561744,4,0
+Hallmark_Apical Surface,407,4,1.7926107976820207,4,0
+Reactome_Adaptive Immune System R-HSA-1280218,408,4,1.7913473760302696,4,0
+Reactome_Glycosphingolipid Metabolism R-HSA-1660662,409,4,1.7859810740984465,4,0
+Reactome_Biosynthesis Of N-glycan Precursor (Dolichol LLO) And Transfer To Protein R-HSA-446193,410,4,1.7826478975322415,4,0
+Reactome_RAB Geranylgeranylation R-HSA-8873719,411,4,1.7808942409382003,4,0
+Reactome_Homology Directed Repair R-HSA-5693538,412,4,1.7801354212102782,1,3
+Reactome_Signaling By Hedgehog R-HSA-5358351,413,4,1.7783213262646238,3,1
+Reactome_NR1H2 And NR1H3-mediated Signaling R-HSA-9024446,414,4,1.7749593486046384,1,3
+Hallmark_Fatty Acid Metabolism,415,4,1.7685799114187897,3,1
+KEGG_IL-17 signaling pathway,416,4,1.7654785645816442,2,2
+Reactome_Extension Of Telomeres R-HSA-180786,417,4,1.7637479598902133,3,1
+Reactome_Signaling By Insulin Receptor R-HSA-74752,418,4,1.7539339368759528,4,0
+Reactome_IRE1alpha Activates Chaperones R-HSA-381070,419,4,1.7523794042344223,1,3
+Reactome_L1CAM Interactions R-HSA-373760,420,4,1.751834542698284,3,1
+Reactome_Pyruvate Metabolism And Citric Acid (TCA) Cycle R-HSA-71406,421,4,1.7504989387001952,3,1
+Reactome_DAP12 Interactions R-HSA-2172127,422,4,1.7465309329025442,4,0
+Reactome_Chaperone Mediated Autophagy R-HSA-9613829,423,4,1.7438293385282215,0,4
+KEGG_Malaria,424,4,1.7404332358329047,3,1
+Reactome_Resolution Of Abasic Sites (AP Sites) R-HSA-73933,425,4,1.7402790809990927,1,3
+KEGG_TGF-beta signaling pathway,426,4,1.7398779631814556,0,4
+Reactome_DNA Double Strand Break Response R-HSA-5693606,427,4,1.738608153835953,0,4
+Reactome_Association Of TriC/CCT With Target Proteins During Biosynthesis R-HSA-390471,428,4,1.729345036473255,1,3
+Reactome_Interconversion Of Nucleotide Di- And Triphosphates R-HSA-499943,429,4,1.7283914756830674,3,1
+Reactome_Chondroitin Sulfate/Dermatan Sulfate Metabolism R-HSA-1793185,430,4,1.724747387864632,4,0
+KEGG_Neutrophil extracellular trap formation,431,4,1.7205636949510001,4,0
+Reactome_Ca2+ Pathway R-HSA-4086398,432,4,1.7194807366991622,2,2
+Hallmark_p53 Pathway,433,4,1.7189074685565746,1,3
+Hallmark_Estrogen Response Late,434,4,1.7160303802237347,4,0
+KEGG_C-type lectin receptor signaling pathway,435,4,1.6937552287819193,3,1
+Reactome_XBP1(S) Activates Chaperone Genes R-HSA-381038,436,4,1.691831243135819,2,2
+Reactome_TAK1-dependent IKK And NF-kappa-B Activation R-HSA-445989,437,4,1.6909026359031458,3,1
+Reactome_Beta-catenin Independent WNT Signaling R-HSA-3858494,438,4,1.6898853968969234,3,1
+Reactome_COPI-independent Golgi-to-ER Retrograde Traffic R-HSA-6811436,439,4,1.6841124363639794,2,2
+Hallmark_Cholesterol Homeostasis,440,4,1.6807354088194844,3,1
+Reactome_Anti-inflammatory Response Favoring Leishmania Infection R-HSA-9662851,441,4,1.6795057050986093,3,1
+KEGG_Amphetamine addiction,442,4,1.6771190663770306,0,4
+Reactome_HIV Elongation Arrest And Recovery R-HSA-167287,443,4,1.6717959604524508,0,4
+Reactome_Metabolism Of Carbohydrates R-HSA-71387,444,4,1.6702298214427453,3,1
+Reactome_NRAGE Signals Death Thru JNK R-HSA-193648,445,4,1.6619512739809466,3,1
+Reactome_Insulin Receptor Recycling R-HSA-77387,446,4,1.658832867032965,4,0
+Reactome_Late Phase Of HIV Life Cycle R-HSA-162599,447,4,1.6567902543560842,0,4
+Reactome_G-protein Mediated Events R-HSA-112040,448,4,1.6551752086078166,2,2
+Reactome_CDC42 GTPase Cycle R-HSA-9013148,449,4,1.6545321089199496,4,0
+KEGG_Drug metabolism,450,4,1.6522133352789747,2,2
+Reactome_PLC Beta Mediated Events R-HSA-112043,451,4,1.6485542691475934,3,1
+KEGG_Adipocytokine signaling pathway,452,4,1.647578154748388,4,0
+Reactome_ER Quality Control Compartment (ERQC) R-HSA-901032,453,4,1.6474804688759577,0,4
+KEGG_MAPK signaling pathway,454,4,1.6339017792481747,1,3
+Reactome_Inactivation Of CSF3 (G-CSF) Signaling R-HSA-9705462,455,4,1.6229044563095119,2,2
+Reactome_Autophagy R-HSA-9612973,456,4,1.6207207496383458,0,4
+Reactome_Signaling By GPCR R-HSA-372790,457,4,1.616437059316477,4,0
+Reactome_Sensory Perception R-HSA-9709957,458,4,1.6138437402625498,3,1
+Reactome_RHOF GTPase Cycle R-HSA-9035034,459,4,1.593306669267099,4,0
+Reactome_MAPK1/MAPK3 Signaling R-HSA-5684996,460,4,1.5909927541479492,3,1
+Reactome_Integrin Signaling R-HSA-354192,461,4,1.5902982462218684,4,0
+KEGG_Synaptic vesicle cycle,462,4,1.5896766598710124,4,0
+Reactome_Regulation Of Insulin Secretion R-HSA-422356,463,4,1.5887252478052332,4,0
+Reactome_Signaling By FGFR4 R-HSA-5654743,464,4,1.587102141575853,0,4
+Reactome_N-glycan Trimming In ER And Calnexin/Calreticulin Cycle R-HSA-532668,465,4,1.5786114552826507,1,3
+Reactome_Signaling By FGFR1 R-HSA-5654736,466,4,1.5759050384897628,0,4
+Hallmark_Androgen Response,467,4,1.5623998109767576,3,1
+Reactome_Activation Of ATR In Response To Replication Stress R-HSA-176187,468,3,2.1522355481189526,1,2
+Reactome_Resolution Of Sister Chromatid Cohesion R-HSA-2500257,469,3,2.072286849304199,2,1
+Reactome_Unattached Kinetochores Signal Amplification Via A MAD2 Inhibitory Signal R-HSA-141444,470,3,2.0600463864633625,2,1
+Reactome_RHO GTPase Effectors R-HSA-195258,471,3,2.0512712612616273,3,0
+Reactome_Chemokine Receptors Bind Chemokines R-HSA-380108,472,3,2.0385300748981265,3,0
+KEGG_Fatty acid degradation,473,3,2.026295227740796,3,0
+Reactome_mRNA Splicing - Minor Pathway R-HSA-72165,474,3,2.004995223612191,0,3
+Reactome_Collagen Biosynthesis And Modifying Enzymes R-HSA-1650814,475,3,1.9953421629363266,3,0
+Reactome_Deposition Of New CENPA-containing Nucleosomes At Centromere R-HSA-606279,476,3,1.9473974200954622,2,1
+Reactome_FCGR3A-mediated IL10 Synthesis R-HSA-9664323,477,3,1.9388331995960941,3,0
+Reactome_Elastic Fibre Formation R-HSA-1566948,478,3,1.9175893266094277,3,0
+Reactome_Innate Immune System R-HSA-168249,479,3,1.8965513842660287,3,0
+KEGG_Other glycan degradation,480,3,1.8946269058045047,3,0
+Reactome_FOXO-mediated Transcription R-HSA-9614085,481,3,1.883630262050981,0,3
+KEGG_Gastric acid secretion,482,3,1.8710789170252784,2,1
+KEGG_Fat digestion and absorption,483,3,1.8704150552952525,3,0
+Reactome_Mitotic Prometaphase R-HSA-68877,484,3,1.8695236765734855,2,1
+Hallmark_UV Response Dn,485,3,1.8644412825006806,1,2
+Reactome_M Phase R-HSA-68886,486,3,1.8573430993692073,2,1
+KEGG_beta-Alanine metabolism,487,3,1.855066605584929,3,0
+Reactome_Processing Of DNA Double-Strand Break Ends R-HSA-5693607,488,3,1.8471407581170098,0,3
+Reactome_RHOBTB1 GTPase Cycle R-HSA-9013422,489,3,1.844407641778093,0,3
+Reactome_Interactions Of Rev With Host Cellular Proteins R-HSA-177243,490,3,1.8399775118303745,1,2
+Reactome_Sensory Processing Of Sound R-HSA-9659379,491,3,1.8377985558253525,3,0
+Reactome_Resolution Of AP Sites Via Multiple-Nucleotide Patch Replacement Pathway R-HSA-110373,492,3,1.8212127572915344,1,2
+Hallmark_Spermatogenesis,493,3,1.814131824872649,1,2
+Reactome_Gap-filling DNA Repair Synthesis And Ligation In GG-NER R-HSA-5696397,494,3,1.8130054592134546,0,3
+Reactome_Transferrin Endocytosis And Recycling R-HSA-917977,495,3,1.81026576297574,3,0
+Reactome_HDR Thru Homologous Recombination (HRR) Or Single Strand Annealing (SSA) R-HSA-5693567,496,3,1.808300204785182,1,2
+Reactome_NCAM Signaling For Neurite Out-Growth R-HSA-375165,497,3,1.8058638945967755,3,0
+Reactome_DNA Double-Strand Break Repair R-HSA-5693532,498,3,1.8012373806059623,1,2
+KEGG_Apoptosis,499,3,1.797180573857602,1,2
+Reactome_Activated NOTCH1 Transmits Signal To Nucleus R-HSA-2122948,500,3,1.796291783751933,1,2
+Reactome_Recruitment And ATM-mediated Phosphorylation Of Repair And Signal Proteins At DNA Double Strand Breaks R-HSA-5693565,501,3,1.7954508567408738,0,3
+KEGG_Amino sugar and nucleotide sugar metabolism,502,3,1.794279321798481,3,0
+Reactome_SUMOylation Of DNA Replication Proteins R-HSA-4615885,503,3,1.785481025911752,2,1
+KEGG_Mismatch repair,504,3,1.7847355355307588,0,3
+Reactome_HDR Thru Homologous Recombination (HRR) R-HSA-5685942,505,3,1.7837860175020455,1,2
+Reactome_Integrin Cell Surface Interactions R-HSA-216083,506,3,1.783593461267974,3,0
+Reactome_Phase I - Functionalization Of Compounds R-HSA-211945,507,3,1.774081942117526,0,3
+Reactome_Sensory Processing Of Sound By Inner Hair Cells Of Cochlea R-HSA-9662360,508,3,1.7724263845647468,3,0
+Reactome_Formation Of Cornified Envelope R-HSA-6809371,509,3,1.7718074398926535,3,0
+Reactome_Mitochondrial Biogenesis R-HSA-1592230,510,3,1.7666042580939891,0,3
+Reactome_SARS-CoV-2 Infection R-HSA-9694516,511,3,1.765941549261698,2,1
+Reactome_Metabolism Of Non-Coding RNA R-HSA-194441,512,3,1.7655369323190981,1,2
+KEGG_Oocyte meiosis,513,3,1.7647289694538315,2,1
+Reactome_G0 And Early G1 R-HSA-1538133,514,3,1.7646992198881886,2,1
+Reactome_Vesicle-mediated Transport R-HSA-5653656,515,3,1.7615137437286619,3,0
+KEGG_MicroRNAs in cancer,516,3,1.7575964005429148,3,0
+KEGG_Pentose phosphate pathway,517,3,1.757558436860131,3,0
+KEGG_Arrhythmogenic right ventricular cardiomyopathy,518,3,1.756395168498187,3,0
+Reactome_SARS-CoV-1 Infection R-HSA-9678108,519,3,1.7554760688156843,1,2
+Reactome_Signaling By SCF-KIT R-HSA-1433557,520,3,1.75484415512303,3,0
+Reactome_Transcriptional Regulation By MECP2 R-HSA-8986944,521,3,1.754354350213024,2,1
+Reactome_Cell-cell Junction Organization R-HSA-421270,522,3,1.7533152805017858,2,1
+Reactome_Membrane Trafficking R-HSA-199991,523,3,1.7488594577413075,3,0
+Reactome_Lysosome Vesicle Biogenesis R-HSA-432720,524,3,1.7482962081655842,3,0
+KEGG_Epithelial cell signaling in Helicobacter pylori infection,525,3,1.7476618872563323,3,0
+Reactome_PIWI-interacting RNA (piRNA) Biogenesis R-HSA-5601884,526,3,1.7473480859082733,0,3
+KEGG_Hepatitis C,527,3,1.746828732071242,2,1
+Reactome_RHO GTPases Activate ROCKs R-HSA-5627117,528,3,1.7462970268676894,2,1
+KEGG_Shigellosis,529,3,1.7454384766155162,3,0
+Reactome_Base Excision Repair R-HSA-73884,530,3,1.7429057198586306,1,2
+KEGG_Signaling pathways regulating pluripotency of stem cells,531,3,1.7427630718831386,0,3
+Hallmark_Mitotic Spindle,532,3,1.7403896200033822,3,0
+KEGG_Terpenoid backbone biosynthesis,533,3,1.738875639156549,1,2
+Reactome_Binding And Uptake Of Ligands By Scavenger Receptors R-HSA-2173782,534,3,1.7385689930852608,3,0
+KEGG_Osteoclast differentiation,535,3,1.7384893183432266,3,0
+Hallmark_Adipogenesis,536,3,1.738353897695583,1,2
+KEGG_RNA polymerase,537,3,1.73510485064575,0,3
+Reactome_NR1H3 And NR1H2 Regulate Gene Expression Linked To Cholesterol Transport And Efflux R-HSA-9029569,538,3,1.728282608889122,2,1
+Reactome_Translocation Of SLC2A4 (GLUT4) To Plasma Membrane R-HSA-1445148,539,3,1.7263419810256977,1,2
+Reactome_Signaling By Nuclear Receptors R-HSA-9006931,540,3,1.7224208309335893,0,3
+Reactome_Pausing And Recovery Of Tat-mediated HIV Elongation R-HSA-167238,541,3,1.7208330727884764,0,3
+Reactome_Mitotic G2-G2/M Phases R-HSA-453274,542,3,1.7177426254108015,3,0
+Reactome_Macroautophagy R-HSA-1632852,543,3,1.7170051958648413,0,3
+Reactome_IRS-related Events Triggered By IGF1R R-HSA-2428928,544,3,1.716378222025882,2,1
+KEGG_Pyruvate metabolism,545,3,1.7130789193654217,3,0
+Reactome_G2/M Transition R-HSA-69275,546,3,1.7128650085141819,3,0
+Reactome_NOTCH3 Activation And Transmission Of Signal To Nucleus R-HSA-9013507,547,3,1.711833723434146,1,2
+Reactome_Signaling By NTRK1 (TRKA) R-HSA-187037,548,3,1.7118332503360805,1,2
+Reactome_Signaling By Rho GTPases R-HSA-194315,549,3,1.711504018716181,3,0
+KEGG_Propanoate metabolism,550,3,1.7074568165429778,3,0
+Reactome_Diseases Associated With N-glycosylation Of Proteins R-HSA-3781860,551,3,1.7070548825011367,3,0
+Reactome_Signaling By PDGF R-HSA-186797,552,3,1.7059483641292719,3,0
+Reactome_RAF-independent MAPK1/3 Activation R-HSA-112409,553,3,1.7035907425388441,3,0
+KEGG_Small cell lung cancer,554,3,1.703123043965326,2,1
+Reactome_FGFR2 Mutant Receptor Activation R-HSA-1839126,555,3,1.6988781495674974,0,3
+Reactome_Negative Regulation Of MAPK Pathway R-HSA-5675221,556,3,1.694572971329227,0,3
+Reactome_Fatty acyl-CoA Biosynthesis R-HSA-75105,557,3,1.6944653640680996,3,0
+KEGG_Central carbon metabolism in cancer,558,3,1.6925528973895485,3,0
+Hallmark_Reactive Oxygen Species Pathway,559,3,1.6909683577004468,3,0
+Reactome_PTEN Regulation R-HSA-6807070,560,3,1.690369797539729,3,0
+KEGG_Other types of O-glycan biosynthesis,561,3,1.68801400631325,3,0
+Hallmark_TGF-beta Signaling,562,3,1.6874998533811532,2,1
+KEGG_Butanoate metabolism,563,3,1.687437135714504,2,1
+KEGG_Axon guidance,564,3,1.686428724780182,3,0
+KEGG_Bile secretion,565,3,1.6831430955632116,1,2
+Reactome_Abortive Elongation Of HIV-1 Transcript In Absence Of Tat R-HSA-167242,566,3,1.682044227475652,0,3
+KEGG_Cysteine and methionine metabolism,567,3,1.6802803699863613,1,2
+Reactome_Transcription Of HIV Genome R-HSA-167172,568,3,1.6777330630236709,0,3
+KEGG_Nucleotide excision repair,569,3,1.6763432806541507,1,2
+Reactome_Constitutive Signaling By Aberrant PI3K In Cancer R-HSA-2219530,570,3,1.675726645910001,2,1
+Reactome_G Alpha (12/13) Signaling Events R-HSA-416482,571,3,1.6754248920189136,2,1
+Reactome_DNA Damage Recognition In GG-NER R-HSA-5696394,572,3,1.6716973888804916,0,3
+Reactome_Regulation Of MECP2 Expression And Activity R-HSA-9022692,573,3,1.671376815840559,1,2
+Reactome_Cargo Concentration In ER R-HSA-5694530,574,3,1.6686599598776863,2,1
+Reactome_Signaling By RAF1 Mutants R-HSA-9656223,575,3,1.667591227348906,3,0
+KEGG_One carbon pool by folate,576,3,1.6674416987460579,2,1
+Reactome_Negative Regulation Of PI3K/AKT Network R-HSA-199418,577,3,1.6665726988170746,2,1
+Reactome_Platelet Aggregation (Plug Formation) R-HSA-76009,578,3,1.6647476791664895,3,0
+KEGG_Citrate cycle (TCA cycle),579,3,1.6628985907813456,3,0
+Reactome_SLC-mediated Transmembrane Transport R-HSA-425407,580,3,1.6627786466384693,3,0
+Reactome_Golgi Associated Vesicle Biogenesis R-HSA-432722,581,3,1.6615538540827555,2,1
+Reactome_Budding And Maturation Of HIV Virion R-HSA-162588,582,3,1.6612075849076409,0,3
+KEGG_Carbohydrate digestion and absorption,583,3,1.650653329043684,2,1
+KEGG_Galactose metabolism,584,3,1.6489866811158767,3,0
+Reactome_Signaling By FGFR2 In Disease R-HSA-5655253,585,3,1.6472245532602114,0,3
+Reactome_Signaling By EGFR In Cancer R-HSA-1643713,586,3,1.6463594947666242,0,3
+KEGG_Cholesterol metabolism,587,3,1.64553432297724,2,1
+KEGG_Fluid shear stress and atherosclerosis,588,3,1.6454503038202521,1,2
+Reactome_Dual Incision In GG-NER R-HSA-5696400,589,3,1.6425198901326663,0,3
+Reactome_TCF Dependent Signaling In Response To WNT R-HSA-201681,590,3,1.6417929652827643,2,1
+Reactome_TNF Signaling R-HSA-75893,591,3,1.6405049496623605,2,1
+Reactome_Regulation Of TNFR1 Signaling R-HSA-5357905,592,3,1.6382474186338005,2,1
+"Reactome_TICAM1, RIP1-mediated IKK Complex Recruitment R-HSA-168927",593,3,1.6355268272402566,0,3
+Reactome_RAF/MAP Kinase Cascade R-HSA-5673001,594,3,1.632584582713149,2,1
+KEGG_mRNA surveillance pathway,595,3,1.6322867162541213,0,3
+Reactome_Growth Hormone Receptor Signaling R-HSA-982772,596,3,1.6311093807795043,3,0
+Reactome_Transcriptional Regulation By RUNX1 R-HSA-8878171,597,3,1.6245582301297494,3,0
+Reactome_Keratan Sulfate/Keratin Metabolism R-HSA-1638074,598,3,1.6205119049101668,3,0
+Reactome_HIV Transcription Initiation R-HSA-167161,599,3,1.620356899506804,0,3
+Reactome_Post-translational Modification: Synthesis Of GPI-anchored Proteins R-HSA-163125,600,3,1.6187282950319837,3,0
+Reactome_SARS-CoV Infections R-HSA-9679506,601,3,1.6169340067511782,2,1
+Reactome_Fc Epsilon Receptor (FCERI) Signaling R-HSA-2454202,602,3,1.6166661445087573,2,1
+Reactome_Formation Of HIV Elongation Complex In Absence Of HIV Tat R-HSA-167152,603,3,1.6165035564602241,0,3
+KEGG_N-Glycan biosynthesis,604,3,1.613745101851212,3,0
+Reactome_GPCR Downstream Signaling R-HSA-388396,605,3,1.6133703148136698,3,0
+Hallmark_Wnt-beta Catenin Signaling,606,3,1.6130981653088596,3,0
+Reactome_Pre-NOTCH Transcription And Translation R-HSA-1912408,607,3,1.6128033236738963,1,2
+KEGG_Hepatitis B,608,3,1.6100175177808067,3,0
+Reactome_NoRC Negatively Regulates rRNA Expression R-HSA-427413,609,3,1.6093768972834679,0,3
+Reactome_Regulation Of TP53 Degradation R-HSA-6804757,610,3,1.6081409950838672,0,3
+"Reactome_Interleukin-3, Interleukin-5 And GM-CSF Signaling R-HSA-512988",611,3,1.6059317100323252,2,1
+Reactome_Downregulation Of SMAD2/3:SMAD4 Transcriptional Activity R-HSA-2173795,612,3,1.6056055300301963,0,3
+Reactome_Constitutive Signaling By NOTCH1 HD+PEST Domain Mutants R-HSA-2894862,613,3,1.6047093783234365,2,1
+Reactome_Telomere C-strand (Lagging Strand) Synthesis R-HSA-174417,614,3,1.6040597327571895,2,1
+KEGG_Fc epsilon RI signaling pathway,615,3,1.6006982129230745,3,0
+Reactome_Formation Of Early Elongation Complex R-HSA-113418,616,3,1.5966333839890747,0,3
+Reactome_tRNA Processing In Nucleus R-HSA-6784531,617,3,1.5953167214234332,1,2
+Reactome_Regulation Of TP53 Expression And Degradation R-HSA-6806003,618,3,1.5941718828407765,0,3
+Reactome_DAP12 Signaling R-HSA-2424491,619,3,1.5928978211451217,2,1
+Reactome_Transport Of Inorganic Cations/Anions And Amino Acids/Oligopeptides R-HSA-425393,620,3,1.5923127189594162,3,0
+Reactome_Death Receptor Signaling R-HSA-73887,621,3,1.5890126128032407,3,0
+Reactome_Downregulation Of ERBB2 Signaling R-HSA-8863795,622,3,1.587640862771125,0,3
+Reactome_Signaling By FGFR R-HSA-190236,623,3,1.582468107847352,0,3
+Reactome_HCMV Early Events R-HSA-9609690,624,3,1.5797815515447315,2,1
+Hallmark_heme Metabolism,625,3,1.5797686986068016,3,0
+Reactome_RNA Polymerase III Transcription Initiation From Type 3 Promoter R-HSA-76071,626,3,1.579766677064612,0,3
+Reactome_Negative Regulation Of FGFR4 Signaling R-HSA-5654733,627,3,1.578644425631528,0,3
+Reactome_Sphingolipid Metabolism R-HSA-428157,628,3,1.5783826408068629,3,0
+Reactome_Signaling By TGF-beta Receptor Complex R-HSA-170834,629,3,1.5713114596936324,1,2
+KEGG_Hedgehog signaling pathway,630,3,1.5710968516517576,2,1
+Reactome_Signaling By FGFR2 R-HSA-5654738,631,3,1.5697252182229662,0,3
+KEGG_RIG-I-like receptor signaling pathway,632,3,1.569641869745354,2,1
+Reactome_Transcriptional Regulation By TP53 R-HSA-3700989,633,3,1.5681269538922191,1,2
+"Reactome_Nucleotide-binding Domain, Leucine Rich Repeat Containing NLR Signaling Pathways R-HSA-168643",634,3,1.5645959536663048,3,0
+Reactome_NOD1/2 Signaling Pathway R-HSA-168638,635,3,1.562475310133075,3,0
+KEGG_Phospholipase D signaling pathway,636,3,1.5568436739109373,3,0
+Reactome_Translation Of Structural Proteins R-HSA-9683701,637,3,1.5513160623570696,2,1
+Reactome_Circadian Clock R-HSA-400253,638,3,1.5448111969290828,0,3
+Reactome_Negative Regulation Of FGFR1 Signaling R-HSA-5654726,639,3,1.5428023990990498,0,3
+Reactome_Negative Regulation Of FGFR3 Signaling R-HSA-5654732,640,3,1.5353645760379433,0,3
+KEGG_Endocrine and other factor-regulated calcium reabsorption,641,3,1.5269514383072191,2,1
+KEGG_Asthma,642,2,2.2089742933140695,2,0
+Reactome_RHO GTPases Activate Formins R-HSA-5663220,643,2,2.1326032055478743,2,0
+Reactome_PCNA-Dependent Long Patch Base Excision Repair R-HSA-5651801,644,2,2.1049871012227688,1,1
+Reactome_TNFR1-induced NFkappaB Signaling Pathway R-HSA-5357956,645,2,2.1046531139976126,2,0
+"Reactome_Cell Cycle, Mitotic R-HSA-69278",646,2,2.0776955362774694,2,0
+Reactome_Homologous DNA Pairing And Strand Exchange R-HSA-5693579,647,2,1.9960869267986463,1,1
+Reactome_Presynaptic Phase Of Homologous DNA Pairing And Strand Exchange R-HSA-5693616,648,2,1.9505977579429363,1,1
+Reactome_Diseases Of DNA Repair R-HSA-9675135,649,2,1.9369888639245372,1,1
+Reactome_MET Promotes Cell Motility R-HSA-8875878,650,2,1.9315955494503902,1,1
+KEGG_Hypertrophic cardiomyopathy,651,2,1.930859706789755,2,0
+KEGG_Tryptophan metabolism,652,2,1.9296601565040594,1,1
+Reactome_Keratinization R-HSA-6805567,653,2,1.924662303338211,2,0
+Reactome_Biological Oxidations R-HSA-211859,654,2,1.9228873833420896,0,2
+Reactome_G1/S-Specific Transcription R-HSA-69205,655,2,1.9205690646135378,1,1
+Reactome_Defective Homologous Recombination Repair (HRR) Due To BRCA2 Loss Of Function R-HSA-9701190,656,2,1.9129895065009586,1,1
+Reactome_Cyclin A/B1/B2 Associated Events During G2/M Transition R-HSA-69273,657,2,1.9120718543804263,2,0
+KEGG_Estrogen signaling pathway,658,2,1.9115863652032954,0,2
+Reactome_Gluconeogenesis R-HSA-70263,659,2,1.9037940759593295,1,1
+Reactome_FOXO-mediated Transcription Of Cell Death Genes R-HSA-9614657,660,2,1.8920731876359733,0,2
+Reactome_Sialic Acid Metabolism R-HSA-4085001,661,2,1.8894507577646866,2,0
+KEGG_Vitamin digestion and absorption,662,2,1.881730578000876,0,2
+Reactome_Transcriptional Regulation By E2F6 R-HSA-8953750,663,2,1.8788751493737141,1,1
+Reactome_SUMOylation Of Transcription Cofactors R-HSA-3899300,664,2,1.8756138941366867,0,2
+Reactome_Rev-mediated Nuclear Export Of HIV RNA R-HSA-165054,665,2,1.8719013195261545,1,1
+Reactome_GPVI-mediated Activation Cascade R-HSA-114604,666,2,1.8705807329920587,2,0
+Reactome_HDR Thru Single Strand Annealing (SSA) R-HSA-5685938,667,2,1.8658299475145297,1,1
+Reactome_Organelle Biogenesis And Maintenance R-HSA-1852241,668,2,1.8621412746103223,0,2
+Reactome_Infectious Disease R-HSA-5663205,669,2,1.8598333857309401,1,1
+Reactome_RUNX1 Interacts With Co-Factors Whose Precise Effect On RUNX1 Targets Is Not Known R-HSA-8939243,670,2,1.8521719660491431,1,1
+Reactome_Nonhomologous End-Joining (NHEJ) R-HSA-5693571,671,2,1.8461741362892283,0,2
+Reactome_Diseases Associated With Glycosylation Precursor Biosynthesis R-HSA-5609975,672,2,1.8442486871196824,2,0
+Reactome_Lagging Strand Synthesis R-HSA-69186,673,2,1.8388286276537693,1,1
+KEGG_Fanconi anemia pathway,674,2,1.8314667058268108,1,1
+Reactome_RMTs Methylate Histone Arginines R-HSA-3214858,675,2,1.828516879884376,1,1
+KEGG_Regulation of lipolysis in adipocytes,676,2,1.8278537766461835,0,2
+Reactome_Synthesis Of Active Ubiquitin: Roles Of E1 And E2 Enzymes R-HSA-8866652,677,2,1.8260604680960726,1,1
+Reactome_DARPP-32 Events R-HSA-180024,678,2,1.8226178093454983,2,0
+Reactome_Initiation Of Nuclear Envelope (NE) Reformation R-HSA-2995383,679,2,1.8224854661012084,1,1
+Reactome_Pyruvate Metabolism R-HSA-70268,680,2,1.8206773828336003,2,0
+Reactome_RAC1 GTPase Cycle R-HSA-9013149,681,2,1.8180950307154455,2,0
+Reactome_DNA Repair R-HSA-73894,682,2,1.8120786163881961,1,1
+Reactome_Impaired BRCA2 Binding To RAD51 R-HSA-9709570,683,2,1.8115229948389624,1,1
+Reactome_LDL Clearance R-HSA-8964038,684,2,1.8011452462624558,2,0
+Reactome_Processive Synthesis On C-strand Of Telomere R-HSA-174414,685,2,1.7912621580605457,1,1
+Reactome_Nuclear Import Of Rev Protein R-HSA-180746,686,2,1.7908838479986577,1,1
+"KEGG_Valine, leucine and isoleucine degradation",687,2,1.7875616829730605,2,0
+Reactome_SUMOylation Of Intracellular Receptors R-HSA-4090294,688,2,1.7851209355558688,0,2
+Reactome_Extra-nuclear Estrogen Signaling R-HSA-9009391,689,2,1.7789802140721627,0,2
+Reactome_Postmitotic Nuclear Pore Complex (NPC) Reformation R-HSA-9615933,690,2,1.7743091530573785,1,1
+KEGG_cAMP signaling pathway,691,2,1.7741371409229192,0,2
+Reactome_RHOBTB2 GTPase Cycle R-HSA-9013418,692,2,1.770693576874847,0,2
+Reactome_RAC2 GTPase Cycle R-HSA-9013404,693,2,1.7695721075652655,2,0
+KEGG_Various types of N-glycan biosynthesis,694,2,1.767041335353327,2,0
+Reactome_Telomere Extension By Telomerase R-HSA-171319,695,2,1.7637502087887436,2,0
+Reactome_Retinoid Metabolism And Transport R-HSA-975634,696,2,1.7629330025548489,2,0
+KEGG_Sphingolipid metabolism,697,2,1.760100292469787,1,1
+Reactome_Insulin Processing R-HSA-264876,698,2,1.7565933410268673,2,0
+Reactome_PKMTs Methylate Histone Lysines R-HSA-3214841,699,2,1.7523177445453713,0,2
+Reactome_FGFR2 Alternative Splicing R-HSA-6803529,700,2,1.7515817528216333,0,2
+KEGG_Steroid biosynthesis,701,2,1.751507001782795,1,1
+Reactome_TP53 Regulates Transcription Of Genes Involved In G2 Cell Cycle Arrest R-HSA-6804114,702,2,1.7512809680770416,2,0
+Reactome_Transcriptional Regulation By Small RNAs R-HSA-5578749,703,2,1.7488208544476842,0,2
+"Reactome_Signaling By Rho GTPases, Miro GTPases And RHOBTB3 R-HSA-9716542",704,2,1.747896789438399,2,0
+Reactome_Downstream Signal Transduction R-HSA-186763,705,2,1.7475286438186888,2,0
+Reactome_Citric Acid Cycle (TCA Cycle) R-HSA-71403,706,2,1.7456947654759698,2,0
+"Reactome_Plasma Lipoprotein Assembly, Remodeling, And Clearance R-HSA-174824",707,2,1.74435253082238,1,1
+Reactome_MAP3K8 (TPL2)-dependent MAPK1/3 Activation R-HSA-5684264,708,2,1.738981720701982,0,2
+Reactome_RHOB GTPase Cycle R-HSA-9013026,709,2,1.7375467485243736,0,2
+Reactome_Viral Messenger RNA Synthesis R-HSA-168325,710,2,1.736555473646395,0,2
+Hallmark_Notch Signaling,711,2,1.732795315560328,2,0
+Reactome_MicroRNA (miRNA) Biogenesis R-HSA-203927,712,2,1.7327886149476877,0,2
+KEGG_Metabolism of xenobiotics by cytochrome P450,713,2,1.7292976642243914,1,1
+Reactome_Infection With Mycobacterium Tuberculosis R-HSA-9635486,714,2,1.7262101468024844,1,1
+Reactome_Signaling By FGFR2 IIIa TM R-HSA-8851708,715,2,1.7209808525538715,0,2
+Reactome_Gene Silencing By RNA R-HSA-211000,716,2,1.719192987977781,0,2
+KEGG_Glycosaminoglycan degradation,717,2,1.7190852370062153,2,0
+Reactome_Nuclear Events Stimulated By ALK Signaling In Cancer R-HSA-9725371,718,2,1.7189022853548912,0,2
+KEGG_Autophagy,719,2,1.714636140093952,2,0
+Reactome_Protein Ubiquitination R-HSA-8852135,720,2,1.7124687240488403,1,1
+Reactome_Activation Of Gene Expression By SREBF (SREBP) R-HSA-2426168,721,2,1.7116698800374146,0,2
+Hallmark_Pancreas Beta Cells,722,2,1.710665563121851,1,1
+Reactome_Translesion Synthesis By POLI R-HSA-5656121,723,2,1.7092660947705682,0,2
+Reactome_Paradoxical Activation Of RAF Signaling By Kinase Inactive BRAF R-HSA-6802955,724,2,1.7075875159399474,2,0
+KEGG_HIF-1 signaling pathway,725,2,1.7049455117567311,2,0
+"Reactome_PI5P, PP2A And IER3 Regulate PI3K/AKT Signaling R-HSA-6811558",726,2,1.7047814298943915,1,1
+KEGG_Melanogenesis,727,2,1.7020659378501957,0,2
+"Reactome_Transport Of Bile Salts And Organic Acids, Metal Ions And Amine Compounds R-HSA-425366",728,2,1.7013465652955762,2,0
+Reactome_Nuclear Pore Complex (NPC) Disassembly R-HSA-3301854,729,2,1.6980136172076683,1,1
+KEGG_African trypanosomiasis,730,2,1.6941542204778988,2,0
+Reactome_IRS-mediated Signaling R-HSA-112399,731,2,1.691403228941782,1,1
+KEGG_Base excision repair,732,2,1.6910785627214246,0,2
+KEGG_Rap1 signaling pathway,733,2,1.6893380423838886,2,0
+Reactome_Response Of Mtb To Phagocytosis R-HSA-9637690,734,2,1.6872174360779784,1,1
+Reactome_Negative Epigenetic Regulation Of rRNA Expression R-HSA-5250941,735,2,1.6870479283602964,0,2
+Reactome_Calnexin/calreticulin Cycle R-HSA-901042,736,2,1.6855884176783213,0,2
+KEGG_Cocaine addiction,737,2,1.6846142379899756,0,2
+Reactome_Sulfur Amino Acid Metabolism R-HSA-1614635,738,2,1.6845383331661137,1,1
+KEGG_Glyoxylate and dicarboxylate metabolism,739,2,1.6833200139518798,2,0
+Reactome_tRNA Processing R-HSA-72306,740,2,1.6828229459870525,0,2
+Reactome_Transcription Of E2F Targets Under Negative Control By P107 (RBL1) And P130 (RBL2) In Complex With HDAC1 R-HSA-1362300,741,2,1.67873354395903,2,0
+Reactome_Mitochondrial Fatty Acid Beta-Oxidation R-HSA-77289,742,2,1.675439700301438,2,0
+Reactome_RNA Polymerase I Promoter Clearance R-HSA-73854,743,2,1.6753572152078045,1,1
+Reactome_RNA Polymerase I Transcription R-HSA-73864,744,2,1.6753572152078045,1,1
+Reactome_Kinesins R-HSA-983189,745,2,1.6747082165482383,1,1
+Reactome_Triglyceride Metabolism R-HSA-8979227,746,2,1.6730247835932452,2,0
+Reactome_RHO GTPases Activate PKNs R-HSA-5625740,747,2,1.6730116275497893,1,1
+KEGG_Thyroid hormone synthesis,748,2,1.6720552768148926,1,1
+Reactome_Phase II - Conjugation Of Compounds R-HSA-156580,749,2,1.6716429233063024,0,2
+KEGG_Bladder cancer,750,2,1.6709479527984832,1,1
+KEGG_Phosphatidylinositol signaling system,751,2,1.665735471931531,0,2
+Reactome_Nucleotide Salvage R-HSA-8956321,752,2,1.6652367339547607,2,0
+KEGG_Thyroid cancer,753,2,1.6651461527054452,1,1
+KEGG_Mitophagy,754,2,1.664794468017714,1,1
+Reactome_Interactions Of Vpr With Host Cellular Proteins R-HSA-176033,755,2,1.660196111734489,1,1
+Reactome_IGF1R Signaling Cascade R-HSA-2428924,756,2,1.6589300862383327,1,1
+Reactome_Factors Involved In Megakaryocyte Development And Platelet Production R-HSA-983231,757,2,1.658532325082439,2,0
+Reactome_Endosomal Sorting Complex Required For Transport (ESCRT) R-HSA-917729,758,2,1.656336593867921,0,2
+KEGG_Breast cancer,759,2,1.6547568726703634,1,1
+Reactome_Negative Regulators Of DDX58/IFIH1 Signaling R-HSA-936440,760,2,1.6544381220001623,1,1
+KEGG_Glycosphingolipid biosynthesis,761,2,1.6532965081790192,2,0
+KEGG_Purine metabolism,762,2,1.6531101456148496,2,0
+Reactome_Transcriptional Activation Of Mitochondrial Biogenesis R-HSA-2151201,763,2,1.651577764465509,0,2
+Reactome_Formation Of HIV-1 Elongation Complex Containing HIV-1 Tat R-HSA-167200,764,2,1.6501918991466678,0,2
+Reactome_G Alpha (Q) Signaling Events R-HSA-416476,765,2,1.6501346941687196,1,1
+Reactome_Translesion Synthesis By POLK R-HSA-5655862,766,2,1.6494053115206655,0,2
+KEGG_GnRH signaling pathway,767,2,1.6492883943381997,0,2
+Reactome_Amino Acids Regulate mTORC1 R-HSA-9639288,768,2,1.6476638462060573,2,0
+KEGG_Glycerolipid metabolism,769,2,1.6468268055742432,1,1
+Hallmark_Xenobiotic Metabolism,770,2,1.6465760446017221,1,1
+Reactome_Arachidonic Acid Metabolism R-HSA-2142753,771,2,1.6442825153707248,0,2
+Reactome_Signaling By CSF3 (G-CSF) R-HSA-9674555,772,2,1.6439480318087094,1,1
+KEGG_B cell receptor signaling pathway,773,2,1.6430754986445375,1,1
+KEGG_Neurotrophin signaling pathway,774,2,1.6413232263030717,1,1
+Reactome_Cargo Trafficking To Periciliary Membrane R-HSA-5620920,775,2,1.6400602168592053,0,2
+Reactome_Nuclear Envelope Breakdown R-HSA-2980766,776,2,1.6394429910348443,1,1
+KEGG_ABC transporters,777,2,1.6394133827521717,2,0
+"KEGG_Growth hormone synthesis, secretion and action",778,2,1.6392167321915778,1,1
+Reactome_Metabolism Of Vitamins And Cofactors R-HSA-196854,779,2,1.6388686516410993,2,0
+Reactome_TP53 Regulates Transcription Of Cell Cycle Genes R-HSA-6791312,780,2,1.6380846975058128,1,1
+"KEGG_Alanine, aspartate and glutamate metabolism",781,2,1.6367926529820773,2,0
+Reactome_Late SARS-CoV-2 Infection Events R-HSA-9772573,782,2,1.636756703403691,2,0
+Reactome_Acyl Chain Remodelling Of PE R-HSA-1482839,783,2,1.633066179182996,2,0
+KEGG_Wnt signaling pathway,784,2,1.6297840495345501,1,1
+KEGG_Dopaminergic synapse,785,2,1.6296548117585608,0,2
+Reactome_Cilium Assembly R-HSA-5617833,786,2,1.6285184362523162,0,2
+Reactome_Recycling Pathway Of L1 R-HSA-437239,787,2,1.627001980152029,1,1
+KEGG_Glycosaminoglycan biosynthesis,788,2,1.626199639340264,2,0
+Reactome_Metabolism Of Steroids R-HSA-8957322,789,2,1.6261196546294463,0,2
+Reactome_FCERI Mediated MAPK Activation R-HSA-2871796,790,2,1.624930216107345,1,1
+Reactome_Regulation Of TP53 Activity R-HSA-5633007,791,2,1.6248914178535458,1,1
+KEGG_Long-term depression,792,2,1.6238638644010837,1,1
+KEGG_Toll-like receptor signaling pathway,793,2,1.6233930008575697,2,0
+Reactome_RNA Polymerase II Transcribes snRNA Genes R-HSA-6807505,794,2,1.6207387706880456,0,2
+Reactome_Early SARS-CoV-2 Infection Events R-HSA-9772572,795,2,1.6198151964328613,1,1
+Reactome_Signaling By ERBB2 R-HSA-1227986,796,2,1.6185388552080167,0,2
+Reactome_Transport Of Small Molecules R-HSA-382551,797,2,1.6183794345448042,2,0
+Reactome_Oxidative Stress Induced Senescence R-HSA-2559580,798,2,1.6181801852113207,0,2
+Reactome_Positive Epigenetic Regulation Of rRNA Expression R-HSA-5250913,799,2,1.6176716749090665,2,0
+Reactome_Signaling By TGFB Family Members R-HSA-9006936,800,2,1.6145951381880987,1,1
+Reactome_Phosphorylation Of APC/C R-HSA-176412,801,2,1.613831941729872,1,1
+KEGG_Aldosterone synthesis and secretion,802,2,1.6108421643595263,0,2
+KEGG_Ferroptosis,803,2,1.6103909622763342,0,2
+Reactome_RNA Polymerase I Transcription Initiation R-HSA-73762,804,2,1.6101363451142885,1,1
+"KEGG_Glycine, serine and threonine metabolism",805,2,1.6088230998660058,1,1
+Reactome_E2F Mediated Regulation Of DNA Replication R-HSA-113510,806,2,1.608325870333753,1,1
+Reactome_DNA Damage Bypass R-HSA-73893,807,2,1.6076588501701186,1,1
+Reactome_Transcriptional Regulation By AP-2 (TFAP2) Family Of Transcription Factors R-HSA-8864260,808,2,1.6071104260356925,0,2
+Reactome_E3 Ubiquitin Ligases Ubiquitinate Target Proteins R-HSA-8866654,809,2,1.6068190696833637,1,1
+Reactome_NEP/NS2 Interacts With Cellular Export Machinery R-HSA-168333,810,2,1.6017264599541998,1,1
+Reactome_Notch-HLH Transcription Pathway R-HSA-350054,811,2,1.6016546386186685,2,0
+KEGG_PD-L1 expression and PD-1 checkpoint pathway in cancer,812,2,1.6007808140307511,2,0
+Reactome_Signaling By NOTCH2 R-HSA-1980145,813,2,1.5985009957973384,1,1
+Reactome_Formation Of RNA Pol II Elongation Complex R-HSA-112382,814,2,1.5968611879751942,0,2
+KEGG_Acute myeloid leukemia,815,2,1.591416142054944,2,0
+Reactome_Integration Of Energy Metabolism R-HSA-163685,816,2,1.5880961867173236,2,0
+Reactome_RND3 GTPase Cycle R-HSA-9696264,817,2,1.5871596735118212,1,1
+KEGG_Platelet activation,818,2,1.586484591966773,2,0
+Reactome_Export Of Viral Ribonucleoproteins From Nucleus R-HSA-168274,819,2,1.586037030682579,1,1
+KEGG_Retinol metabolism,820,2,1.584754665646432,2,0
+KEGG_Hippo signaling pathway,821,2,1.5844340124675957,2,0
+Hallmark_Pperoxisome,822,2,1.5834976135072933,2,0
+KEGG_Glycerophospholipid metabolism,823,2,1.5831024474201243,2,0
+Reactome_Neurotransmitter Receptors And Postsynaptic Signal Transmission R-HSA-112314,824,2,1.5827993227641652,2,0
+KEGG_RNA degradation,825,2,1.580043292034178,0,2
+Reactome_Peroxisomal Protein Import R-HSA-9033241,826,2,1.5796546203672985,1,1
+Reactome_Muscle Contraction R-HSA-397014,827,2,1.5793795868666298,2,0
+Reactome_Antiviral Mechanism By IFN-stimulated Genes R-HSA-1169410,828,2,1.5778269973356984,0,2
+Reactome_Insulin Receptor Signaling Cascade R-HSA-74751,829,2,1.572884186107939,1,1
+Reactome_MAPK Targets/ Nuclear Events Mediated By MAP Kinases R-HSA-450282,830,2,1.5718649010167143,0,2
+Reactome_Apoptotic Factor-Mediated Response R-HSA-111471,831,2,1.5714576946171204,2,0
+Reactome_Platelet Homeostasis R-HSA-418346,832,2,1.5705422697201157,1,1
+Reactome_SUMOylation R-HSA-2990846,833,2,1.5702896962143043,2,0
+Reactome_Protein-protein Interactions At Synapses R-HSA-6794362,834,2,1.5684873185853987,1,1
+Reactome_RHOQ GTPase Cycle R-HSA-9013406,835,2,1.5684365339758077,1,1
+KEGG_Salivary secretion,836,2,1.5678812900992243,1,1
+KEGG_Glioma,837,2,1.567647195297914,1,1
+Reactome_Neurexins And Neuroligins R-HSA-6794361,838,2,1.5659937890575992,1,1
+KEGG_Arginine biosynthesis,839,2,1.5657906255121865,2,0
+Reactome_SUMO E3 Ligases SUMOylate Target Proteins R-HSA-3108232,840,2,1.5641459849788881,2,0
+Reactome_RNA Polymerase I Promoter Escape R-HSA-73772,841,2,1.5635085613729571,0,2
+KEGG_Cellular senescence,842,2,1.5615110273576829,2,0
+Reactome_Stimuli-sensing Channels R-HSA-2672351,843,2,1.5605241649767994,0,2
+Reactome_Activation Of NMDA Receptors And Postsynaptic Events R-HSA-442755,844,2,1.5579474280469845,1,1
+KEGG_Measles,845,2,1.5579383164842777,2,0
+Reactome_Opioid Signaling R-HSA-111885,846,2,1.5571247693137322,1,1
+Reactome_Plasma Lipoprotein Clearance R-HSA-8964043,847,2,1.556258532761249,2,0
+KEGG_Pathways in cancer,848,2,1.5537609785384254,2,0
+Reactome_Signaling By Erythropoietin R-HSA-9006335,849,2,1.552715254246904,2,0
+Reactome_Negative Regulation Of FGFR2 Signaling R-HSA-5654727,850,2,1.5483234957999783,0,2
+Reactome_Toll Like Receptor 4 (TLR4) Cascade R-HSA-166016,851,2,1.5474516847624293,0,2
+Reactome_Spry Regulation Of FGF Signaling R-HSA-1295596,852,2,1.545834421640789,0,2
+Reactome_Deadenylation-dependent mRNA Decay R-HSA-429914,853,2,1.544718721704078,0,2
+KEGG_GABAergic synapse,854,2,1.5421451704398517,0,2
+Reactome_Toll Like Receptor 3 (TLR3) Cascade R-HSA-168164,855,2,1.540763945145799,1,1
+Reactome_Toll Like Receptor 9 (TLR9) Cascade R-HSA-168138,856,2,1.5307997459311857,1,1
+Reactome_mRNA Capping R-HSA-72086,857,2,1.5284633814875455,0,2
+KEGG_Insulin secretion,858,2,1.5279514031897807,1,1
+KEGG_Neuroactive ligand-receptor interaction,859,2,1.522166060174686,1,1
+Reactome_Neuronal System R-HSA-112316,860,2,1.5205764202464724,2,0
+Reactome_Interleukin Receptor SHC Signaling R-HSA-912526,861,2,1.5199327094117123,2,0
+KEGG_Oxytocin signaling pathway,862,2,1.5174190406133523,0,2
+Reactome_Mitotic Prophase R-HSA-68875,863,2,1.5165975058074523,2,0
+KEGG_Porphyrin and chlorophyll metabolism,864,2,1.511605757994487,2,0
+KEGG_Adrenergic signaling in cardiomyocytes,865,2,1.5102475586981043,0,2
+Reactome_Dectin-2 Family R-HSA-5621480,866,1,2.319537806356726,1,0
+Reactome_Cytochrome P450 - Arranged By Substrate Type R-HSA-211897,867,1,2.225107408270623,0,1
+Reactome_Laminin Interactions R-HSA-3000157,868,1,2.2138370984501754,1,0
+Reactome_EGR2 And SOX10-mediated Initiation Of Schwann Cell Myelination R-HSA-9619665,869,1,2.2111742136067982,1,0
+KEGG_Basal cell carcinoma,870,1,2.1457897680682105,0,1
+KEGG_Morphine addiction,871,1,2.1376136828502723,1,0
+Reactome_Peroxisomal Lipid Metabolism R-HSA-390918,872,1,2.1166737826264024,1,0
+Reactome_Metabolism Of Proteins R-HSA-392499,873,1,2.085366478827672,0,1
+Reactome_Smooth Muscle Contraction R-HSA-445355,874,1,2.068848740370121,1,0
+Reactome_Collagen Chain Trimerization R-HSA-8948216,875,1,2.0681509774515594,1,0
+Reactome_RHO GTPases Activate CIT R-HSA-5625900,876,1,2.016506754104281,1,0
+Reactome_Metabolism R-HSA-1430728,877,1,2.0083136672558264,0,1
+Reactome_FCERI Mediated Ca+2 Mobilization R-HSA-2871809,878,1,2.0061716857752265,0,1
+Reactome_Visual Phototransduction R-HSA-2187338,879,1,2.002523872006712,0,1
+Reactome_Molecules Associated With Elastic Fibres R-HSA-2129379,880,1,1.9962243570843043,1,0
+Reactome_Signaling By NTRKs R-HSA-166520,881,1,1.9915334194803749,0,1
+Reactome_Signaling By NOTCH3 R-HSA-9012852,882,1,1.9818383384577671,1,0
+Reactome_RHOG GTPase Cycle R-HSA-9013408,883,1,1.9816184402892352,1,0
+Reactome_Cell Recruitment (Pro-Inflammatory Response) R-HSA-9664424,884,1,1.9671814607048617,1,0
+Reactome_Sphingolipid De Novo Biosynthesis R-HSA-1660661,885,1,1.9578666576008223,1,0
+Reactome_Paracetamol ADME R-HSA-9753281,886,1,1.9536621236135336,1,0
+Reactome_HS-GAG Biosynthesis R-HSA-2022928,887,1,1.9524775443627729,1,0
+Reactome_RAC3 GTPase Cycle R-HSA-9013423,888,1,1.9440854339757905,1,0
+KEGG_ErbB signaling pathway,889,1,1.9413973195683296,0,1
+KEGG_Circadian entrainment,890,1,1.940909021685931,0,1
+Reactome_Downstream Signaling Of Activated FGFR4 R-HSA-5654716,891,1,1.9399742372751736,0,1
+Reactome_Thrombin Signaling Thru Proteinase Activated Receptors (PARs) R-HSA-456926,892,1,1.9323055477455615,1,0
+Reactome_RUNX2 Regulates Bone Development R-HSA-8941326,893,1,1.9268179088229984,1,0
+Reactome_Interleukin-20 Family Signaling R-HSA-8854691,894,1,1.921604224470819,1,0
+Reactome_Defects In Vitamin And Cofactor Metabolism R-HSA-3296482,895,1,1.901673625763468,0,1
+Reactome_Vpr-mediated Nuclear Import Of PICs R-HSA-180910,896,1,1.8967503427552888,0,1
+Reactome_Intra-Golgi Traffic R-HSA-6811438,897,1,1.8913091908974755,0,1
+KEGG_Ras signaling pathway,898,1,1.8834549912547325,1,0
+Reactome_G Alpha (S) Signaling Events R-HSA-418555,899,1,1.8792537458620333,1,0
+Reactome_Diseases Associated With TLR Signaling Cascade R-HSA-5602358,900,1,1.879228323694084,1,0
+Reactome_Basigin Interactions R-HSA-210991,901,1,1.872225170076439,1,0
+KEGG_Progesterone-mediated oocyte maturation,902,1,1.8693389522495547,1,0
+Reactome_Defective Intrinsic Pathway For Apoptosis R-HSA-9734009,903,1,1.8691423417944983,1,0
+Reactome_O-glycosylation Of TSR Domain-Containing Proteins R-HSA-5173214,904,1,1.8689376812635792,0,1
+Reactome_Removal Of Flap Intermediate From C-strand R-HSA-174437,905,1,1.8676233986978776,1,0
+Reactome_Downstream Signaling Of Activated FGFR3 R-HSA-5654708,906,1,1.866662996453233,0,1
+Reactome_Amino Acid Transport Across Plasma Membrane R-HSA-352230,907,1,1.84355741826122,1,0
+Reactome_Signaling To ERKs R-HSA-187687,908,1,1.8415897143415296,1,0
+KEGG_Renal cell carcinoma,909,1,1.8382998050015016,1,0
+Hallmark_KRAS Signaling Dn,910,1,1.8378559658331268,0,1
+KEGG_Colorectal cancer,911,1,1.834291612241856,0,1
+Reactome_Drug ADME R-HSA-9748784,912,1,1.8335681642230544,0,1
+Reactome_PI3K Cascade R-HSA-109704,913,1,1.8288994988209737,0,1
+Reactome_Metabolism Of Fat-Soluble Vitamins R-HSA-6806667,914,1,1.827233278902255,1,0
+Reactome_tRNA Aminoacylation R-HSA-379724,915,1,1.8256823908242563,0,1
+Reactome_Heme Signaling R-HSA-9707616,916,1,1.8251424381448655,0,1
+Reactome_SUMOylation Of RNA Binding Proteins R-HSA-4570464,917,1,1.816615221606376,0,1
+Reactome_Signaling By Type 1 Insulin-like Growth Factor 1 Receptor (IGF1R) R-HSA-2404192,918,1,1.8154329040588904,0,1
+Reactome_Termination Of Translesion DNA Synthesis R-HSA-5656169,919,1,1.8151078655644952,0,1
+Reactome_Listeria Monocytogenes Entry Into Host Cells R-HSA-8876384,920,1,1.8146317270362304,0,1
+Reactome_RHOV GTPase Cycle R-HSA-9013424,921,1,1.8146056708857552,0,1
+Reactome_Meiosis R-HSA-1500620,922,1,1.813400574333674,1,0
+Reactome_NOTCH1 Intracellular Domain Regulates Transcription R-HSA-2122947,923,1,1.8109219881881744,1,0
+Reactome_Regulation Of TP53 Activity Thru Acetylation R-HSA-6804758,924,1,1.8065112190086936,1,0
+Reactome_RNA Polymerase II Pre-transcription Events R-HSA-674695,925,1,1.8030621421715056,0,1
+KEGG_Pyrimidine metabolism,926,1,1.800556414083363,1,0
+Reactome_Iron Uptake And Transport R-HSA-917937,927,1,1.7965861943748973,0,1
+KEGG_Glutamatergic synapse,928,1,1.791487339433818,0,1
+Reactome_Nephrin Family Interactions R-HSA-373753,929,1,1.7864175407807177,1,0
+Reactome_Ca-dependent Events R-HSA-111996,930,1,1.780892686189563,1,0
+KEGG_Glycosylphosphatidylinositol (GPI)-anchor biosynthesis,931,1,1.7779646394195918,0,1
+KEGG_Aldosterone-regulated sodium reabsorption,932,1,1.777798635295907,0,1
+Reactome_Aberrant Regulation Of Mitotic G1/S Transition In Cancer Due To RB1 Defects R-HSA-9659787,933,1,1.7762320337487856,1,0
+Reactome_EGFR Downregulation R-HSA-182971,934,1,1.7751879165569509,0,1
+Reactome_Downstream Signaling Of Activated FGFR2 R-HSA-5654696,935,1,1.7673980334660202,0,1
+Reactome_Disease R-HSA-1643685,936,1,1.766937898899325,0,1
+KEGG_Inflammatory mediator regulation of TRP channels,937,1,1.7663210476090447,0,1
+Reactome_Signaling By Receptor Tyrosine Kinases R-HSA-9006934,938,1,1.7640314955165968,1,0
+Reactome_Regulation Of TP53 Activity Thru Phosphorylation R-HSA-6804756,939,1,1.7609663801973336,0,1
+KEGG_Pancreatic cancer,940,1,1.7605560545778536,0,1
+Reactome_RHOC GTPase Cycle R-HSA-9013106,941,1,1.7596567733743398,1,0
+KEGG_Prolactin signaling pathway,942,1,1.7590508241543497,1,0
+Reactome_FOXO-mediated Transcription Of Cell Cycle Genes R-HSA-9617828,943,1,1.756871459300777,0,1
+KEGG_Apelin signaling pathway,944,1,1.7513424040311505,1,0
+Reactome_Fatty Acid Metabolism R-HSA-8978868,945,1,1.7504175635038106,1,0
+KEGG_Vasopressin-regulated water reabsorption,946,1,1.7485139391297717,1,0
+Reactome_Nuclear Signaling By ERBB4 R-HSA-1251985,947,1,1.7484571181236923,1,0
+Reactome_GPER1 Signaling R-HSA-9634597,948,1,1.747003306272349,1,0
+Reactome_Glucagon-like Peptide-1 (GLP1) Regulates Insulin Secretion R-HSA-381676,949,1,1.7465502330506166,1,0
+Reactome_Potential Therapeutics For SARS R-HSA-9679191,950,1,1.7464518066339043,1,0
+Reactome_Deregulated CDK5 Triggers Neurodegenerative Pathways In Alzheimers Disease Models R-HSA-8862803,951,1,1.74176083847011,1,0
+Reactome_Neddylation R-HSA-8951664,952,1,1.7404999138918822,1,0
+Reactome_Sema4D In Semaphorin Signaling R-HSA-400685,953,1,1.7394835464570093,1,0
+Reactome_Glucose Metabolism R-HSA-70326,954,1,1.7368962245680155,1,0
+Reactome_Downstream Signaling Of Activated FGFR1 R-HSA-5654687,955,1,1.7361233772652933,0,1
+Reactome_VLDLR Internalisation And Degradation R-HSA-8866427,956,1,1.7350177934766595,1,0
+Hallmark_PI3K/AKT/mTOR  Signaling,957,1,1.7327032518178178,1,0
+Reactome_Syndecan Interactions R-HSA-3000170,958,1,1.728445925128623,1,0
+Reactome_Activation Of BH3-only Proteins R-HSA-114452,959,1,1.728278698301808,0,1
+KEGG_Ascorbate and aldarate metabolism,960,1,1.7247693593716695,0,1
+Reactome_CaM Pathway R-HSA-111997,961,1,1.7244469155373128,1,0
+KEGG_Endometrial cancer,962,1,1.7217425434739837,1,0
+Reactome_Transcriptional Regulation Of White Adipocyte Differentiation R-HSA-381340,963,1,1.7207305436343838,0,1
+Reactome_Signal Transduction By L1 R-HSA-445144,964,1,1.7186281884107386,1,0
+Reactome_Mitochondrial tRNA Aminoacylation R-HSA-379726,965,1,1.7176841315291087,0,1
+Reactome_Cytosolic Sulfonation Of Small Molecules R-HSA-156584,966,1,1.715871544134422,0,1
+Reactome_Azathioprine ADME R-HSA-9748787,967,1,1.7152477615875283,1,0
+Reactome_RHOA GTPase Cycle R-HSA-8980692,968,1,1.7106346992390182,1,0
+KEGG_Fructose and mannose metabolism,969,1,1.7097128359456324,1,0
+KEGG_Collecting duct acid secretion,970,1,1.7087232711012028,1,0
+KEGG_Circadian rhythm,971,1,1.7074483362351385,0,1
+Reactome_Transport Of SLBP Independent Mature mRNA R-HSA-159227,972,1,1.7063281162116912,0,1
+Reactome_HS-GAG Degradation R-HSA-2024096,973,1,1.7007509745193443,1,0
+Reactome_Regulation Of RUNX1 Expression And Activity R-HSA-8934593,974,1,1.698584425578992,1,0
+Reactome_IKK Complex Recruitment Mediated By RIP1 R-HSA-937041,975,1,1.6973978903358025,0,1
+Reactome_Transport Of SLBP Dependant Mature mRNA R-HSA-159230,976,1,1.6943014824387927,0,1
+Reactome_Transcriptional Activity Of SMAD2/SMAD3:SMAD4 Heterotrimer R-HSA-2173793,977,1,1.693390191715516,0,1
+Reactome_Diseases Of Programmed Cell Death R-HSA-9645723,978,1,1.689176652319789,1,0
+Reactome_Deactivation Of Beta-Catenin Transactivating Complex R-HSA-3769402,979,1,1.6883667910518871,0,1
+Reactome_RHO GTPase Cycle R-HSA-9012999,980,1,1.6869928755046937,1,0
+Reactome_Antigen Processing: Ubiquitination And Proteasome Degradation R-HSA-983168,981,1,1.681028250457138,1,0
+Reactome_ISG15 Antiviral Mechanism R-HSA-1169408,982,1,1.6774691732608051,0,1
+Reactome_Regulation Of NF-kappa B Signaling R-HSA-9758274,983,1,1.6766546636345032,0,1
+Reactome_Signaling By High-Kinase Activity BRAF Mutants R-HSA-6802948,984,1,1.6764533366667118,0,1
+Reactome_Transport Of Ribonucleoproteins Into Host Nucleus R-HSA-168271,985,1,1.6754730354178675,0,1
+Reactome_HCMV Infection R-HSA-9609646,986,1,1.6741249934816689,1,0
+KEGG_Folate biosynthesis,987,1,1.671414335890807,1,0
+Reactome_TBC/RABGAPs R-HSA-8854214,988,1,1.670489037757962,1,0
+KEGG_Hepatocellular carcinoma,989,1,1.6683553107233628,1,0
+KEGG_Relaxin signaling pathway,990,1,1.6668240620815098,1,0
+KEGG_Gastric cancer,991,1,1.665911586515184,1,0
+Reactome_Transcription Of E2F Targets Under Negative Control By DREAM Complex R-HSA-1362277,992,1,1.6624131766198238,1,0
+Reactome_ERK/MAPK Targets R-HSA-198753,993,1,1.6617882974637397,1,0
+Reactome_Oncogene Induced Senescence R-HSA-2559585,994,1,1.6607426134665568,0,1
+KEGG_Arginine and proline metabolism,995,1,1.6586864408645885,1,0
+Reactome_Triglyceride Catabolism R-HSA-163560,996,1,1.6584213493432778,0,1
+Reactome_Processing Of Capped Intronless Pre-mRNA R-HSA-75067,997,1,1.6565314021531117,1,0
+Reactome_Cellular Senescence R-HSA-2559583,998,1,1.655945396901021,0,1
+Reactome_Cyclin D Associated Events In G1 R-HSA-69231,999,1,1.654650863413575,0,1
+Reactome_Formation Of Incision Complex In GG-NER R-HSA-5696395,1000,1,1.6532091717258826,0,1
+Reactome_Carboxyterminal Post-Translational Modifications Of Tubulin R-HSA-8955332,1001,1,1.6528527263343151,1,0
+Reactome_GABA Receptor Activation R-HSA-977443,1002,1,1.652793548659699,1,0
+Reactome_Signaling By Hippo R-HSA-2028269,1003,1,1.6527798796911577,1,0
+Reactome_Pre-NOTCH Expression And Processing R-HSA-1912422,1004,1,1.6522316457784207,0,1
+KEGG_Vascular smooth muscle contraction,1005,1,1.6500638743111298,1,0
+KEGG_Pentose and glucuronate interconversions,1006,1,1.6499922432809897,0,1
+Reactome_Role Of Phospholipids In Phagocytosis R-HSA-2029485,1007,1,1.648028081939276,1,0
+Reactome_Regulation Of Necroptotic Cell Death R-HSA-5675482,1008,1,1.6445686465611782,0,1
+KEGG_Basal transcription factors,1009,1,1.643798579056709,0,1
+Reactome_Cell Cycle R-HSA-1640170,1010,1,1.6436114025648063,0,1
+Reactome_Translesion Synthesis By REV1 R-HSA-110312,1011,1,1.6433776150002146,0,1
+"Reactome_Gamma Carboxylation, Hypusine Formation And Arylsulfatase Activation R-HSA-163841",1012,1,1.6408221628746784,0,1
+Reactome_Metabolism Of Steroid Hormones R-HSA-196071,1013,1,1.6366419692105867,0,1
+KEGG_Long-term potentiation,1014,1,1.6366212076987787,0,1
+Reactome_Interleukin-17 Signaling R-HSA-448424,1015,1,1.6353482687739251,0,1
+Reactome_MAP Kinase Activation R-HSA-450294,1016,1,1.6353482687739251,0,1
+Reactome_Reproduction R-HSA-1474165,1017,1,1.634748860328667,1,0
+KEGG_PI3K-Akt signaling pathway,1018,1,1.6346238428429352,1,0
+Reactome_RHO GTPases Activate NADPH Oxidases R-HSA-5668599,1019,1,1.6329547429834286,1,0
+Hallmark_Hedgehog Signaling,1020,1,1.630971174849929,1,0
+Reactome_RIPK1-mediated Regulated Necrosis R-HSA-5213460,1021,1,1.6299107397197778,0,1
+Reactome_Glucagon Signaling In Metabolic Regulation R-HSA-163359,1022,1,1.629022387957018,1,0
+Reactome_Translesion Synthesis By Y Family DNA Polymerases Bypasses Lesions On DNA Template R-HSA-110313,1023,1,1.6278905756440398,0,1
+KEGG_Homologous recombination,1024,1,1.6248934576178382,1,0
+Reactome_Signaling By KIT In Disease R-HSA-9669938,1025,1,1.623903431826477,1,0
+"Reactome_FOXO-mediated Transcription Of Oxidative Stress, Metabolic And Neuronal Genes R-HSA-9615017",1026,1,1.6230283148864488,0,1
+KEGG_Alcoholism,1027,1,1.6220291176949428,1,0
+"Reactome_Transport Of Vitamins, Nucleosides, And Related Molecules R-HSA-425397",1028,1,1.6189530541021124,1,0
+Reactome_AURKA Activation By TPX2 R-HSA-8854518,1029,1,1.6165224154593072,1,0
+Reactome_Acyl Chain Remodelling Of PC R-HSA-1482788,1030,1,1.6157555408744455,1,0
+Reactome_Regulation Of PLK1 Activity At G2/M Transition R-HSA-2565942,1031,1,1.6118441589242982,0,1
+Reactome_BBSome-mediated Cargo-Targeting To Cilium R-HSA-5620922,1032,1,1.608016201122966,0,1
+Reactome_P75 NTR Receptor-Mediated Signaling R-HSA-193704,1033,1,1.6075765772157062,1,0
+Reactome_Signaling By Retinoic Acid R-HSA-5362517,1034,1,1.6075023181966288,1,0
+KEGG_Fatty acid elongation,1035,1,1.6072750290679814,1,0
+KEGG_p53 signaling pathway,1036,1,1.6064883103531702,1,0
+Reactome_Ub-specific Processing Proteases R-HSA-5689880,1037,1,1.6001839260533444,1,0
+Reactome_Metabolism Of Water-Soluble Vitamins And Cofactors R-HSA-196849,1038,1,1.5989387754512565,1,0
+KEGG_Renin secretion,1039,1,1.5981353242171423,0,1
+Reactome_Class B/2 (Secretin Family Receptors) R-HSA-373080,1040,1,1.5974433596822233,1,0
+Reactome_PI3K/AKT Signaling In Cancer R-HSA-2219528,1041,1,1.5971898914570115,0,1
+Reactome_MyD88-independent TLR4 Cascade R-HSA-166166,1042,1,1.5967352920810531,1,0
+Reactome_Cell-extracellular Matrix Interactions R-HSA-446353,1043,1,1.5934221662123262,1,0
+Reactome_Impaired BRCA2 Binding To PALB2 R-HSA-9709603,1044,1,1.5927180341161913,1,0
+KEGG_Starch and sucrose metabolism,1045,1,1.5920723526326328,1,0
+Reactome_Negative Regulation Of MET Activity R-HSA-6807004,1046,1,1.5919623459793075,0,1
+Reactome_SUMOylation Of SUMOylation Proteins R-HSA-4085377,1047,1,1.590926701219583,0,1
+Reactome_Interleukin-7 Signaling R-HSA-1266695,1048,1,1.589950978147995,1,0
+Reactome_Post NMDA Receptor Activation Events R-HSA-438064,1049,1,1.587943187372951,0,1
+Reactome_Cytoprotection By HMOX1 R-HSA-9707564,1050,1,1.587881105095995,0,1
+KEGG_Transcriptional misregulation in cancer,1051,1,1.5870639114305247,1,0
+KEGG_Longevity regulating pathway,1052,1,1.585830972996549,0,1
+KEGG_Chemical carcinogenesis,1053,1,1.579914226154088,0,1
+Reactome_TP53 Regulates Transcription Of Genes Involved In Cytochrome C Release R-HSA-6803204,1054,1,1.579659405424599,1,0
+Reactome_G Alpha (Z) Signaling Events R-HSA-418597,1055,1,1.579109512164151,0,1
+KEGG_SNARE interactions in vesicular transport,1056,1,1.575646821373642,1,0
+Reactome_RHOH GTPase Cycle R-HSA-9013407,1057,1,1.5751071021613487,1,0
+Reactome_Signaling By ERBB4 R-HSA-1236394,1058,1,1.5745655531961398,1,0
+Reactome_Peptide Hormone Metabolism R-HSA-2980736,1059,1,1.5717375004979093,1,0
+KEGG_Cholinergic synapse,1060,1,1.5707926459005723,0,1
+Reactome_Defective TPR May Confer Susceptibility Towards Thyroid Papillary Carcinoma (TPC) R-HSA-5619107,1061,1,1.5704998754587816,0,1
+Reactome_PI Metabolism R-HSA-1483255,1062,1,1.5704676340017136,1,0
+Reactome_Constitutive Signaling By Ligand-Responsive EGFR Cancer Variants R-HSA-1236382,1063,1,1.5703130594443546,0,1
+Reactome_Depolymerisation Of Nuclear Lamina R-HSA-4419969,1064,1,1.5689464138035003,1,0
+Reactome_TP53 Regulates Transcription Of DNA Repair Genes R-HSA-6796648,1065,1,1.5688618567966504,0,1
+KEGG_Biosynthesis of unsaturated fatty acids,1066,1,1.5684790822560837,1,0
+KEGG_Tyrosine metabolism,1067,1,1.5661398575494845,1,0
+Reactome_Signaling By NOTCH1 R-HSA-1980143,1068,1,1.5641623890870724,1,0
+Reactome_TRAF6 Mediated NF-kB Activation R-HSA-933542,1069,1,1.5622577196838383,1,0
+Reactome_Defective HDR Thru Homologous Recombination (HRR) Due To BRCA1 Loss-Of-Function R-HSA-9701192,1070,1,1.5596109892553809,1,0
+Reactome_Resolution Of D-loop Structures Thru Synthesis-Dependent Strand Annealing (SDSA) R-HSA-5693554,1071,1,1.5596109892553809,1,0
+Reactome_VxPx Cargo-Targeting To Cilium R-HSA-5620916,1072,1,1.5595889256891586,1,0
+Reactome_Regulation Of Signaling By CBL R-HSA-912631,1073,1,1.5587828209615044,1,0
+Reactome_Apoptotic Cleavage Of Cellular Proteins R-HSA-111465,1074,1,1.5579089622322433,1,0
+KEGG_Chagas disease,1075,1,1.556818251577304,1,0
+Reactome_DDX58/IFIH1-mediated Induction Of Interferon-Alpha/Beta R-HSA-168928,1076,1,1.5548880722140803,1,0
+Reactome_Loss Of Nlp From Mitotic Centrosomes R-HSA-380259,1077,1,1.554688472314871,0,1
+KEGG_Notch signaling pathway,1078,1,1.5527047633391384,1,0
+Reactome_MTOR Signaling R-HSA-165159,1079,1,1.5522286303550517,1,0
+Reactome_Interleukin-37 Signaling R-HSA-9008059,1080,1,1.5522177402287418,1,0
+Reactome_TP53 Regulates Metabolic Genes R-HSA-5628897,1081,1,1.550116919930983,0,1
+Reactome_RNA Polymerase I Transcription Termination R-HSA-73863,1082,1,1.5495039948982352,0,1
+KEGG_VEGF signaling pathway,1083,1,1.548372870811069,1,0
+Reactome_Polymerase Switching On C-strand Of Telomere R-HSA-174411,1084,1,1.545120467640687,1,0
+Hallmark_Myogenesis,1085,1,1.544927699730563,1,0
+Reactome_Epigenetic Regulation Of Gene Expression R-HSA-212165,1086,1,1.543176802078134,1,0
+Reactome_Regulation Of FZD By Ubiquitination R-HSA-4641263,1087,1,1.5405954945094498,0,1
+Reactome_tRNA Modification In Nucleus And Cytosol R-HSA-6782315,1088,1,1.5403468479286393,0,1
+Reactome_RNA Polymerase III Abortive And Retractive Initiation R-HSA-749476,1089,1,1.53988493250114,0,1
+Reactome_SMAD2/SMAD3:SMAD4 Heterotrimer Regulates Transcription R-HSA-2173796,1090,1,1.5395497284758448,0,1
+Reactome_Rab Regulation Of Trafficking R-HSA-9007101,1091,1,1.5388922059488914,1,0
+KEGG_Cytosolic DNA-sensing pathway,1092,1,1.5387872403951903,0,1
+Reactome_Ephrin Signaling R-HSA-3928664,1093,1,1.538641862911784,1,0
+Reactome_RNA Polymerase II Transcription R-HSA-73857,1094,1,1.5382746558377822,0,1
+Reactome_Clathrin-mediated Endocytosis R-HSA-8856828,1095,1,1.5367397069339708,1,0
+Reactome_Netrin-1 Signaling R-HSA-373752,1096,1,1.5367382888947736,1,0
+KEGG_Cushing syndrome,1097,1,1.5363980462949065,1,0
+Reactome_Metalloprotease DUBs R-HSA-5689901,1098,1,1.5361278831124443,0,1
+Reactome_SUMOylation Of Chromatin Organization Proteins R-HSA-4551638,1099,1,1.5360385716014435,1,0
+Reactome_RHOJ GTPase Cycle R-HSA-9013409,1100,1,1.5339489728779618,0,1
+Reactome_Chromatin Modifying Enzymes R-HSA-3247509,1101,1,1.5321689641951357,0,1
+KEGG_AGE-RAGE signaling pathway in diabetic complications,1102,1,1.5314308022370346,0,1
+Reactome_Tight Junction Interactions R-HSA-420029,1103,1,1.5307424017927114,1,0
+KEGG_Aminoacyl-tRNA biosynthesis,1104,1,1.5302899360852409,0,1
+Reactome_Nicotinate Metabolism R-HSA-196807,1105,1,1.5295699987881182,1,0
+"Reactome_BMAL1:CLOCK,NPAS2 Activates Circadian Gene Expression R-HSA-1368108",1106,1,1.52933010516123,1,0
+Reactome_Caspase Activation Via Extrinsic Apoptotic Signaling Pathway R-HSA-5357769,1107,1,1.5267144232164345,1,0
+Reactome_TRAF6 Mediated Induction Of NFkB And MAP Kinases Upon TLR7/8 Or 9 Activation R-HSA-975138,1108,1,1.5266581444883005,1,0
+Reactome_Processive Synthesis On Lagging Strand R-HSA-69183,1109,1,1.524929256254079,1,0
+Reactome_Metal Ion SLC Transporters R-HSA-425410,1110,1,1.5248237216403306,1,0
+KEGG_Prostate cancer,1111,1,1.524728305400284,1,0
+Reactome_Intraflagellar Transport R-HSA-5620924,1112,1,1.523594221463202,0,1
+Reactome_MyD88 Dependent Cascade Initiated On Endosome R-HSA-975155,1113,1,1.5230404575988432,1,0
+Reactome_Toll Like Receptor 7/8 (TLR7/8) Cascade R-HSA-168181,1114,1,1.5230404575988432,1,0
+KEGG_Melanoma,1115,1,1.5228538174566555,1,0
+Reactome_Semaphorin Interactions R-HSA-373755,1116,1,1.5221345756006976,1,0
+Reactome_Glycerophospholipid Biosynthesis R-HSA-1483206,1117,1,1.5219605320440763,1,0
+Reactome_Activated TAK1 Mediates P38 MAPK Activation R-HSA-450302,1118,1,1.5215411964349062,1,0
+Reactome_RNA Pol II CTD Phosphorylation And Interaction With CE R-HSA-77075,1119,1,1.520928594806229,0,1
+Reactome_RND2 GTPase Cycle R-HSA-9696270,1120,1,1.520686700517362,1,0
+KEGG_cGMP-PKG signaling pathway,1121,1,1.5205596179594782,0,1
+Reactome_Generic Transcription Pathway R-HSA-212436,1122,1,1.5203548916538023,0,1
+Reactome_Signal Amplification R-HSA-392518,1123,1,1.5197514692028484,1,0
+Reactome_Transmission Across Chemical Synapses R-HSA-112315,1124,1,1.5193131327526237,1,0
+Reactome_Protein Methylation R-HSA-8876725,1125,1,1.5191496398121105,0,1
+Reactome_Branched-chain Amino Acid Catabolism R-HSA-70895,1126,1,1.5191017448716695,1,0
+Reactome_MAPK Family Signaling Cascades R-HSA-5683057,1127,1,1.517371561300318,0,1
+KEGG_Glucagon signaling pathway,1128,1,1.517177431120112,1,0
+Reactome_Glyoxylate Metabolism And Glycine Degradation R-HSA-389661,1129,1,1.5163532459225368,0,1
+Reactome_mRNA Decay By 5 To 3 Exoribonuclease R-HSA-430039,1130,1,1.5162647000841902,0,1
+Reactome_ADP Signaling Thru P2Y Purinoceptor 1 R-HSA-418592,1131,1,1.51499811127845,1,0
+Reactome_Glutathione Conjugation R-HSA-156590,1132,1,1.5146010501420657,1,0
+Reactome_TP53 Regulates Transcription Of Cell Death Genes R-HSA-5633008,1133,1,1.5127100909223632,1,0
+Reactome_Regulation Of Pyruvate Dehydrogenase (PDH) Complex R-HSA-204174,1134,1,1.51258939874192,1,0
+Reactome_Insertion Of Tail-Anchored Proteins Into Endoplasmic Reticulum Membrane R-HSA-9609523,1135,1,1.5124201962227974,1,0
+Reactome_Ion Channel Transport R-HSA-983712,1136,1,1.510370427187857,1,0
+KEGG_Serotonergic synapse,1137,1,1.5099019366501107,0,1
+Reactome_Signaling By ALK Fusions And Activated Point Mutants R-HSA-9725370,1138,1,1.5081717970723991,1,0
+Reactome_Inactivation Of APC/C Via Direct Inhibition Of APC/C Complex R-HSA-141430,1139,1,1.5078696254424755,1,0
+Reactome_Signaling By EGFR R-HSA-177929,1140,1,1.507840526587891,1,0
+Reactome_Regulation Of PTEN Gene Transcription R-HSA-8943724,1141,1,1.5078333485359292,0,1
+Reactome_Synthesis Of PIPs At Golgi Membrane R-HSA-1660514,1142,1,1.5062552241247185,1,0
+Reactome_RUNX2 Regulates Osteoblast Differentiation R-HSA-8940973,1143,1,1.5060254373175863,1,0
+KEGG_Lysine degradation,1144,1,1.5056897280722312,0,1
+Reactome_Signaling By BRAF And RAF1 Fusions R-HSA-6802952,1145,1,1.5041811468563075,1,0
+KEGG_T cell receptor signaling pathway,1146,1,1.5037199753533208,0,1
+Reactome_Signaling By WNT R-HSA-195721,1147,1,1.503558704736745,1,0
+Reactome_Polo-like Kinase Mediated Events R-HSA-156711,1148,1,1.5035556406489932,1,0
+Reactome_Conversion From APC/C:Cdc20 To APC/C:Cdh1 In Late Anaphase R-HSA-176407,1149,1,1.5025396660591506,0,1
+Reactome_Retrograde Transport At Trans-Golgi-Network R-HSA-6811440,1150,1,1.5020137876363928,1,0
+Reactome_Cardiac Conduction R-HSA-5576891,1151,1,1.5017448444686274,1,0

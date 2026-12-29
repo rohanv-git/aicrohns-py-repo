@@ -1,0 +1,23 @@
+donor_id,design_used,fallback_reason,n_normal_used,n_normal_biopsy_used,n_normal_resection_used,residual_df,not_scored_reason,cell_type
+100397,~ disease + procedure,,6,3,3,18,,B cells
+100629,~ disease + procedure,,6,3,3,18,,B cells
+103292,~ disease + procedure,,6,3,3,18,,B cells
+105446,~ disease + procedure,,6,3,3,18,,B cells
+105569,~ disease + procedure,,6,3,3,18,,B cells
+110748,~ disease + procedure,,6,3,3,18,,B cells
+110763,~ disease + procedure,,5,3,2,18,,B cells
+1108107,~ disease + procedure,,5,2,3,18,,B cells
+1108121,~ disease + procedure,,5,2,3,18,,B cells
+1108156,~ disease + procedure,,5,2,3,18,,B cells
+111891,~ disease + procedure,,5,3,2,18,,B cells
+112584,~ disease + procedure,,6,3,3,18,,B cells
+115284,~ disease + procedure,,6,3,3,18,,B cells
+117351,~ disease + procedure,,6,3,3,18,,B cells
+123696,~ disease + procedure,,5,3,2,18,,B cells
+127643,~ disease + procedure,,6,3,3,18,,B cells
+143371,~ disease + procedure,,6,3,3,18,,B cells
+144119,~ disease + procedure,,6,3,3,18,,B cells
+161862,~ disease + procedure,,6,3,3,18,,B cells
+178961,~ disease + procedure,,6,3,3,18,,B cells
+182097,~ disease + procedure,,6,3,3,18,,B cells
+197414,~ disease + procedure,,6,3,3,18,,B cells

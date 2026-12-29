@@ -1,0 +1,10 @@
+fold,de_donors_disjoint_from_test,de_donors_subset_of_train,de_cache_train_donors_match,gsea_inputs_are_fold_de_rankings,gsea_cache_train_donors_match,selection_from_fold_gsea,svd_cell_types_from_fold_de,svd_matrix_shape_ok,nes_labels_all_in_proportions,scaler_fit_on_train_rows_only,train_rows_no_test_donor,rf_fit_on_train_rows,model_B_scaler_train_only,baselines_fit_train_only,train_rows_complete,test_rows_complete,test_donors_all_scored,no_nan_features,no_nan_scores
+0,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+1,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+2,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+3,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+4,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+5,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+6,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+7,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+8,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True

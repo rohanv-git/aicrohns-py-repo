@@ -1,0 +1,20 @@
+cell_type,n_ranked_genes,n_gene_sets,n_removed_overlap_lt_min,n_removed_overlap_gt_max,n_tested_expected,n_tested_gseapy,status
+Arterial endothelium,9102,2188,997,15,1176,1176,ok
+B cells,7269,2188,1144,14,1030,1030,ok
+CCR7hi CD4 T cells,1851,2188,1671,0,517,517,ok
+CD4 T cells,5970,2188,1207,10,971,971,ok
+CD8 intraepithelial cells,3412,2188,1445,4,739,739,ok
+Colonocytes-LGALS4-hi,6202,2188,1159,10,1019,1019,ok
+Cycling B cells,3896,2188,1349,5,834,834,ok
+Dendritic cell - cDC2,2153,2188,1593,1,594,594,ok
+Enterocyte-mito-hi,15091,2188,812,23,1353,1353,ok
+Enteroendocrine cells,4954,2188,1252,6,930,930,ok
+GZMK-hi CD8 T cells,4257,2188,1352,5,831,831,ok
+Goblet cells,13386,2188,855,21,1312,1312,ok
+Inflammatory fibroblasts,739,2188,2019,0,169,169,ok
+Intraepithelial Tgd,1088,2188,1846,0,342,342,ok
+Plasma cells-IgA,10730,2188,945,16,1227,1227,ok
+Stem-like cells-OLFM4-hi,11169,2188,901,18,1269,1269,ok
+Tissue macrophage,1284,2188,1762,0,426,426,ok
+Tuft cells,3402,2188,1417,5,766,766,ok
+Venous endothelium,3751,2188,1357,5,826,826,ok

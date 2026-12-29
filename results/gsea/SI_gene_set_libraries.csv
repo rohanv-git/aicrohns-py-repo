@@ -1,0 +1,4 @@
+library,n_sets,n_sets_lt_min_genes,n_sets_gt_max_genes
+KEGG_2021_Human,320,13,1
+MSigDB_Hallmark_2020,50,0,0
+Reactome_2022,1818,605,31

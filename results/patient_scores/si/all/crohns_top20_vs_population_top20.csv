@@ -1,0 +1,19 @@
+donor_id,procedure,n_overlap_with_population_top20,jaccard,overlapping_pathways
+100397,resection,0,0.0,
+100629,resection,0,0.0,
+103292,biopsy,1,0.02564102564102564,KEGG_Phagosome
+105387,resection,0,0.0,
+105446,biopsy,0,0.0,
+105569,resection,1,0.02564102564102564,KEGG_Phagosome
+110201,resection,2,0.05263157894736842,Reactome_Selenoamino Acid Metabolism R-HSA-2408522;Reactome_Selenocysteine Synthesis R-HSA-2408557
+110748,resection,0,0.0,
+112584,resection,0,0.0,
+115284,resection,0,0.0,
+117351,resection,1,0.02564102564102564,KEGG_Phagosome
+127643,biopsy,0,0.0,
+143371,resection,0,0.0,
+144119,resection,0,0.0,
+161862,biopsy,9,0.2903225806451613,Reactome_Eukaryotic Translation Elongation R-HSA-156842;Reactome_Eukaryotic Translation Termination R-HSA-72764;Reactome_Nonsense Mediated Decay (NMD) Enhanced By Exon Junction Complex (EJC) R-HSA-975957;Reactome_Nonsense Mediated Decay (NMD) Independent Of Exon Junction Complex (EJC) R-HSA-975956;Reactome_Peptide Chain Elongation R-HSA-156902;Reactome_SRP-dependent Cotranslational Protein Targeting To Membrane R-HSA-1799339;Reactome_Selenoamino Acid Metabolism R-HSA-2408522;Reactome_Selenocysteine Synthesis R-HSA-2408557;Reactome_Viral mRNA Translation R-HSA-192823
+178961,biopsy,0,0.0,
+182097,biopsy,0,0.0,
+197414,biopsy,11,0.3793103448275862,Reactome_Cap-dependent Translation Initiation R-HSA-72737;Reactome_Eukaryotic Translation Elongation R-HSA-156842;Reactome_Eukaryotic Translation Termination R-HSA-72764;Reactome_Formation Of A Pool Of Free 40S Subunits R-HSA-72689;Reactome_GTP Hydrolysis And Joining Of 60S Ribosomal Subunit R-HSA-72706;Reactome_L13a-mediated Translational Silencing Of Ceruloplasmin Expression R-HSA-156827;Reactome_Nonsense Mediated Decay (NMD) Independent Of Exon Junction Complex (EJC) R-HSA-975956;Reactome_Peptide Chain Elongation R-HSA-156902;Reactome_Selenoamino Acid Metabolism R-HSA-2408522;Reactome_Selenocysteine Synthesis R-HSA-2408557;Reactome_Viral mRNA Translation R-HSA-192823

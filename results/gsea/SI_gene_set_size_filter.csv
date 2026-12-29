@@ -1,0 +1,32 @@
+cell_type,n_ranked_genes,n_gene_sets,n_removed_overlap_lt_min,n_removed_overlap_gt_max,n_tested_expected,n_tested_gseapy,status
+Arterial endothelium,7044,2188,1116,12,1060,1060,ok
+B cells,9702,2188,992,15,1181,1181,ok
+CCR7hi CD4 T cells,7901,2188,1112,14,1062,1062,ok
+CD4 T cells,6982,2188,1136,12,1040,1040,ok
+CD8 intraepithelial cells,4289,2188,1333,5,850,850,ok
+Colonocytes-LGALS4-hi,6221,2188,1149,10,1029,1029,ok
+Dendritic cell - cDC2,6290,2188,1134,11,1043,1043,ok
+Enterocyte-ANPEP-hi,12282,2188,901,16,1271,1271,ok
+Enterocyte-FABP-hi,6437,2188,1171,10,1007,1007,ok
+Enterocyte-mito-hi,11677,2188,887,19,1282,1282,ok
+Enteroendocrine cells,4233,2188,1329,5,854,854,ok
+Follicular helper T cells,4389,2188,1353,6,829,829,ok
+GZMK-hi CD8 T cells,4506,2188,1325,6,857,857,ok
+Goblet cells,11271,2188,903,17,1268,1268,ok
+Intraepithelial Tgd,1725,2188,1692,0,496,496,ok
+LP-associated NK-Tgd,5339,2188,1245,9,934,934,ok
+M2-like macrophage,7061,2188,1097,14,1077,1077,ok
+Mast cells,3418,2188,1446,5,737,737,ok
+NAMPThi-Neutrophils,7029,2188,1100,14,1074,1074,ok
+PLGC2-hi T cells,1483,2188,1856,0,332,332,ok
+Paneth cells,5525,2188,1233,8,947,947,ok
+Plasma cells-IgA,11154,2188,928,17,1243,1243,ok
+Plasma cells-IgG,8614,2188,1046,15,1127,1127,ok
+Regulatory T cells,5862,2188,1210,9,969,969,ok
+Stem-like cells-OLFM4-hi,13837,2188,841,23,1324,1324,ok
+Telocyte,5003,2188,1243,7,938,938,ok
+Tissue fibroblast,7505,2188,1104,14,1070,1070,ok
+Tissue macrophage,2168,2188,1603,1,584,584,ok
+Trophocyte,8129,2188,1040,15,1133,1133,ok
+Tuft cells,983,2188,1935,0,253,253,ok
+Venous endothelium,5467,2188,1210,9,969,969,ok

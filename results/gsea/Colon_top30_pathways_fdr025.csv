@@ -1,0 +1,31 @@
+pathway,rank,n_celltypes_significant,mean_abs_nes_significant,n_up,n_down
+Reactome_ER-Phagosome Pathway R-HSA-1236974,1,18,1.9831710484274252,18,0
+KEGG_Phagosome,2,17,2.013623554554775,17,0
+KEGG_Antigen processing and presentation,3,16,2.179163708659725,16,0
+KEGG_Viral myocarditis,4,16,2.0373169036181373,16,0
+Reactome_Antigen processing-Cross Presentation R-HSA-1236975,5,16,1.9666476659813807,16,0
+Reactome_Eukaryotic Translation Termination R-HSA-72764,6,14,2.744797359711761,12,2
+Reactome_Selenocysteine Synthesis R-HSA-2408557,7,14,2.735060677980585,12,2
+Reactome_Formation Of A Pool Of Free 40S Subunits R-HSA-72689,8,14,2.721417327102704,12,2
+Reactome_Nonsense Mediated Decay (NMD) Independent Of Exon Junction Complex (EJC) R-HSA-975956,9,14,2.715061496857583,12,2
+KEGG_Ribosome,10,14,2.7110169958540142,12,2
+Reactome_Selenoamino Acid Metabolism R-HSA-2408522,11,14,2.6985515415633783,12,2
+Reactome_Viral mRNA Translation R-HSA-192823,12,14,2.6985369775775756,12,2
+Reactome_Response Of EIF2AK4 (GCN2) To Amino Acid Deficiency R-HSA-9633012,13,14,2.6743547347603775,12,2
+Reactome_SRP-dependent Cotranslational Protein Targeting To Membrane R-HSA-1799339,14,14,2.6581990933417736,12,2
+Reactome_Regulation Of Expression Of SLITs And ROBOs R-HSA-9010553,15,14,2.5898510757605036,14,0
+Reactome_Major Pathway Of rRNA Processing In Nucleolus And Cytosol R-HSA-6791226,16,14,2.4707055860920772,11,3
+Reactome_Signaling By ROBO Receptors R-HSA-376176,17,14,2.4603939471135297,14,0
+Reactome_rRNA Processing In Nucleus And Cytosol R-HSA-8868773,18,14,2.4561512440417976,12,2
+Reactome_rRNA Processing R-HSA-72312,19,14,2.449992216440145,12,2
+Reactome_Metabolism Of Amino Acids And Derivatives R-HSA-71291,20,14,2.378150204298329,13,1
+KEGG_Parkinson disease,21,14,2.232765163247081,14,0
+Hallmark_Oxidative Phosphorylation,22,14,2.1855474054043453,13,1
+KEGG_Prion disease,23,14,2.1669125422546087,14,0
+Reactome_Interferon Gamma Signaling R-HSA-877300,24,14,1.9575496391059737,14,0
+Reactome_Eukaryotic Translation Elongation R-HSA-156842,25,13,2.842699822150708,11,2
+Reactome_Peptide Chain Elongation R-HSA-156902,26,13,2.838933293557065,11,2
+Reactome_L13a-mediated Translational Silencing Of Ceruloplasmin Expression R-HSA-156827,27,13,2.780826264904706,11,2
+Reactome_GTP Hydrolysis And Joining Of 60S Ribosomal Subunit R-HSA-72706,28,13,2.7563638192943896,11,2
+Reactome_Cap-dependent Translation Initiation R-HSA-72737,29,13,2.7427591075150173,11,2
+Reactome_Nonsense Mediated Decay (NMD) Enhanced By Exon Junction Complex (EJC) R-HSA-975957,30,13,2.6682622658396054,11,2

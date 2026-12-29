@@ -27,12 +27,21 @@ sc.settings._set_figure_params(dpi=300, facecolor="white")
 plt.rcParams['figure.dpi'] = 300
 sns.set_palette("husl")
 
+# Paths. The data folder is read-only: never write into it.
+DATA_DIR = Path.home() / "Documents" / "aicrohns-data"
+DATA_PATH = DATA_DIR / "Cleaned_raw_annotated_object_LK.v2.h5ad"
+OUTPUT_DIR = Path.home() / "Documents" / "aicrohns-processed"
+OUTPUT_PATH = OUTPUT_DIR / "Cleaned_raw_annotated_object_LK.v2.QC.h5ad"
+if OUTPUT_PATH.resolve().is_relative_to(DATA_DIR.resolve()):
+    raise RuntimeError(f"Refusing to write into the read-only data folder: {OUTPUT_PATH}")
+
 # Create output directories
 Path("figures/P1_figs").mkdir(parents=True, exist_ok=True)
+OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 # Load data
 print("\n[1/5] Loading data...")
-adata = sc.read_h5ad("/Users/rvellamcheti/Downloads/Cleaned_raw_annotated_object_LK.v2.h5ad")
+adata = sc.read_h5ad(DATA_PATH)
 print(f"Loaded: {adata.shape[0]} cells x {adata.shape[1]} genes")
 
 # Preserve raw counts and log-transform (fixes warning)
@@ -149,8 +158,9 @@ for condition, color in zip(["Crohn's", 'Healthy'], ['#E74C3C', '#3498DB']):
 ax5.set_xlabel('% Mitochondrial Counts', fontweight='bold')
 ax5.set_ylabel('Number of Cells', fontweight='bold')
 ax5.set_title('E) Mitochondrial Content', fontweight='bold', pad=10)
+# Reference line only: no 20% cutoff is applied. The data appear capped at 50% upstream.
+ax5.axvline(x=20, color='red', linestyle='--', alpha=0.5, label='20% (reference, not applied)')
 ax5.legend(frameon=False)
-ax5.axvline(x=20, color='red', linestyle='--', alpha=0.5, label='QC threshold')
 ax5.spines['top'].set_visible(False)
 ax5.spines['right'].set_visible(False)
 
@@ -270,5 +280,5 @@ print(f"\nFigures saved to: figures/P1_figs/")
 print("="*80)
 
 # Save processed data
-adata.write("/Users/rvellamcheti/Downloads/Cleaned_raw_annotated_object_LK.v2.h5ad")
-print("Processed data saved")
+adata.write(OUTPUT_PATH)
+print(f"Processed data saved to {OUTPUT_PATH}")

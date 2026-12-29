@@ -17,6 +17,10 @@ import warnings
 import matplotlib.pyplot as plt
 import seaborn as sns
 from pathlib import Path
+import logging
+import pseudobulk_de as pbde
+
+logging.basicConfig(level=logging.INFO, format='      %(levelname)s %(message)s')
 
 FIG_DIR = Path("figures/P2_GSEA")
 FIG_DIR.mkdir(parents=True, exist_ok=True)
@@ -35,7 +39,7 @@ sns.set_palette("husl")
 warnings.filterwarnings('ignore')
 
 # Paths
-DATA_PATH = '/Users/rvellamcheti/Downloads/Cleaned_raw_annotated_object_LK.v2.h5ad'
+DATA_PATH = os.path.expanduser('~/Documents/aicrohns-data/Cleaned_raw_annotated_object_LK.v2.h5ad')
 CHECKPOINT_DIR = 'checkpoints'
 os.makedirs(CHECKPOINT_DIR, exist_ok=True)
 
@@ -43,6 +47,9 @@ os.makedirs(CHECKPOINT_DIR, exist_ok=True)
 NES_THRESHOLD = 1.5
 FDR_THRESHOLD = 0.25
 TISSUE = 'small intestine'
+
+# Pseudobulk DE (reviewer issue #2): CD vs normal within each annotation2v2 cell type
+DE_N_CPUS = 4
 
 # Map disease codes to readable labels
 disease_map = {
@@ -87,8 +94,8 @@ else:
     
     print(f"      Found healthy controls labeled as: '{healthy_label}'")
     
-    # Keep both healthy and Crohn's
-    adata = adata[adata.obs['disease'].isin([healthy_label, crohns_label])].copy()
+    # Keep both healthy and Crohn's (disease__ontology_label: "Crohn's disease" / "normal")
+    adata = adata[adata.obs[pbde.DISEASE_COL].isin([pbde.CD_LABEL, pbde.NORMAL_LABEL])].copy()
     print(f"      After disease filtering: {adata.n_obs} cells")
     
     # Show breakdown
@@ -171,71 +178,58 @@ print()
 # ============================================================================
 # STEP 4: Rank genes
 # ============================================================================
-print("[4/7] Ranking genes...")
-checkpoint_path = f'{CHECKPOINT_DIR}/P2_drug2cell_ranked.h5ad'
+print("[4/7] Pseudobulk DE: Crohn's vs normal within each cell type (PyDESeq2)...")
+DE_CFG = pbde.TISSUE_CONFIG['si']
+checkpoint_path = os.path.join(DE_CFG['checkpoint_dir'], pbde.DE_CHECKPOINT_NAME)
+DE_SUMMARY_CSV = DE_CFG['summary_csv']
+os.makedirs(os.path.dirname(DE_SUMMARY_CSV), exist_ok=True)
 
+# Same models as `python3 run_pseudobulk_de.py --tissue si` (which writes this checkpoint).
 if os.path.exists(checkpoint_path):
-    adata = sc.read_h5ad(checkpoint_path)
+    with open(checkpoint_path, 'rb') as f:
+        de = pickle.load(f)
+    if de.get('ranking_method') != pbde.RANKING_METHOD:
+        raise RuntimeError(f"{checkpoint_path} is from an older DE version; re-run run_pseudobulk_de.py")
 else:
-    # Drug2cell stores scores in adata.uns['drug2cell'] as a separate AnnData object
-    # But we need to rank GENES, not drugs, for pathway analysis
-    # The drug2cell scores are drug × cell, but we need gene × cell for GSEA
-    
-    # Get the original gene expression data with cell type annotations
-    drug2cell_adata = adata.uns['drug2cell']
-    
-    # Add cell type annotations to drug2cell object
-    drug2cell_adata.obs['annotation2v2'] = adata.obs['annotation2v2']
-    
-    # Now rank the ORIGINAL GENES (not drugs) by their expression in each cell type
-    # This gives us gene-level signatures for pathway analysis
-    sc.tl.rank_genes_groups(
-        adata,  # Use original adata with GENE expression
-        groupby='annotation2v2',
-        use_raw=False,
-        method='wilcoxon'
-    )
-    
-    adata.write_h5ad(checkpoint_path)
+    # Raw integer counts come from adata.raw.X (X is log-transformed).
+    de = pbde.run_pseudobulk_de(adata, tissue_label=DE_CFG['label'], n_cpus=DE_N_CPUS, **DE_CFG)
+    with open(checkpoint_path, 'wb') as f:
+        pickle.dump(de, f)
 
-print("      ✓ Ranked")
+de['summary'].to_csv(DE_SUMMARY_CSV, index=False)
+for r in de['procedure_resolution']:
+    print(f"      Donor {r['donor_id']}: kept {r['kept_procedure']} ({r['kept_cells']} cells), "
+          f"dropped {r['dropped_procedures']} ({r['dropped_cells']} cells)")
+n_kept = (de['summary']['status'] == 'kept').sum()
+print(f"      ✓ {n_kept}/{len(de['summary'])} cell types modelled; summary: {DE_SUMMARY_CSV}")
 print()
 # VISUALIZATION 2: Gene Ranking Summary
-print("\\n  📊 Generating gene ranking visualization...")
+print("\n  📊 Generating gene ranking visualization...")
 fig, axes = plt.subplots(2, 2, figsize=(14, 10))
 
-# Panel A: Number of genes per cell type
-cell_types = adata.obs['annotation2v2'].cat.categories.tolist()
-n_genes_per_ct = []
-for ct in cell_types[:15]:  # Top 15
-    try:
-        genes = adata.uns['rank_genes_groups']['names'][ct]
-        n_genes_per_ct.append(len([g for g in genes if g is not None]))
-    except:
-        n_genes_per_ct.append(0)
-
-axes[0, 0].barh(range(min(15, len(cell_types))), n_genes_per_ct, color='#764ba2')
-axes[0, 0].set_yticks(range(min(15, len(cell_types))))
-axes[0, 0].set_yticklabels([ct[:30] for ct in cell_types[:15]], fontsize=8)
+# Panel A: Number of genes ranked per modelled cell type
+rankings = de['rankings']
+ranked_cts = list(rankings)
+axes[0, 0].barh(range(min(15, len(ranked_cts))), [len(rankings[ct]) for ct in ranked_cts[:15]], color='#764ba2')
+axes[0, 0].set_yticks(range(min(15, len(ranked_cts))))
+axes[0, 0].set_yticklabels([ct[:30] for ct in ranked_cts[:15]], fontsize=8)
 axes[0, 0].set_xlabel('Number of Ranked Genes', fontweight='bold')
 axes[0, 0].set_title('A) Genes Ranked per Cell Type', fontweight='bold')
 axes[0, 0].invert_yaxis()
 
-# Panel B: Top gene scores distribution
-if len(cell_types) > 0:
-    ct = cell_types[0]
-    try:
-        scores = adata.uns['rank_genes_groups']['scores'][ct]
-        scores_clean = [s for s in scores if s is not None and not np.isnan(s)]
-        axes[0, 1].hist(scores_clean[:1000], bins=50, color='#667eea', alpha=0.7, edgecolor='black')
-        axes[0, 1].set_xlabel('Ranking Score', fontweight='bold')
-        axes[0, 1].set_ylabel('Frequency', fontweight='bold')
-        axes[0, 1].set_title(f'B) Score Distribution ({ct[:30]})', fontweight='bold')
-        axes[0, 1].axvline(np.median(scores_clean[:1000]), color='red', linestyle='--', label='Median')
-        axes[0, 1].legend()
-    except:
-        axes[0, 1].text(0.5, 0.5, 'Score data unavailable', ha='center', va='center', 
-                       transform=axes[0, 1].transAxes)
+# Panel B: Wald statistic distribution (first modelled cell type)
+if len(ranked_cts) > 0:
+    ct = ranked_cts[0]
+    scores_clean = rankings[ct].values
+    axes[0, 1].hist(scores_clean, bins=50, color='#667eea', alpha=0.7, edgecolor='black')
+    axes[0, 1].set_xlabel("Wald statistic (CD vs normal)", fontweight='bold')
+    axes[0, 1].set_ylabel('Frequency', fontweight='bold')
+    axes[0, 1].set_title(f'B) Wald Statistic Distribution ({ct[:30]})', fontweight='bold')
+    axes[0, 1].axvline(0, color='red', linestyle='--', label='0')
+    axes[0, 1].legend()
+else:
+    axes[0, 1].text(0.5, 0.5, 'No cell types modelled', ha='center', va='center',
+                   transform=axes[0, 1].transAxes)
 
 # Panel C: Cell type abundance
 ct_counts = adata.obs['annotation2v2'].value_counts().head(15)
@@ -248,7 +242,7 @@ axes[1, 0].set_title('C) Top 15 Cell Types by Abundance', fontweight='bold')
 axes[1, 0].invert_yaxis()
 
 # Panel D: Summary statistics table
-ranked_cts = adata.uns['rank_genes_groups']['names'].dtype.names
+cell_types = adata.obs['annotation2v2'].cat.categories.tolist()
 
 summary_data = [
     ['Total Cell Types', len(cell_types)],
@@ -326,29 +320,28 @@ checkpoint_path = f'{CHECKPOINT_DIR}/P2_gsea_results.pkl'
 if os.path.exists(checkpoint_path):
     with open(checkpoint_path, 'rb') as f:
         checkpoint_data = pickle.load(f)
-        if isinstance(checkpoint_data, dict):
-            gsea_df = checkpoint_data['gsea_df']
-            pathway_lookup = checkpoint_data.get('pathway_lookup', {})
-        else:
-            gsea_df = checkpoint_data
-            pathway_lookup = {}
+    # Refuse checkpoints built from the old marker-gene (Wilcoxon) ranking.
+    if not (isinstance(checkpoint_data, dict)
+            and checkpoint_data.get('ranking_method') == pbde.RANKING_METHOD):
+        raise RuntimeError(
+            f"{checkpoint_path} was not built from pseudobulk CD-vs-normal DE "
+            f"(ranking_method != {pbde.RANKING_METHOD}). Move it aside and re-run."
+        )
+    gsea_df = checkpoint_data['gsea_df']
+    pathway_lookup = checkpoint_data.get('pathway_lookup', {})
 else:
     gsea_results_list = []
     pathway_lookup = {}
     
-    cell_types = adata.obs['annotation2v2'].cat.categories.tolist()
+    # Only cell types with an estimable CD-vs-normal model (see DE summary CSV)
+    cell_types = list(de['rankings'])
     
     for idx, celltype in enumerate(cell_types, 1):
         print(f"      [{idx}/{len(cell_types)}] {celltype}...")
         
         try:
-            # Get ranked genes for this cell type
-            rank_result = adata.uns['rank_genes_groups']
-            genes = rank_result['names'][celltype]
-            scores = rank_result['scores'][celltype]
-            
-            # Create ranking - genes should already be symbols now
-            ranking = pd.Series(scores, index=genes).sort_values(ascending=False)
+            # Rank genes by signed Wald statistic (CD vs normal; positive = up in CD)
+            ranking = de['rankings'][celltype]
             
             # Run GSEA - FIXED: Pass gene_sets_dict instead of string
             try:
@@ -414,7 +407,8 @@ else:
     with open(checkpoint_path, 'wb') as f:
         pickle.dump({
             'gsea_df': gsea_df,
-            'pathway_lookup': pathway_lookup
+            'pathway_lookup': pathway_lookup,
+            'ranking_method': pbde.RANKING_METHOD,
         }, f)
     
     # Also save pathway lookup separately for easy access

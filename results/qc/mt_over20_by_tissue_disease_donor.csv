@@ -1,0 +1,46 @@
+level,tissue,disease,donor_id,procedure,cells,cells_mt_gt_20,pct_mt_gt_20
+tissue,ascending colon,,,,7410,4077,55.02
+tissue,colon,,,,55065,18610,33.8
+tissue,small intestine,,,,284542,107669,37.84
+tissue x disease,ascending colon,Crohn's disease,,,7410,4077,55.02
+tissue x disease,colon,Crohn's disease,,,38192,11802,30.9
+tissue x disease,colon,normal,,,16873,6808,40.35
+tissue x disease,small intestine,Crohn's disease,,,229434,81529,35.53
+tissue x disease,small intestine,normal,,,55108,26140,47.43
+tissue x disease x donor,ascending colon,Crohn's disease,178961,biopsy,7410,4077,55.02
+tissue x disease x donor,colon,Crohn's disease,102713,biopsy,4827,1473,30.52
+tissue x disease x donor,colon,Crohn's disease,105446,biopsy,341,115,33.72
+tissue x disease x donor,colon,Crohn's disease,110645,resection,19337,5851,30.26
+tissue x disease x donor,colon,Crohn's disease,117351,biopsy,6755,3272,48.44
+tissue x disease x donor,colon,Crohn's disease,161862,biopsy,4449,516,11.6
+tissue x disease x donor,colon,Crohn's disease,181961,resection,2483,575,23.16
+tissue x disease x donor,colon,normal,110763,resection,7040,3116,44.26
+tissue x disease x donor,colon,normal,113916,resection,9833,3692,37.55
+tissue x disease x donor,small intestine,Crohn's disease,100397,resection,10309,4402,42.7
+tissue x disease x donor,small intestine,Crohn's disease,100629,resection,8396,2531,30.15
+tissue x disease x donor,small intestine,Crohn's disease,103292,biopsy,2089,471,22.55
+tissue x disease x donor,small intestine,Crohn's disease,105387,resection,13602,6082,44.71
+tissue x disease x donor,small intestine,Crohn's disease,105446,biopsy,1097,101,9.21
+tissue x disease x donor,small intestine,Crohn's disease,105569,resection,10279,2258,21.97
+tissue x disease x donor,small intestine,Crohn's disease,110201,resection,12056,10392,86.2
+tissue x disease x donor,small intestine,Crohn's disease,110748,resection,33550,7691,22.92
+tissue x disease x donor,small intestine,Crohn's disease,112584,resection,21236,6819,32.11
+tissue x disease x donor,small intestine,Crohn's disease,115284,resection,7213,3274,45.39
+tissue x disease x donor,small intestine,Crohn's disease,117351,resection,25675,9183,35.77
+tissue x disease x donor,small intestine,Crohn's disease,127643,biopsy,9309,2736,29.39
+tissue x disease x donor,small intestine,Crohn's disease,143371,resection,10505,4816,45.84
+tissue x disease x donor,small intestine,Crohn's disease,144119,resection,23055,9999,43.37
+tissue x disease x donor,small intestine,Crohn's disease,161862,biopsy,3744,1380,36.86
+tissue x disease x donor,small intestine,Crohn's disease,178961,biopsy,7035,2853,40.55
+tissue x disease x donor,small intestine,Crohn's disease,182097,biopsy,8298,710,8.56
+tissue x disease x donor,small intestine,Crohn's disease,197414,biopsy,14126,2535,17.95
+tissue x disease x donor,small intestine,Crohn's disease,197414,resection,7860,3296,41.93
+tissue x disease x donor,small intestine,normal,110763,resection,6186,2589,41.85
+tissue x disease x donor,small intestine,normal,111891,resection,4948,1811,36.6
+tissue x disease x donor,small intestine,normal,123696,resection,10251,4119,40.18
+tissue x disease x donor,small intestine,normal,1107081,biopsy,2345,959,40.9
+tissue x disease x donor,small intestine,normal,1108107,biopsy,3583,1091,30.45
+tissue x disease x donor,small intestine,normal,1108108,biopsy,8432,7120,84.44
+tissue x disease x donor,small intestine,normal,1108121,biopsy,4798,859,17.9
+tissue x disease x donor,small intestine,normal,1108152,biopsy,742,406,54.72
+tissue x disease x donor,small intestine,normal,1108156,biopsy,13823,7186,51.99

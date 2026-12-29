@@ -1,0 +1,421 @@
+donor_id,disease,procedure,cell_type,pathway,score,es,n_normal_used,n_normal_biopsy_used,n_normal_resection_used,residual_df,design_used,fallback_reason,procedure_flag,n_cells,library_size,rank,direction
+143371,CD,resection,B cells,Hallmark_Apical Junction,7.40034961316221,1284.2813195228136,5,3,2,17,~ disease + procedure,,,160,374018.0,1,up
+105446,CD,biopsy,B cells,Reactome_RAF Activation R-HSA-5673000,6.55545379004249,1933.573996215293,5,3,2,17,~ disease + procedure,,,18,96556.0,1,up
+105446,CD,biopsy,B cells,Reactome_Signaling By RAF1 Mutants R-HSA-9656223,5.2530255920804825,2426.9065506840516,5,3,2,17,~ disease + procedure,,,18,96556.0,2,up
+143371,CD,resection,B cells,Reactome_Transport Of Small Molecules R-HSA-382551,5.15703354395187,1083.6810657378046,5,3,2,17,~ disease + procedure,,,160,374018.0,2,up
+143371,CD,resection,B cells,Reactome_Semaphorin Interactions R-HSA-373755,5.140011203016875,1775.8391478394797,5,3,2,17,~ disease + procedure,,,160,374018.0,3,up
+143371,CD,resection,B cells,KEGG_Starch and sucrose metabolism,5.133639083602801,-448.1637972968356,5,3,2,17,~ disease + procedure,,,160,374018.0,4,up
+1108107,normal,biopsy,B cells,Reactome_Anchoring Of Basal Body To Plasma Membrane R-HSA-5620912,5.0418654042322055,1345.383816186859,4,2,2,17,~ disease + procedure,,,26,114213.0,1,up
+143371,CD,resection,B cells,Reactome_Clathrin-mediated Endocytosis R-HSA-8856828,4.905606570821832,1946.4851221211893,5,3,2,17,~ disease + procedure,,,160,374018.0,5,up
+1108107,normal,biopsy,B cells,KEGG_Focal adhesion,4.855467435901177,1723.7523218367032,4,2,2,17,~ disease + procedure,,,26,114213.0,2,up
+105446,CD,biopsy,B cells,Reactome_Nuclear Pore Complex (NPC) Disassembly R-HSA-3301854,4.81899708304282,860.2105081759728,5,3,2,17,~ disease + procedure,,,18,96556.0,3,up
+143371,CD,resection,B cells,Reactome_VEGFR2 Mediated Vascular Permeability R-HSA-5218920,4.671598132807227,1738.584970013556,5,3,2,17,~ disease + procedure,,,160,374018.0,6,up
+100397,CD,resection,B cells,KEGG_Propanoate metabolism,4.669271088682283,634.2619854096338,5,3,2,17,~ disease + procedure,,,225,452581.0,1,up
+161862,CD,biopsy,B cells,Reactome_Interleukin Receptor SHC Signaling R-HSA-912526,4.584295441699788,1763.729455572564,5,3,2,17,~ disease + procedure,,,130,157638.0,1,up
+105446,CD,biopsy,B cells,Reactome_Ion Transport By P-type ATPases R-HSA-936837,4.53483038775122,1047.7466867913345,5,3,2,17,~ disease + procedure,,,18,96556.0,4,up
+143371,CD,resection,B cells,Reactome_Cargo Recognition For Clathrin-Mediated Endocytosis R-HSA-8856825,4.532001953436618,1787.008284131426,5,3,2,17,~ disease + procedure,,,160,374018.0,7,up
+105446,CD,biopsy,B cells,Reactome_SUMOylation Of DNA Replication Proteins R-HSA-4615885,4.5260778640950425,1318.245026671265,5,3,2,17,~ disease + procedure,,,18,96556.0,5,up
+123696,normal,resection,B cells,KEGG_Salivary secretion,4.490954804778576,1729.2232094302653,4,3,1,17,~ disease + procedure,,,1955,3551239.0,1,up
+115284,CD,resection,B cells,Reactome_Processive Synthesis On C-strand Of Telomere R-HSA-174414,4.467177725153265,730.3286663374529,5,3,2,17,~ disease + procedure,,,341,1325894.0,1,up
+100629,CD,resection,B cells,Reactome_Transcriptional Activity Of SMAD2/SMAD3:SMAD4 Heterotrimer R-HSA-2173793,4.455321742301355,2262.66008509888,5,3,2,17,~ disease + procedure,,,233,791929.0,1,up
+197414,CD,biopsy,B cells,Reactome_Signaling By ALK R-HSA-201556,4.45064424023737,2247.511243045242,5,3,2,17,~ disease + procedure,,,177,284790.0,1,up
+143371,CD,resection,B cells,KEGG_Apoptosis,4.439133794219786,1738.925129309152,5,3,2,17,~ disease + procedure,,,160,374018.0,8,up
+143371,CD,resection,B cells,KEGG_Rap1 signaling pathway,4.436130797452848,1344.9445898427502,5,3,2,17,~ disease + procedure,,,160,374018.0,9,up
+100629,CD,resection,B cells,KEGG_PI3K-Akt signaling pathway,4.392867206990423,1313.9738954581426,5,3,2,17,~ disease + procedure,,,233,791929.0,2,up
+1108107,normal,biopsy,B cells,Reactome_Loss Of Nlp From Mitotic Centrosomes R-HSA-380259,4.391183984176292,1583.4906000388073,4,2,2,17,~ disease + procedure,,,26,114213.0,3,up
+1108107,normal,biopsy,B cells,Reactome_AURKA Activation By TPX2 R-HSA-8854518,4.391183984176292,1583.4906000388073,4,2,2,17,~ disease + procedure,,,26,114213.0,4,up
+105446,CD,biopsy,B cells,Reactome_Opioid Signaling R-HSA-111885,4.38198490050238,1558.244051346329,5,3,2,17,~ disease + procedure,,,18,96556.0,6,up
+143371,CD,resection,B cells,KEGG_Cytokine-cytokine receptor interaction,4.372562618009038,705.1397370544255,5,3,2,17,~ disease + procedure,,,160,374018.0,10,up
+143371,CD,resection,B cells,Reactome_Ion Channel Transport R-HSA-983712,4.35968315597673,1331.863620851308,5,3,2,17,~ disease + procedure,,,160,374018.0,11,up
+105446,CD,biopsy,B cells,Reactome_Effects Of PIP2 Hydrolysis R-HSA-114508,4.3596714850161495,655.2049421892589,5,3,2,17,~ disease + procedure,,,18,96556.0,7,up
+182097,CD,biopsy,B cells,Reactome_Regulation Of Insulin Secretion R-HSA-422356,4.269689727382366,2218.137417929269,5,3,2,17,~ disease + procedure,,,191,407681.0,1,up
+1108107,normal,biopsy,B cells,Reactome_TAK1-dependent IKK And NF-kappa-B Activation R-HSA-445989,4.242545953857517,1921.0626824250348,4,2,2,17,~ disease + procedure,,,26,114213.0,5,up
+105446,CD,biopsy,B cells,Reactome_Synthesis Of PIPs At Early Endosome Membrane R-HSA-1660516,4.237822939547413,294.8486909768926,5,3,2,17,~ disease + procedure,,,18,96556.0,8,up
+1108121,normal,biopsy,B cells,Reactome_Interferon Signaling R-HSA-913531,4.225659395064326,2344.2658009270035,4,2,2,17,~ disease + procedure,,,787,3280753.0,1,up
+1108107,normal,biopsy,B cells,Reactome_Reproduction R-HSA-1474165,4.2156185342455235,1449.518784920494,4,2,2,17,~ disease + procedure,,,26,114213.0,6,up
+1108107,normal,biopsy,B cells,Reactome_HDACs Deacetylate Histones R-HSA-3214815,4.1961000292197115,2053.95390322582,4,2,2,17,~ disease + procedure,,,26,114213.0,7,up
+110763,normal,resection,B cells,Reactome_Signaling By NOTCH1 R-HSA-1980143,4.188964291914636,1847.595148378914,4,3,1,17,~ disease + procedure,,,689,1197789.0,1,up
+105446,CD,biopsy,B cells,Reactome_Paradoxical Activation Of RAF Signaling By Kinase Inactive BRAF R-HSA-6802955,4.18473822535751,2357.8086148624798,5,3,2,17,~ disease + procedure,,,18,96556.0,9,up
+110763,normal,resection,B cells,Reactome_Miscellaneous Transport And Binding Events R-HSA-5223345,4.173725613807351,-283.35701582050933,4,3,1,17,~ disease + procedure,,,689,1197789.0,2,up
+100629,CD,resection,B cells,Reactome_RAC1 GTPase Cycle R-HSA-9013149,4.169635497076811,1987.9548975281796,5,3,2,17,~ disease + procedure,,,233,791929.0,3,up
+103292,CD,biopsy,B cells,Reactome_Regulated Necrosis R-HSA-5218859,4.147965814149106,2570.145771111959,5,3,2,17,~ disease + procedure,,,176,927378.0,1,up
+105446,CD,biopsy,B cells,Reactome_SLC Transporter Disorders R-HSA-5619102,4.147182465330665,168.35503812770548,5,3,2,17,~ disease + procedure,,,18,96556.0,10,up
+143371,CD,resection,B cells,Reactome_TBC/RABGAPs R-HSA-8854214,4.127511842042928,1627.8342817298362,5,3,2,17,~ disease + procedure,,,160,374018.0,12,up
+105446,CD,biopsy,B cells,Reactome_Regulation Of TP53 Activity Thru Methylation R-HSA-6804760,4.114827527454054,2411.5877175046808,5,3,2,17,~ disease + procedure,,,18,96556.0,11,up
+100629,CD,resection,B cells,Reactome_NRAGE Signals Death Thru JNK R-HSA-193648,4.096549314839128,1407.7333539262745,5,3,2,17,~ disease + procedure,,,233,791929.0,4,up
+143371,CD,resection,B cells,Reactome_TNFR1-induced NFkappaB Signaling Pathway R-HSA-5357956,4.079581216800505,1695.36221246706,5,3,2,17,~ disease + procedure,,,160,374018.0,13,up
+1108121,normal,biopsy,B cells,Reactome_Interferon Gamma Signaling R-HSA-877300,4.07531005976585,3086.384478046927,4,2,2,17,~ disease + procedure,,,787,3280753.0,2,up
+161862,CD,biopsy,B cells,KEGG_Other types of O-glycan biosynthesis,4.0513731486662765,9.719609432685502,5,3,2,17,~ disease + procedure,,,130,157638.0,2,up
+103292,CD,biopsy,B cells,KEGG_NF-kappa B signaling pathway,4.013920780577613,1965.626549031147,5,3,2,17,~ disease + procedure,,,176,927378.0,2,up
+143371,CD,resection,B cells,KEGG_Galactose metabolism,4.008053201901156,-44.492425686923525,5,3,2,17,~ disease + procedure,,,160,374018.0,14,up
+1108121,normal,biopsy,B cells,KEGG_Tuberculosis,4.007979179679866,2173.879818127386,4,2,2,17,~ disease + procedure,,,787,3280753.0,3,up
+123696,normal,resection,B cells,KEGG_Terpenoid backbone biosynthesis,3.9717301137373475,1049.1157865119021,4,3,1,17,~ disease + procedure,,,1955,3551239.0,2,up
+1108107,normal,biopsy,B cells,Reactome_Regulation Of PLK1 Activity At G2/M Transition R-HSA-2565942,3.9703098179390883,1778.8645937921056,4,2,2,17,~ disease + procedure,,,26,114213.0,8,up
+1108107,normal,biopsy,B cells,Reactome_Impaired BRCA2 Binding To PALB2 R-HSA-9709603,3.9576477590742303,487.49703273947125,4,2,2,17,~ disease + procedure,,,26,114213.0,9,up
+1108107,normal,biopsy,B cells,Reactome_Defective HDR Thru Homologous Recombination (HRR) Due To BRCA1 Loss-Of-Function R-HSA-9701192,3.954947826740834,667.4264822766108,4,2,2,17,~ disease + procedure,,,26,114213.0,10,up
+105446,CD,biopsy,B cells,KEGG_Insulin secretion,3.9453588592737154,1464.949385527475,5,3,2,17,~ disease + procedure,,,18,96556.0,12,up
+110763,normal,resection,B cells,Reactome_Nonhomologous End-Joining (NHEJ) R-HSA-5693571,3.898465151209477,1122.3075399716217,4,3,1,17,~ disease + procedure,,,689,1197789.0,3,up
+1108107,normal,biopsy,B cells,Reactome_Resolution Of D-loop Structures Thru Synthesis-Dependent Strand Annealing (SDSA) R-HSA-5693554,3.8857334863993933,511.84692143192206,4,2,2,17,~ disease + procedure,,,26,114213.0,11,up
+1108107,normal,biopsy,B cells,Reactome_Factors Involved In Megakaryocyte Development And Platelet Production R-HSA-983231,3.8764258776426757,836.4353247175022,4,2,2,17,~ disease + procedure,,,26,114213.0,12,up
+103292,CD,biopsy,B cells,KEGG_Human cytomegalovirus infection,3.8686267715223543,1787.1049972138971,5,3,2,17,~ disease + procedure,,,176,927378.0,3,up
+143371,CD,resection,B cells,Reactome_Phospholipid Metabolism R-HSA-1483257,3.8673383336417975,491.23743840465977,5,3,2,17,~ disease + procedure,,,160,374018.0,15,up
+143371,CD,resection,B cells,Reactome_Uptake And Actions Of Bacterial Toxins R-HSA-5339562,3.8628991757029567,2067.621453971985,5,3,2,17,~ disease + procedure,,,160,374018.0,16,up
+161862,CD,biopsy,B cells,KEGG_Vibrio cholerae infection,3.8628470544176583,2253.9832459499385,5,3,2,17,~ disease + procedure,,,130,157638.0,3,up
+143371,CD,resection,B cells,KEGG_Insulin signaling pathway,3.8601524306683634,996.303295284526,5,3,2,17,~ disease + procedure,,,160,374018.0,17,up
+100397,CD,resection,B cells,KEGG_Other glycan degradation,3.8563861914219606,448.1984317780016,5,3,2,17,~ disease + procedure,,,225,452581.0,2,up
+103292,CD,biopsy,B cells,KEGG_Pertussis,3.8507893518282375,1839.6799710763225,5,3,2,17,~ disease + procedure,,,176,927378.0,4,up
+103292,CD,biopsy,B cells,KEGG_IL-17 signaling pathway,3.843516201543167,1628.9173939162556,5,3,2,17,~ disease + procedure,,,176,927378.0,5,up
+1108107,normal,biopsy,B cells,KEGG_Propanoate metabolism,3.8409707888060147,527.8558471100432,4,2,2,17,~ disease + procedure,,,26,114213.0,13,up
+143371,CD,resection,B cells,KEGG_Fc gamma R-mediated phagocytosis,3.8389841301270526,1939.7667219055593,5,3,2,17,~ disease + procedure,,,160,374018.0,18,up
+143371,CD,resection,B cells,KEGG_Bacterial invasion of epithelial cells,3.8357438765945253,2767.3518264604863,5,3,2,17,~ disease + procedure,,,160,374018.0,19,up
+105569,CD,resection,B cells,KEGG_Pertussis,3.825339296656471,1702.5338949097295,5,3,2,17,~ disease + procedure,,,315,1328704.0,1,up
+161862,CD,biopsy,B cells,Reactome_Insulin Processing R-HSA-264876,3.79822008558335,1476.974701356493,5,3,2,17,~ disease + procedure,,,130,157638.0,4,up
+143371,CD,resection,B cells,KEGG_Hypertrophic cardiomyopathy,3.7975693940575925,2058.444076755488,5,3,2,17,~ disease + procedure,,,160,374018.0,20,up
+105446,CD,biopsy,B cells,Reactome_Signaling By BRAF And RAF1 Fusions R-HSA-6802952,3.795563576661018,2097.023109472274,5,3,2,17,~ disease + procedure,,,18,96556.0,13,up
+127643,CD,biopsy,B cells,Reactome_Glycogen Metabolism R-HSA-8982491,3.770336064815242,1600.5906173044223,5,3,2,17,~ disease + procedure,,,150,485584.0,1,up
+105446,CD,biopsy,B cells,KEGG_Adherens junction,3.7553977036313855,2327.861978096621,5,3,2,17,~ disease + procedure,,,18,96556.0,14,up
+182097,CD,biopsy,B cells,Reactome_Integration Of Energy Metabolism R-HSA-163685,3.7521940507454117,1610.168332971064,5,3,2,17,~ disease + procedure,,,191,407681.0,2,up
+100629,CD,resection,B cells,Reactome_G Alpha (12/13) Signaling Events R-HSA-416482,3.742637684787319,1736.1909696814619,5,3,2,17,~ disease + procedure,,,233,791929.0,5,up
+1108107,normal,biopsy,B cells,KEGG_Phospholipase D signaling pathway,3.73999994575655,601.71910382641,4,2,2,17,~ disease + procedure,,,26,114213.0,14,up
+1108107,normal,biopsy,B cells,Reactome_Centrosome Maturation R-HSA-380287,3.7274369542335344,1484.434699965641,4,2,2,17,~ disease + procedure,,,26,114213.0,15,up
+1108107,normal,biopsy,B cells,Reactome_Negative Regulation Of MET Activity R-HSA-6807004,3.7198801752677815,2959.817432443143,4,2,2,17,~ disease + procedure,,,26,114213.0,16,up
+1108107,normal,biopsy,B cells,KEGG_Proteoglycans in cancer,3.7160036131093905,1662.8563310322616,4,2,2,17,~ disease + procedure,,,26,114213.0,17,up
+161862,CD,biopsy,B cells,KEGG_Rap1 signaling pathway,3.6884676862128423,1273.024697579198,5,3,2,17,~ disease + procedure,,,130,157638.0,5,up
+110763,normal,resection,B cells,KEGG_Cortisol synthesis and secretion,3.6813767297111233,1304.0578753185246,4,3,1,17,~ disease + procedure,,,689,1197789.0,4,up
+182097,CD,biopsy,B cells,Reactome_G Alpha (S) Signaling Events R-HSA-418555,3.6611278201767306,1267.0399357233518,5,3,2,17,~ disease + procedure,,,191,407681.0,3,up
+161862,CD,biopsy,B cells,Reactome_Synthesis Of PC R-HSA-1483191,3.657416002941701,1506.9853027759227,5,3,2,17,~ disease + procedure,,,130,157638.0,6,up
+100397,CD,resection,B cells,Reactome_RHO GTPases Activate PAKs R-HSA-5627123,3.638778338487896,2732.063084181814,5,3,2,17,~ disease + procedure,,,225,452581.0,3,up
+110763,normal,resection,B cells,Reactome_NOD1/2 Signaling Pathway R-HSA-168638,3.634915981577733,1188.1577320958759,4,3,1,17,~ disease + procedure,,,689,1197789.0,5,up
+100397,CD,resection,B cells,Reactome_Nicotinate Metabolism R-HSA-196807,3.6337788553315384,657.7246253713556,5,3,2,17,~ disease + procedure,,,225,452581.0,4,up
+123696,normal,resection,B cells,Reactome_Phase I - Functionalization Of Compounds R-HSA-211945,3.633533369722428,766.9758652134415,4,3,1,17,~ disease + procedure,,,1955,3551239.0,3,up
+100629,CD,resection,B cells,Reactome_Toll Like Receptor 9 (TLR9) Cascade R-HSA-168138,3.631832586525848,1274.5347215796692,5,3,2,17,~ disease + procedure,,,233,791929.0,6,up
+161862,CD,biopsy,B cells,Reactome_RAC3 GTPase Cycle R-HSA-9013423,3.6181542623194156,2112.189305940391,5,3,2,17,~ disease + procedure,,,130,157638.0,7,up
+1108107,normal,biopsy,B cells,Reactome_Recruitment Of NuMA To Mitotic Centrosomes R-HSA-380320,3.6147007388419836,1463.3711572454476,4,2,2,17,~ disease + procedure,,,26,114213.0,18,up
+123696,normal,resection,B cells,KEGG_Ether lipid metabolism,3.6100964608200687,297.29811060393695,4,3,1,17,~ disease + procedure,,,1955,3551239.0,4,up
+1108107,normal,biopsy,B cells,KEGG_Prostate cancer,3.6031007937074113,1577.8567578029006,4,2,2,17,~ disease + procedure,,,26,114213.0,19,up
+1108107,normal,biopsy,B cells,Reactome_Resolution Of D-Loop Structures R-HSA-5693537,3.5965884909541397,323.2235273021588,4,2,2,17,~ disease + procedure,,,26,114213.0,20,up
+103292,CD,biopsy,B cells,KEGG_Necroptosis,3.562120581050376,1996.8491529967541,5,3,2,17,~ disease + procedure,,,176,927378.0,6,up
+103292,CD,biopsy,B cells,KEGG_Kaposi sarcoma-associated herpesvirus infection,3.540015400361873,1933.0386894335243,5,3,2,17,~ disease + procedure,,,176,927378.0,7,up
+105569,CD,resection,B cells,KEGG_IL-17 signaling pathway,3.5383774751129384,1620.225761108859,5,3,2,17,~ disease + procedure,,,315,1328704.0,2,up
+1108121,normal,biopsy,B cells,Hallmark_IL-6/JAK/STAT3 Signaling,3.536372603149142,1769.1606947590453,4,2,2,17,~ disease + procedure,,,787,3280753.0,4,up
+1108121,normal,biopsy,B cells,KEGG_Influenza A,3.50917755555753,1989.016179886089,4,2,2,17,~ disease + procedure,,,787,3280753.0,5,up
+100629,CD,resection,B cells,Reactome_Antiviral Mechanism By IFN-stimulated Genes R-HSA-1169410,3.5013983618201734,1879.5293651431039,5,3,2,17,~ disease + procedure,,,233,791929.0,7,up
+178961,CD,biopsy,B cells,KEGG_HIF-1 signaling pathway,3.5000197443145904,1606.683106808192,5,3,2,17,~ disease + procedure,,,510,1577650.0,1,up
+123696,normal,resection,B cells,KEGG_Ferroptosis,3.4973124594352454,2052.788248800358,4,3,1,17,~ disease + procedure,,,1955,3551239.0,5,up
+1108121,normal,biopsy,B cells,KEGG_Antigen processing and presentation,3.4933511608986247,3728.36279283751,4,2,2,17,~ disease + procedure,,,787,3280753.0,6,up
+115284,CD,resection,B cells,Reactome_Removal Of Flap Intermediate From C-strand R-HSA-174437,3.484022535719489,997.7337320706192,5,3,2,17,~ disease + procedure,,,341,1325894.0,2,up
+100397,CD,resection,B cells,Reactome_Drug ADME R-HSA-9748784,3.4766743677120386,1223.847589335427,5,3,2,17,~ disease + procedure,,,225,452581.0,5,up
+100397,CD,resection,B cells,Reactome_MAP2K And MAPK Activation R-HSA-5674135,3.46847351929003,2330.1224293255655,5,3,2,17,~ disease + procedure,,,225,452581.0,6,up
+100397,CD,resection,B cells,Reactome_Signaling By High-Kinase Activity BRAF Mutants R-HSA-6802948,3.4667865034548413,2502.3553994844724,5,3,2,17,~ disease + procedure,,,225,452581.0,7,up
+1108121,normal,biopsy,B cells,KEGG_Toxoplasmosis,3.463260290163113,2111.992917295457,4,2,2,17,~ disease + procedure,,,787,3280753.0,7,up
+1108121,normal,biopsy,B cells,Reactome_Nicotinate Metabolism R-HSA-196807,3.457898769844404,340.06670354824837,4,2,2,17,~ disease + procedure,,,787,3280753.0,8,up
+178961,CD,biopsy,B cells,KEGG_Rap1 signaling pathway,3.457769921987479,1261.0263740016535,5,3,2,17,~ disease + procedure,,,510,1577650.0,2,up
+110763,normal,resection,B cells,KEGG_Estrogen signaling pathway,3.4524717576259274,1997.4420674789735,4,3,1,17,~ disease + procedure,,,689,1197789.0,6,up
+105446,CD,biopsy,B cells,KEGG_Type II diabetes mellitus,3.450612988508932,953.0109126583375,5,3,2,17,~ disease + procedure,,,18,96556.0,15,up
+103292,CD,biopsy,B cells,KEGG_Bladder cancer,3.44478711171814,1270.6675015344226,5,3,2,17,~ disease + procedure,,,176,927378.0,8,up
+105446,CD,biopsy,B cells,Reactome_Postmitotic Nuclear Pore Complex (NPC) Reformation R-HSA-9615933,3.420330494923129,955.0638849533661,5,3,2,17,~ disease + procedure,,,18,96556.0,16,up
+1108121,normal,biopsy,B cells,KEGG_Sphingolipid signaling pathway,3.4118593855760833,1121.8999245077994,4,2,2,17,~ disease + procedure,,,787,3280753.0,9,up
+100629,CD,resection,B cells,Reactome_RHO GTPase Cycle R-HSA-9012999,3.4103213628794378,1859.5384903128588,5,3,2,17,~ disease + procedure,,,233,791929.0,8,up
+105446,CD,biopsy,B cells,Reactome_Transport Of SLBP Dependant Mature mRNA R-HSA-159230,3.408405020078065,982.9279888508281,5,3,2,17,~ disease + procedure,,,18,96556.0,17,up
+105446,CD,biopsy,B cells,Reactome_Formation Of beta-catenin:TCF Transactivating Complex R-HSA-201722,3.4047246799747852,2126.4420987915046,5,3,2,17,~ disease + procedure,,,18,96556.0,18,up
+110763,normal,resection,B cells,Reactome_Signaling By FGFR4 R-HSA-5654743,3.3991881189954447,1885.6697255149465,4,3,1,17,~ disease + procedure,,,689,1197789.0,7,up
+100629,CD,resection,B cells,"KEGG_Growth hormone synthesis, secretion and action",3.399065982336864,1531.6803575020376,5,3,2,17,~ disease + procedure,,,233,791929.0,9,up
+1108121,normal,biopsy,B cells,Reactome_Immunoregulatory Interactions Between A Lymphoid And A non-Lymphoid Cell R-HSA-198933,3.3960800006709913,1941.7282049837222,4,2,2,17,~ disease + procedure,,,787,3280753.0,10,up
+105446,CD,biopsy,B cells,Reactome_Deactivation Of Beta-Catenin Transactivating Complex R-HSA-3769402,3.3959048807547325,2227.7665801306184,5,3,2,17,~ disease + procedure,,,18,96556.0,19,up
+100629,CD,resection,B cells,Reactome_Signaling By Erythropoietin R-HSA-9006335,3.380765914982075,1121.2490985499035,5,3,2,17,~ disease + procedure,,,233,791929.0,10,up
+105446,CD,biopsy,B cells,Reactome_Transport Of SLBP Independent Mature mRNA R-HSA-159227,3.3664497212726174,887.6147251519978,5,3,2,17,~ disease + procedure,,,18,96556.0,20,up
+100629,CD,resection,B cells,Reactome_MyD88 Cascade Initiated On Plasma Membrane R-HSA-975871,3.3563475744112083,1455.718666103694,5,3,2,17,~ disease + procedure,,,233,791929.0,11,up
+103292,CD,biopsy,B cells,Reactome_Interleukin-12 Signaling R-HSA-9020591,3.3529010834773443,3202.1292922196926,5,3,2,17,~ disease + procedure,,,176,927378.0,9,up
+161862,CD,biopsy,B cells,KEGG_Synaptic vesicle cycle,3.3455151225222477,2223.8409446565784,5,3,2,17,~ disease + procedure,,,130,157638.0,8,up
+197414,CD,biopsy,B cells,KEGG_Starch and sucrose metabolism,3.316764507612992,-573.6771283003645,5,3,2,17,~ disease + procedure,,,177,284790.0,2,up
+182097,CD,biopsy,B cells,KEGG_Morphine addiction,3.3012848085541964,1521.2888249427915,5,3,2,17,~ disease + procedure,,,191,407681.0,4,up
+178961,CD,biopsy,B cells,KEGG_Olfactory transduction,3.2958538119444807,2613.705955351712,5,3,2,17,~ disease + procedure,,,510,1577650.0,3,up
+161862,CD,biopsy,B cells,Reactome_DAP12 Signaling R-HSA-2424491,3.2948884230464834,1148.9888125071184,5,3,2,17,~ disease + procedure,,,130,157638.0,9,up
+100397,CD,resection,B cells,KEGG_Alcoholism,3.285587893547219,1756.384348638292,5,3,2,17,~ disease + procedure,,,225,452581.0,8,up
+182097,CD,biopsy,B cells,Reactome_Neurotransmitter Receptors And Postsynaptic Signal Transmission R-HSA-112314,3.2798138231707155,848.0635609298733,5,3,2,17,~ disease + procedure,,,191,407681.0,5,up
+100629,CD,resection,B cells,"Reactome_Cell Death Signaling Via NRAGE, NRIF And NADE R-HSA-204998",3.2719013226528193,1601.9543429847918,5,3,2,17,~ disease + procedure,,,233,791929.0,12,up
+1108121,normal,biopsy,B cells,Reactome_Cytokine Signaling In Immune System R-HSA-1280215,3.267351302560433,1938.3709942423984,4,2,2,17,~ disease + procedure,,,787,3280753.0,11,up
+161862,CD,biopsy,B cells,Reactome_Pre-NOTCH Expression And Processing R-HSA-1912422,3.2427696651721343,1114.608194594205,5,3,2,17,~ disease + procedure,,,130,157638.0,10,up
+100397,CD,resection,B cells,Reactome_Metabolism Of Water-Soluble Vitamins And Cofactors R-HSA-196849,3.231958518206666,5.1789628109818295,5,3,2,17,~ disease + procedure,,,225,452581.0,9,up
+1108121,normal,biopsy,B cells,Reactome_Interferon Alpha/Beta Signaling R-HSA-909733,3.2288629996828493,2836.963408788075,4,2,2,17,~ disease + procedure,,,787,3280753.0,12,up
+182097,CD,biopsy,B cells,Reactome_Sensory Perception R-HSA-9709957,3.2045143939392204,1317.4916548347019,5,3,2,17,~ disease + procedure,,,191,407681.0,6,up
+161862,CD,biopsy,B cells,Reactome_BBSome-mediated Cargo-Targeting To Cilium R-HSA-5620922,3.201145100168838,1405.9483112271173,5,3,2,17,~ disease + procedure,,,130,157638.0,11,up
+1108121,normal,biopsy,B cells,Hallmark_Allograft Rejection,3.1930202681262942,2374.900999339341,4,2,2,17,~ disease + procedure,,,787,3280753.0,13,up
+144119,CD,resection,B cells,Reactome_RAC2 GTPase Cycle R-HSA-9013404,3.1928753545774256,2169.7861900535536,5,3,2,17,~ disease + procedure,,,1268,2562861.0,1,up
+182097,CD,biopsy,B cells,Reactome_Transcriptional Regulation Of White Adipocyte Differentiation R-HSA-381340,3.182249099365397,1309.7851638591274,5,3,2,17,~ disease + procedure,,,191,407681.0,7,up
+110763,normal,resection,B cells,Reactome_GPVI-mediated Activation Cascade R-HSA-114604,3.1752834455222296,1880.7950679027927,4,3,1,17,~ disease + procedure,,,689,1197789.0,8,up
+178961,CD,biopsy,B cells,KEGG_Calcium signaling pathway,3.17229860073208,1289.8962285764555,5,3,2,17,~ disease + procedure,,,510,1577650.0,4,up
+100629,CD,resection,B cells,Reactome_TRAF6 Mediated Induction Of NFkB And MAP Kinases Upon TLR7/8 Or 9 Activation R-HSA-975138,3.16677241629142,1315.0078522166878,5,3,2,17,~ disease + procedure,,,233,791929.0,13,up
+161862,CD,biopsy,B cells,Reactome_RHOQ GTPase Cycle R-HSA-9013406,3.165881452525034,1195.7047197871761,5,3,2,17,~ disease + procedure,,,130,157638.0,12,up
+1108121,normal,biopsy,B cells,Hallmark_Myc Targets V2,3.165378085516168,1488.0642435202872,4,2,2,17,~ disease + procedure,,,787,3280753.0,14,up
+100397,CD,resection,B cells,KEGG_Glyoxylate and dicarboxylate metabolism,3.1612675871172304,251.3236768907327,5,3,2,17,~ disease + procedure,,,225,452581.0,10,up
+100629,CD,resection,B cells,Reactome_Interleukin-7 Signaling R-HSA-1266695,3.156408004158736,2422.031355433831,5,3,2,17,~ disease + procedure,,,233,791929.0,14,up
+127643,CD,biopsy,B cells,Reactome_G2/M DNA Damage Checkpoint R-HSA-69473,3.1558375520698867,990.2222724227468,5,3,2,17,~ disease + procedure,,,150,485584.0,2,up
+123696,normal,resection,B cells,Reactome_TP53 Regulates Transcription Of Additional Cell Cycle Genes With Uncertain Roles In P53 Pathway R-HSA-6804115,3.1544255085494655,1894.280307673711,4,3,1,17,~ disease + procedure,,,1955,3551239.0,6,up
+110763,normal,resection,B cells,Reactome_E2F Mediated Regulation Of DNA Replication R-HSA-113510,3.153827155566251,-84.8091532304179,4,3,1,17,~ disease + procedure,,,689,1197789.0,9,up
+110763,normal,resection,B cells,Hallmark_UV Response Dn,3.148517381698901,1217.922996760637,4,3,1,17,~ disease + procedure,,,689,1197789.0,10,up
+110763,normal,resection,B cells,KEGG_Inflammatory mediator regulation of TRP channels,3.148191800799411,1103.236801260985,4,3,1,17,~ disease + procedure,,,689,1197789.0,11,up
+161862,CD,biopsy,B cells,Reactome_Notch-HLH Transcription Pathway R-HSA-350054,3.1440129667886554,1493.0685033901946,5,3,2,17,~ disease + procedure,,,130,157638.0,13,up
+103292,CD,biopsy,B cells,KEGG_Tryptophan metabolism,3.1341374576749628,725.3068187984572,5,3,2,17,~ disease + procedure,,,176,927378.0,10,up
+110763,normal,resection,B cells,Reactome_Signaling By FGFR3 R-HSA-5654741,3.1335807436181593,1730.9670430743035,4,3,1,17,~ disease + procedure,,,689,1197789.0,12,up
+100629,CD,resection,B cells,Reactome_Cargo Recognition For Clathrin-Mediated Endocytosis R-HSA-8856825,3.131264459978065,1701.5904607732418,5,3,2,17,~ disease + procedure,,,233,791929.0,15,up
+105569,CD,resection,B cells,KEGG_Toll-like receptor signaling pathway,3.1228253344039136,849.1796696747906,5,3,2,17,~ disease + procedure,,,315,1328704.0,3,up
+100397,CD,resection,B cells,Reactome_Diseases Of Metabolism R-HSA-5668914,3.1172267275966337,-165.56298873747255,5,3,2,17,~ disease + procedure,,,225,452581.0,11,up
+161862,CD,biopsy,B cells,"Reactome_Interleukin-3, Interleukin-5 And GM-CSF Signaling R-HSA-512988",3.1158391674840997,1702.2242614334282,5,3,2,17,~ disease + procedure,,,130,157638.0,14,up
+103292,CD,biopsy,B cells,Reactome_Interleukin-12 Family Signaling R-HSA-447115,3.11411696979957,3041.687036335212,5,3,2,17,~ disease + procedure,,,176,927378.0,11,up
+110763,normal,resection,B cells,Reactome_Signaling By FGFR1 R-HSA-5654736,3.102084866103221,1731.3249003190595,4,3,1,17,~ disease + procedure,,,689,1197789.0,13,up
+110763,normal,resection,B cells,Reactome_RET Signaling R-HSA-8853659,3.087473852571255,372.2951471895376,4,3,1,17,~ disease + procedure,,,689,1197789.0,14,up
+103292,CD,biopsy,B cells,Hallmark_Allograft Rejection,3.0820324465984448,2492.057436106289,5,3,2,17,~ disease + procedure,,,176,927378.0,12,up
+103292,CD,biopsy,B cells,KEGG_NOD-like receptor signaling pathway,3.0750842817462134,1676.31156178514,5,3,2,17,~ disease + procedure,,,176,927378.0,13,up
+100629,CD,resection,B cells,KEGG_TNF signaling pathway,3.069977397615801,1006.5635144129983,5,3,2,17,~ disease + procedure,,,233,791929.0,16,up
+1108121,normal,biopsy,B cells,Reactome_ISG15 Antiviral Mechanism R-HSA-1169408,3.0696324076657047,1828.3764476960278,4,2,2,17,~ disease + procedure,,,787,3280753.0,15,up
+100629,CD,resection,B cells,Reactome_Death Receptor Signaling R-HSA-73887,3.069401304695456,1520.5139889026677,5,3,2,17,~ disease + procedure,,,233,791929.0,17,up
+1108121,normal,biopsy,B cells,Reactome_Growth Hormone Receptor Signaling R-HSA-982772,3.0672842172312857,2422.6081596735967,4,2,2,17,~ disease + procedure,,,787,3280753.0,16,up
+127643,CD,biopsy,B cells,"Reactome_Nucleotide-binding Domain, Leucine Rich Repeat Containing NLR Signaling Pathways R-HSA-168643",3.0433907218839122,1532.1239780796677,5,3,2,17,~ disease + procedure,,,150,485584.0,3,up
+103292,CD,biopsy,B cells,KEGG_Toll-like receptor signaling pathway,3.041079570742896,981.4080361661463,5,3,2,17,~ disease + procedure,,,176,927378.0,14,up
+105569,CD,resection,B cells,KEGG_Yersinia infection,3.040309151672451,1671.3142026308133,5,3,2,17,~ disease + procedure,,,315,1328704.0,4,up
+105569,CD,resection,B cells,Reactome_MyD88:MAL(TIRAP) Cascade Initiated On Plasma Membrane R-HSA-166058,3.038483871988833,1488.8516355473066,5,3,2,17,~ disease + procedure,,,315,1328704.0,5,up
+100397,CD,resection,B cells,KEGG_Morphine addiction,3.0379148613066276,1473.215063089142,5,3,2,17,~ disease + procedure,,,225,452581.0,12,up
+117351,CD,resection,B cells,Reactome_Interleukin-2 Family Signaling R-HSA-451927,3.0329474703878336,1335.7147672113524,5,3,2,17,~ disease + procedure,,,3591,8823244.0,1,up
+110763,normal,resection,B cells,Reactome_Telomere C-strand (Lagging Strand) Synthesis R-HSA-174417,3.032247851145862,-205.1257108326954,4,3,1,17,~ disease + procedure,,,689,1197789.0,15,up
+103292,CD,biopsy,B cells,KEGG_Lipid and atherosclerosis,3.0304783224740497,1579.0534763148808,5,3,2,17,~ disease + procedure,,,176,927378.0,15,up
+161862,CD,biopsy,B cells,Reactome_FCERI Mediated MAPK Activation R-HSA-2871796,3.024904924984104,1657.2475713542444,5,3,2,17,~ disease + procedure,,,130,157638.0,15,up
+105569,CD,resection,B cells,Reactome_Toll Like Receptor 7/8 (TLR7/8) Cascade R-HSA-168181,3.0240732316216192,1314.9017772856205,5,3,2,17,~ disease + procedure,,,315,1328704.0,6,up
+105569,CD,resection,B cells,Reactome_MyD88 Dependent Cascade Initiated On Endosome R-HSA-975155,3.0240732316216192,1314.9017772856205,5,3,2,17,~ disease + procedure,,,315,1328704.0,7,up
+100629,CD,resection,B cells,Reactome_MyD88 Dependent Cascade Initiated On Endosome R-HSA-975155,3.023640898728722,1314.8800426964008,5,3,2,17,~ disease + procedure,,,233,791929.0,18,up
+100629,CD,resection,B cells,Reactome_Toll Like Receptor 7/8 (TLR7/8) Cascade R-HSA-168181,3.023640898728722,1314.8800426964008,5,3,2,17,~ disease + procedure,,,233,791929.0,19,up
+182097,CD,biopsy,B cells,KEGG_GABAergic synapse,3.0230838305065735,1530.5776868575358,5,3,2,17,~ disease + procedure,,,191,407681.0,8,up
+123696,normal,resection,B cells,KEGG_Protein digestion and absorption,3.020487733567994,722.2492117176835,4,3,1,17,~ disease + procedure,,,1955,3551239.0,7,up
+110763,normal,resection,B cells,Reactome_DAP12 Signaling R-HSA-2424491,3.020424836782252,1098.513829079876,4,3,1,17,~ disease + procedure,,,689,1197789.0,16,up
+197414,CD,biopsy,B cells,KEGG_Transcriptional misregulation in cancer,3.020248907507904,1521.9499973400816,5,3,2,17,~ disease + procedure,,,177,284790.0,3,up
+100629,CD,resection,B cells,Reactome_SARS-CoV-2 Activates/Modulates Innate And Adaptive Immune Responses R-HSA-9705671,3.0196857682600053,1439.887963122601,5,3,2,17,~ disease + procedure,,,233,791929.0,20,up
+1108121,normal,biopsy,B cells,Hallmark_Interferon Alpha Response,3.019016822143733,2212.6210853399743,4,2,2,17,~ disease + procedure,,,787,3280753.0,17,up
+1108121,normal,biopsy,B cells,KEGG_Leishmaniasis,3.0171444072026405,2836.3945703013223,4,2,2,17,~ disease + procedure,,,787,3280753.0,18,up
+161862,CD,biopsy,B cells,Reactome_Signaling By Erythropoietin R-HSA-9006335,3.0159554680601826,1020.2879318505038,5,3,2,17,~ disease + procedure,,,130,157638.0,16,up
+103292,CD,biopsy,B cells,KEGG_Pathogenic Escherichia coli infection,3.0140313237103715,1880.4119460422953,5,3,2,17,~ disease + procedure,,,176,927378.0,16,up
+161862,CD,biopsy,B cells,Reactome_Cyclin A/B1/B2 Associated Events During G2/M Transition R-HSA-69273,3.013221659892797,735.9602050666872,5,3,2,17,~ disease + procedure,,,130,157638.0,17,up
+110763,normal,resection,B cells,Reactome_Synthesis Of PIPs At Early Endosome Membrane R-HSA-1660516,3.010784717905372,-35.96716509671023,4,3,1,17,~ disease + procedure,,,689,1197789.0,17,up
+1108121,normal,biopsy,B cells,Reactome_Antiviral Mechanism By IFN-stimulated Genes R-HSA-1169410,3.000903329556112,1745.4215107467444,4,2,2,17,~ disease + procedure,,,787,3280753.0,19,up
+197414,CD,biopsy,B cells,KEGG_Primary immunodeficiency,2.9965825238278536,2590.478799607994,5,3,2,17,~ disease + procedure,,,177,284790.0,4,up
+197414,CD,biopsy,B cells,Reactome_SUMOylation Of Transcription Cofactors R-HSA-3899300,2.982823683326494,2180.1933821577195,5,3,2,17,~ disease + procedure,,,177,284790.0,5,up
+110763,normal,resection,B cells,Reactome_NOTCH1 Intracellular Domain Regulates Transcription R-HSA-2122947,2.968323569378252,2243.5050092152287,4,3,1,17,~ disease + procedure,,,689,1197789.0,18,up
+182097,CD,biopsy,B cells,Reactome_Anti-inflammatory Response Favoring Leishmania Infection R-HSA-9662851,2.9607732577205,1598.2862210762187,5,3,2,17,~ disease + procedure,,,191,407681.0,9,up
+105569,CD,resection,B cells,KEGG_Graft-versus-host disease,2.958037960266761,3875.6224724512895,5,3,2,17,~ disease + procedure,,,315,1328704.0,8,up
+161862,CD,biopsy,B cells,Reactome_RHOF GTPase Cycle R-HSA-9035034,2.9570243551980466,1772.918509166455,5,3,2,17,~ disease + procedure,,,130,157638.0,18,up
+161862,CD,biopsy,B cells,Reactome_Interleukin-2 Family Signaling R-HSA-451927,2.9558630861964224,1297.325030953717,5,3,2,17,~ disease + procedure,,,130,157638.0,19,up
+103292,CD,biopsy,B cells,Reactome_Regulation Of NF-kappa B Signaling R-HSA-9758274,2.9550213918746313,2302.9192547713074,5,3,2,17,~ disease + procedure,,,176,927378.0,17,up
+103292,CD,biopsy,B cells,KEGG_Natural killer cell mediated cytotoxicity,2.953207225150051,1655.8934847661576,5,3,2,17,~ disease + procedure,,,176,927378.0,18,up
+103292,CD,biopsy,B cells,Reactome_Interleukin-10 Signaling R-HSA-6783783,2.9526283004287315,1699.6620958020185,5,3,2,17,~ disease + procedure,,,176,927378.0,19,up
+105569,CD,resection,B cells,KEGG_Rheumatoid arthritis,2.9520475049167163,2492.8858023128478,5,3,2,17,~ disease + procedure,,,315,1328704.0,9,up
+103292,CD,biopsy,B cells,KEGG_AGE-RAGE signaling pathway in diabetic complications,2.9479215903628826,1421.2130939687204,5,3,2,17,~ disease + procedure,,,176,927378.0,20,up
+117351,CD,resection,B cells,KEGG_African trypanosomiasis,2.94139181870606,-151.87736680707349,5,3,2,17,~ disease + procedure,,,3591,8823244.0,2,up
+123696,normal,resection,B cells,Reactome_Cholesterol Biosynthesis R-HSA-191273,2.9363116343599787,1761.4258986230789,4,3,1,17,~ disease + procedure,,,1955,3551239.0,8,up
+110763,normal,resection,B cells,Reactome_DAP12 Interactions R-HSA-2172127,2.934902871410113,1411.9490302224058,4,3,1,17,~ disease + procedure,,,689,1197789.0,19,up
+178961,CD,biopsy,B cells,Reactome_Interleukin-7 Signaling R-HSA-1266695,2.934547704871975,2019.0871232953923,5,3,2,17,~ disease + procedure,,,510,1577650.0,5,up
+123696,normal,resection,B cells,Reactome_Activation Of Gene Expression By SREBF (SREBP) R-HSA-2426168,2.9316124386566074,1171.0662501392362,4,3,1,17,~ disease + procedure,,,1955,3551239.0,9,up
+1108121,normal,biopsy,B cells,Reactome_tRNA Processing In Nucleus R-HSA-6784531,2.928861250850473,574.0504252030123,4,2,2,17,~ disease + procedure,,,787,3280753.0,20,up
+105569,CD,resection,B cells,KEGG_Human cytomegalovirus infection,2.919370424144313,1702.2019150887672,5,3,2,17,~ disease + procedure,,,315,1328704.0,10,up
+197414,CD,biopsy,B cells,Reactome_Cargo Recognition For Clathrin-Mediated Endocytosis R-HSA-8856825,2.9138130691807125,1646.080333260884,5,3,2,17,~ disease + procedure,,,177,284790.0,6,up
+182097,CD,biopsy,B cells,Reactome_Class A/1 (Rhodopsin-like Receptors) R-HSA-373076,2.910632536521944,443.9534301118383,5,3,2,17,~ disease + procedure,,,191,407681.0,10,up
+105569,CD,resection,B cells,KEGG_Hypertrophic cardiomyopathy,2.910609273345657,1921.990197002784,5,3,2,17,~ disease + procedure,,,315,1328704.0,11,up
+105569,CD,resection,B cells,Reactome_Toll Like Receptor 4 (TLR4) Cascade R-HSA-166016,2.904891949670306,1532.9935376445055,5,3,2,17,~ disease + procedure,,,315,1328704.0,12,up
+182097,CD,biopsy,B cells,Reactome_L1CAM Interactions R-HSA-373760,2.900039941737461,2074.5716401175005,5,3,2,17,~ disease + procedure,,,191,407681.0,11,up
+182097,CD,biopsy,B cells,Reactome_GPCR Ligand Binding R-HSA-500792,2.893294386714348,924.3041942953132,5,3,2,17,~ disease + procedure,,,191,407681.0,12,up
+161862,CD,biopsy,B cells,KEGG_Lysine degradation,2.878972358237226,865.9908195568969,5,3,2,17,~ disease + procedure,,,130,157638.0,20,up
+182097,CD,biopsy,B cells,KEGG_Vascular smooth muscle contraction,2.861438839905437,1643.8104174606106,5,3,2,17,~ disease + procedure,,,191,407681.0,13,up
+127643,CD,biopsy,B cells,Reactome_Regulation Of TNFR1 Signaling R-HSA-5357905,2.855560209400368,2528.903026205683,5,3,2,17,~ disease + procedure,,,150,485584.0,4,up
+110763,normal,resection,B cells,"KEGG_Growth hormone synthesis, secretion and action",2.8550764894372103,1399.1996565002246,4,3,1,17,~ disease + procedure,,,689,1197789.0,20,up
+197414,CD,biopsy,B cells,"Reactome_TICAM1, RIP1-mediated IKK Complex Recruitment R-HSA-168927",2.8529315468024152,2615.102300435986,5,3,2,17,~ disease + procedure,,,177,284790.0,7,up
+100397,CD,resection,B cells,Reactome_Diseases Of Carbohydrate Metabolism R-HSA-5663084,2.852418552691563,1267.552884677346,5,3,2,17,~ disease + procedure,,,225,452581.0,13,up
+127643,CD,biopsy,B cells,Reactome_Fcgamma Receptor (FCGR) Dependent Phagocytosis R-HSA-2029480,2.8507490523831387,2112.655350322794,5,3,2,17,~ disease + procedure,,,150,485584.0,5,up
+123696,normal,resection,B cells,KEGG_Porphyrin and chlorophyll metabolism,2.8444937262908487,-481.76173796173407,4,3,1,17,~ disease + procedure,,,1955,3551239.0,10,up
+100397,CD,resection,B cells,Reactome_Amyloid Fiber Formation R-HSA-977225,2.841846487742469,2223.218390372116,5,3,2,17,~ disease + procedure,,,225,452581.0,14,up
+123696,normal,resection,B cells,Hallmark_Cholesterol Homeostasis,2.8410096295016003,1266.9236474490117,4,3,1,17,~ disease + procedure,,,1955,3551239.0,11,up
+100397,CD,resection,B cells,Reactome_Degradation Of Extracellular Matrix R-HSA-1474228,2.8397488391314583,1064.713363359887,5,3,2,17,~ disease + procedure,,,225,452581.0,15,up
+123696,normal,resection,B cells,Reactome_Regulation Of Cholesterol Biosynthesis By SREBP (SREBF) R-HSA-1655829,2.825368552968414,1048.803032440338,4,3,1,17,~ disease + procedure,,,1955,3551239.0,12,up
+197414,CD,biopsy,B cells,KEGG_Toll-like receptor signaling pathway,2.8241280274359193,953.520727730117,5,3,2,17,~ disease + procedure,,,177,284790.0,8,up
+105569,CD,resection,B cells,KEGG_NOD-like receptor signaling pathway,2.817229739999918,1628.797246439497,5,3,2,17,~ disease + procedure,,,315,1328704.0,13,up
+105569,CD,resection,B cells,Reactome_Toll Like Receptor 9 (TLR9) Cascade R-HSA-168138,2.8019016821740177,1235.0070645358755,5,3,2,17,~ disease + procedure,,,315,1328704.0,14,up
+182097,CD,biopsy,B cells,Reactome_RHO GTPases Activate PAKs R-HSA-5627123,2.799635825998762,2645.5751071356544,5,3,2,17,~ disease + procedure,,,191,407681.0,14,up
+127643,CD,biopsy,B cells,KEGG_Starch and sucrose metabolism,2.797663921174715,-657.5167703881352,5,3,2,17,~ disease + procedure,,,150,485584.0,6,up
+127643,CD,biopsy,B cells,Reactome_DNA Double-Strand Break Repair R-HSA-5693532,2.797349611367129,882.2573124502596,5,3,2,17,~ disease + procedure,,,150,485584.0,7,up
+100397,CD,resection,B cells,Reactome_G Alpha (S) Signaling Events R-HSA-418555,2.7953599719773545,1182.8604597534113,5,3,2,17,~ disease + procedure,,,225,452581.0,16,up
+105569,CD,resection,B cells,KEGG_Rap1 signaling pathway,2.7553470308622043,1257.4264845992639,5,3,2,17,~ disease + procedure,,,315,1328704.0,15,up
+100397,CD,resection,B cells,KEGG_Glycerophospholipid metabolism,2.7308630439034096,61.385695097440475,5,3,2,17,~ disease + procedure,,,225,452581.0,17,up
+197414,CD,biopsy,B cells,Reactome_Miscellaneous Transport And Binding Events R-HSA-5223345,2.7297265279438214,-0.33342849260316143,5,3,2,17,~ disease + procedure,,,177,284790.0,9,up
+123696,normal,resection,B cells,Reactome_Metabolism Of Steroids R-HSA-8957322,2.7139836687579755,724.2106351589046,4,3,1,17,~ disease + procedure,,,1955,3551239.0,13,up
+127643,CD,biopsy,B cells,Reactome_Cell Cycle R-HSA-1640170,2.7133959513390358,1355.0184031415738,5,3,2,17,~ disease + procedure,,,150,485584.0,8,up
+105569,CD,resection,B cells,Reactome_TRAF6 Mediated Induction Of NFkB And MAP Kinases Upon TLR7/8 Or 9 Activation R-HSA-975138,2.7132862561627733,1293.2416620535414,5,3,2,17,~ disease + procedure,,,315,1328704.0,16,up
+127643,CD,biopsy,B cells,Reactome_NOD1/2 Signaling Pathway R-HSA-168638,2.698408804355044,1102.7794744201765,5,3,2,17,~ disease + procedure,,,150,485584.0,9,up
+117351,CD,resection,B cells,Reactome_Role Of Phospholipids In Phagocytosis R-HSA-2029485,2.698342658015542,1407.7788769817853,5,3,2,17,~ disease + procedure,,,3591,8823244.0,3,up
+182097,CD,biopsy,B cells,Reactome_Signaling By GPCR R-HSA-372790,2.6916551222394185,1037.778513662768,5,3,2,17,~ disease + procedure,,,191,407681.0,15,up
+127643,CD,biopsy,B cells,Reactome_Transcriptional Regulation By E2F6 R-HSA-8953750,2.683946092277881,1567.2213663880048,5,3,2,17,~ disease + procedure,,,150,485584.0,10,up
+127643,CD,biopsy,B cells,Reactome_TNF Signaling R-HSA-75893,2.6812837418233206,1838.7248917065026,5,3,2,17,~ disease + procedure,,,150,485584.0,11,up
+105569,CD,resection,B cells,Reactome_Activation Of IRF3/IRF7 Mediated By TBK1/IKK Epsilon R-HSA-936964,2.6734393283117526,2772.4505655103576,5,3,2,17,~ disease + procedure,,,315,1328704.0,17,up
+115284,CD,resection,B cells,KEGG_Galactose metabolism,2.66753971952508,-243.4541050169446,5,3,2,17,~ disease + procedure,,,341,1325894.0,3,up
+197414,CD,biopsy,B cells,Reactome_RHO GTPases Activate PAKs R-HSA-5627123,2.66508003188774,2629.4535113190295,5,3,2,17,~ disease + procedure,,,177,284790.0,10,up
+144119,CD,resection,B cells,Reactome_RHOG GTPase Cycle R-HSA-9013408,2.6573847201124283,1934.0407271093836,5,3,2,17,~ disease + procedure,,,1268,2562861.0,2,up
+197414,CD,biopsy,B cells,KEGG_Systemic lupus erythematosus,2.624243334791766,3540.269664457007,5,3,2,17,~ disease + procedure,,,177,284790.0,11,up
+178961,CD,biopsy,B cells,KEGG_GnRH secretion,2.6238144117852653,978.4675056113219,5,3,2,17,~ disease + procedure,,,510,1577650.0,6,up
+127643,CD,biopsy,B cells,Reactome_RHOV GTPase Cycle R-HSA-9013424,2.6173851234244587,1324.5497216869053,5,3,2,17,~ disease + procedure,,,150,485584.0,12,up
+127643,CD,biopsy,B cells,Reactome_Impaired BRCA2 Binding To RAD51 R-HSA-9709570,2.6113209506464243,398.3910949761939,5,3,2,17,~ disease + procedure,,,150,485584.0,13,up
+112584,CD,resection,B cells,KEGG_Vascular smooth muscle contraction,2.6022465048773813,1616.61199373622,5,3,2,17,~ disease + procedure,,,6738,10328408.0,1,up
+105569,CD,resection,B cells,KEGG_Starch and sucrose metabolism,2.5996510834532813,-779.2083690856771,5,3,2,17,~ disease + procedure,,,315,1328704.0,18,up
+197414,CD,biopsy,B cells,Reactome_RHO GTPases Activate WASPs And WAVEs R-HSA-5663213,2.5980826421851244,3041.604790040862,5,3,2,17,~ disease + procedure,,,177,284790.0,12,up
+182097,CD,biopsy,B cells,Reactome_Peptide Ligand-Binding Receptors R-HSA-375276,2.5932200909785035,472.7553865255468,5,3,2,17,~ disease + procedure,,,191,407681.0,16,up
+105569,CD,resection,B cells,KEGG_Primary immunodeficiency,2.592825497592849,2614.7773896832905,5,3,2,17,~ disease + procedure,,,315,1328704.0,19,up
+182097,CD,biopsy,B cells,Reactome_Fatty acyl-CoA Biosynthesis R-HSA-75105,2.591773666376758,356.8969949810944,5,3,2,17,~ disease + procedure,,,191,407681.0,17,up
+100397,CD,resection,B cells,Reactome_Signaling By RAF1 Mutants R-HSA-9656223,2.5883202693841962,2234.2182300017184,5,3,2,17,~ disease + procedure,,,225,452581.0,18,up
+178961,CD,biopsy,B cells,Reactome_Synthesis Of Substrates In N-glycan Biosythesis R-HSA-446219,2.586635480371332,150.05534207103392,5,3,2,17,~ disease + procedure,,,510,1577650.0,7,up
+100397,CD,resection,B cells,Reactome_Arachidonic Acid Metabolism R-HSA-2142753,2.58547270890461,754.9704036743406,5,3,2,17,~ disease + procedure,,,225,452581.0,19,up
+197414,CD,biopsy,B cells,Reactome_RHOH GTPase Cycle R-HSA-9013407,2.581226112413685,2325.3935708640493,5,3,2,17,~ disease + procedure,,,177,284790.0,13,up
+100397,CD,resection,B cells,Reactome_Paradoxical Activation Of RAF Signaling By Kinase Inactive BRAF R-HSA-6802955,2.5785389289039227,2253.624357102658,5,3,2,17,~ disease + procedure,,,225,452581.0,20,up
+197414,CD,biopsy,B cells,Reactome_HDR Thru Single Strand Annealing (SSA) R-HSA-5685938,2.5778453005814854,231.29064415039193,5,3,2,17,~ disease + procedure,,,177,284790.0,14,up
+127643,CD,biopsy,B cells,Reactome_Autophagy R-HSA-9612973,2.577526944878124,1808.3101626770558,5,3,2,17,~ disease + procedure,,,150,485584.0,14,up
+123696,normal,resection,B cells,Reactome_Intraflagellar Transport R-HSA-5620924,2.574558965631105,-108.29937480313583,4,3,1,17,~ disease + procedure,,,1955,3551239.0,14,up
+105569,CD,resection,B cells,Reactome_Toll-like Receptor Cascades R-HSA-168898,2.5732993493593477,1503.9791140005518,5,3,2,17,~ disease + procedure,,,315,1328704.0,20,up
+127643,CD,biopsy,B cells,"KEGG_Alanine, aspartate and glutamate metabolism",2.565684866100093,-21.44059866668158,5,3,2,17,~ disease + procedure,,,150,485584.0,15,up
+127643,CD,biopsy,B cells,Reactome_Death Receptor Signaling R-HSA-73887,2.564493028133283,1416.474107110208,5,3,2,17,~ disease + procedure,,,150,485584.0,16,up
+197414,CD,biopsy,B cells,Reactome_CD28 Co-Stimulation R-HSA-389356,2.5623195793839826,1450.3221611469562,5,3,2,17,~ disease + procedure,,,177,284790.0,15,up
+144119,CD,resection,B cells,Reactome_Nef-mediated Downmodulation Of Cell Surface Receptors By Recruitment To Clathrin Adapters R-HSA-164938,2.5540305248461395,2704.7712702307726,5,3,2,17,~ disease + procedure,,,1268,2562861.0,3,up
+197414,CD,biopsy,B cells,Hallmark_Allograft Rejection,2.5527150323987677,2433.195705960201,5,3,2,17,~ disease + procedure,,,177,284790.0,16,up
+112584,CD,resection,B cells,KEGG_Inflammatory mediator regulation of TRP channels,2.550043544972769,1175.6059736817824,5,3,2,17,~ disease + procedure,,,6738,10328408.0,2,up
+197414,CD,biopsy,B cells,Reactome_CD28 Dependent PI3K/Akt Signaling R-HSA-389357,2.5405852886719167,1012.6506796401054,5,3,2,17,~ disease + procedure,,,177,284790.0,17,up
+182097,CD,biopsy,B cells,Reactome_GPCR Downstream Signaling R-HSA-388396,2.529961737329757,1052.1308461833123,5,3,2,17,~ disease + procedure,,,191,407681.0,18,up
+123696,normal,resection,B cells,Reactome_Cytoprotection By HMOX1 R-HSA-9707564,2.51387943155426,2316.541348017555,4,3,1,17,~ disease + procedure,,,1955,3551239.0,15,up
+197414,CD,biopsy,B cells,Reactome_ZBP1(DAI) Mediated Induction Of Type I IFNs R-HSA-1606322,2.505823578705957,994.3384926500075,5,3,2,17,~ disease + procedure,,,177,284790.0,18,up
+197414,CD,biopsy,B cells,KEGG_Cell adhesion molecules,2.5031296058826227,2352.725031243149,5,3,2,17,~ disease + procedure,,,177,284790.0,19,up
+182097,CD,biopsy,B cells,KEGG_Cytosolic DNA-sensing pathway,2.4945330836216075,1528.8523919423933,5,3,2,17,~ disease + procedure,,,191,407681.0,19,up
+123696,normal,resection,B cells,Reactome_COPI-mediated Anterograde Transport R-HSA-6807878,2.483938370261617,1473.397847544199,4,3,1,17,~ disease + procedure,,,1955,3551239.0,16,up
+112584,CD,resection,B cells,KEGG_Autophagy,2.4799552098013624,936.4300521835075,5,3,2,17,~ disease + procedure,,,6738,10328408.0,3,up
+127643,CD,biopsy,B cells,Reactome_CaM Pathway R-HSA-111997,2.4798940286428492,1171.7271306289458,5,3,2,17,~ disease + procedure,,,150,485584.0,17,up
+178961,CD,biopsy,B cells,KEGG_Inflammatory mediator regulation of TRP channels,2.47663180904671,974.9250813192502,5,3,2,17,~ disease + procedure,,,510,1577650.0,8,up
+127643,CD,biopsy,B cells,KEGG_Ubiquitin mediated proteolysis,2.459703857427271,1578.3862090190005,5,3,2,17,~ disease + procedure,,,150,485584.0,18,up
+197414,CD,biopsy,B cells,KEGG_Chagas disease,2.4590594021536654,1300.2464061284218,5,3,2,17,~ disease + procedure,,,177,284790.0,20,up
+182097,CD,biopsy,B cells,Reactome_Transmission Across Chemical Synapses R-HSA-112315,2.4574191833130143,862.5562144580372,5,3,2,17,~ disease + procedure,,,191,407681.0,20,up
+144119,CD,resection,B cells,KEGG_Morphine addiction,2.446328278795906,1431.5662044180945,5,3,2,17,~ disease + procedure,,,1268,2562861.0,4,up
+117351,CD,resection,B cells,Reactome_Synthesis Of PA R-HSA-1483166,2.4314814347132585,-815.3962724759585,5,3,2,17,~ disease + procedure,,,3591,8823244.0,4,up
+127643,CD,biopsy,B cells,KEGG_Fluid shear stress and atherosclerosis,2.43016967800103,1832.8354232867814,5,3,2,17,~ disease + procedure,,,150,485584.0,19,up
+127643,CD,biopsy,B cells,Hallmark_G2-M Checkpoint,2.42889091013871,1911.4354344460562,5,3,2,17,~ disease + procedure,,,150,485584.0,20,up
+112584,CD,resection,B cells,KEGG_Fc epsilon RI signaling pathway,2.422295213921047,1139.717393496222,5,3,2,17,~ disease + procedure,,,6738,10328408.0,4,up
+117351,CD,resection,B cells,Reactome_Regulation Of NF-kappa B Signaling R-HSA-9758274,2.402629916729665,2190.93131396473,5,3,2,17,~ disease + procedure,,,3591,8823244.0,5,up
+178961,CD,biopsy,B cells,KEGG_Circadian entrainment,2.394959686495928,2110.227131960871,5,3,2,17,~ disease + procedure,,,510,1577650.0,9,up
+115284,CD,resection,B cells,KEGG_Pentose phosphate pathway,2.3900802541498494,40.127227281692285,5,3,2,17,~ disease + procedure,,,341,1325894.0,4,up
+123696,normal,resection,B cells,KEGG_Basal cell carcinoma,2.381243625930693,694.2796326904763,4,3,1,17,~ disease + procedure,,,1955,3551239.0,17,up
+178961,CD,biopsy,B cells,Reactome_Base Excision Repair R-HSA-73884,2.3749765805747423,989.2376457022583,5,3,2,17,~ disease + procedure,,,510,1577650.0,10,up
+178961,CD,biopsy,B cells,KEGG_Neutrophil extracellular trap formation,2.37283996812676,1787.1563571604365,5,3,2,17,~ disease + procedure,,,510,1577650.0,11,up
+123696,normal,resection,B cells,Hallmark_Estrogen Response Early,2.367666276336899,1029.2546589235208,4,3,1,17,~ disease + procedure,,,1955,3551239.0,18,up
+123696,normal,resection,B cells,Reactome_Insertion Of Tail-Anchored Proteins Into Endoplasmic Reticulum Membrane R-HSA-9609523,2.3370054996051666,2094.488740317229,4,3,1,17,~ disease + procedure,,,1955,3551239.0,19,up
+178961,CD,biopsy,B cells,Reactome_ADORA2B Mediated Anti-Inflammatory Cytokine Production R-HSA-9660821,2.3341009662252326,1537.7584820777383,5,3,2,17,~ disease + procedure,,,510,1577650.0,12,up
+117351,CD,resection,B cells,KEGG_Fc epsilon RI signaling pathway,2.3273436897765927,1132.2684111441995,5,3,2,17,~ disease + procedure,,,3591,8823244.0,6,up
+112584,CD,resection,B cells,KEGG_Rap1 signaling pathway,2.318208334363037,1228.2686207031857,5,3,2,17,~ disease + procedure,,,6738,10328408.0,5,up
+178961,CD,biopsy,B cells,KEGG_Cholinergic synapse,2.313307267454198,1147.8075405413138,5,3,2,17,~ disease + procedure,,,510,1577650.0,13,up
+115284,CD,resection,B cells,Reactome_Mitochondrial Calcium Ion Transport R-HSA-8949215,2.312226121093454,1773.1965944807216,5,3,2,17,~ disease + procedure,,,341,1325894.0,5,up
+178961,CD,biopsy,B cells,Reactome_G-protein Beta:Gamma Signaling R-HSA-397795,2.298270188138566,2074.091774858938,5,3,2,17,~ disease + procedure,,,510,1577650.0,14,up
+123696,normal,resection,B cells,Reactome_Cargo Concentration In ER R-HSA-5694530,2.295376971048947,1536.2666154399485,4,3,1,17,~ disease + procedure,,,1955,3551239.0,20,up
+144119,CD,resection,B cells,Reactome_Role Of Nef In HIV-1 Replication And Disease Pathogenesis R-HSA-164952,2.285115196004109,2529.673234270993,5,3,2,17,~ disease + procedure,,,1268,2562861.0,5,up
+112584,CD,resection,B cells,"KEGG_Growth hormone synthesis, secretion and action",2.2824675734585655,1437.1696957466756,5,3,2,17,~ disease + procedure,,,6738,10328408.0,6,up
+117351,CD,resection,B cells,KEGG_Malaria,2.2737841740703604,1391.5032273400375,5,3,2,17,~ disease + procedure,,,3591,8823244.0,7,up
+178961,CD,biopsy,B cells,Reactome_Citric Acid Cycle (TCA Cycle) R-HSA-71403,2.2728499716793102,1629.3009566928276,5,3,2,17,~ disease + procedure,,,510,1577650.0,15,up
+110748,CD,resection,B cells,Reactome_Interferon Gamma Signaling R-HSA-877300,2.2671589458551256,3046.6318313220454,5,3,2,17,~ disease + procedure,,,5646,18626935.0,1,up
+178961,CD,biopsy,B cells,Reactome_Activated TAK1 Mediates P38 MAPK Activation R-HSA-450302,2.2652817323253873,181.63010447485613,5,3,2,17,~ disease + procedure,,,510,1577650.0,16,up
+1108156,normal,biopsy,B cells,KEGG_Protein export,2.253250197668321,3051.119538280628,4,2,2,17,~ disease + procedure,,,746,2053202.0,1,up
+115284,CD,resection,B cells,Reactome_Initiation Of Nuclear Envelope (NE) Reformation R-HSA-2995383,2.248437759814931,2273.481167443165,5,3,2,17,~ disease + procedure,,,341,1325894.0,6,up
+117351,CD,resection,B cells,Reactome_DAP12 Interactions R-HSA-2172127,2.235431762265287,1432.674441210158,5,3,2,17,~ disease + procedure,,,3591,8823244.0,8,up
+178961,CD,biopsy,B cells,KEGG_Vibrio cholerae infection,2.2225042357500815,2084.158154859574,5,3,2,17,~ disease + procedure,,,510,1577650.0,17,up
+178961,CD,biopsy,B cells,Reactome_Fcgamma Receptor (FCGR) Dependent Phagocytosis R-HSA-2029480,2.1989061864897055,2067.938508849863,5,3,2,17,~ disease + procedure,,,510,1577650.0,18,up
+112584,CD,resection,B cells,KEGG_Type II diabetes mellitus,2.1952077738266738,691.4133355149579,5,3,2,17,~ disease + procedure,,,6738,10328408.0,7,up
+178961,CD,biopsy,B cells,Reactome_Biosynthesis Of N-glycan Precursor (Dolichol LLO) And Transfer To Protein R-HSA-446193,2.191532539885375,-181.58630451313365,5,3,2,17,~ disease + procedure,,,510,1577650.0,19,up
+112584,CD,resection,B cells,KEGG_p53 signaling pathway,2.1827995351744605,1000.9884804803078,5,3,2,17,~ disease + procedure,,,6738,10328408.0,8,up
+178961,CD,biopsy,B cells,KEGG_Fc gamma R-mediated phagocytosis,2.1806741266385217,1835.003084728789,5,3,2,17,~ disease + procedure,,,510,1577650.0,20,up
+1108156,normal,biopsy,B cells,Reactome_CTLA4 Inhibitory Signaling R-HSA-389513,2.172748815489418,1178.0312758867258,4,2,2,17,~ disease + procedure,,,746,2053202.0,2,up
+1108156,normal,biopsy,B cells,Reactome_Glucagon Signaling In Metabolic Regulation R-HSA-163359,2.171989557350902,1997.2701825043823,4,2,2,17,~ disease + procedure,,,746,2053202.0,3,up
+115284,CD,resection,B cells,Reactome_Telomere C-strand (Lagging Strand) Synthesis R-HSA-174417,2.1523508487873326,-198.14194472755844,5,3,2,17,~ disease + procedure,,,341,1325894.0,7,up
+117351,CD,resection,B cells,KEGG_Morphine addiction,2.145605364661413,1408.3813718025876,5,3,2,17,~ disease + procedure,,,3591,8823244.0,9,up
+112584,CD,resection,B cells,KEGG_Pertussis,2.1239482161750587,1474.7156452889867,5,3,2,17,~ disease + procedure,,,6738,10328408.0,9,up
+144119,CD,resection,B cells,Reactome_G Alpha (S) Signaling Events R-HSA-418555,2.113554279880767,1127.0323311610691,5,3,2,17,~ disease + procedure,,,1268,2562861.0,6,up
+112584,CD,resection,B cells,KEGG_Human cytomegalovirus infection,2.1003749859651704,1653.0765100153803,5,3,2,17,~ disease + procedure,,,6738,10328408.0,10,up
+1108156,normal,biopsy,B cells,Reactome_GPER1 Signaling R-HSA-9634597,2.0962611784023357,1968.9700311484767,4,2,2,17,~ disease + procedure,,,746,2053202.0,4,up
+115284,CD,resection,B cells,KEGG_Glyoxylate and dicarboxylate metabolism,2.0790520779355877,36.71571158705774,5,3,2,17,~ disease + procedure,,,341,1325894.0,8,up
+1108156,normal,biopsy,B cells,Hallmark_heme Metabolism,2.0741485797666823,1113.49868867047,4,2,2,17,~ disease + procedure,,,746,2053202.0,5,up
+1108156,normal,biopsy,B cells,KEGG_Purine metabolism,2.070389869845727,384.6592401995713,4,2,2,17,~ disease + procedure,,,746,2053202.0,6,up
+1108156,normal,biopsy,B cells,Reactome_Sulfur Amino Acid Metabolism R-HSA-1614635,2.0553468279819898,743.3232250371739,4,2,2,17,~ disease + procedure,,,746,2053202.0,7,up
+1108156,normal,biopsy,B cells,Reactome_G Alpha (S) Signaling Events R-HSA-418555,2.0532933637126387,1089.947530775874,4,2,2,17,~ disease + procedure,,,746,2053202.0,8,up
+117351,CD,resection,B cells,KEGG_Rap1 signaling pathway,2.0473498194089004,1209.0755923185334,5,3,2,17,~ disease + procedure,,,3591,8823244.0,10,up
+1108156,normal,biopsy,B cells,Reactome_Peroxisomal Lipid Metabolism R-HSA-390918,2.0389514698629236,-1121.95786618715,4,2,2,17,~ disease + procedure,,,746,2053202.0,9,up
+117351,CD,resection,B cells,KEGG_Inflammatory mediator regulation of TRP channels,2.034033545570049,1108.7275771930153,5,3,2,17,~ disease + procedure,,,3591,8823244.0,11,up
+110748,CD,resection,B cells,Hallmark_Interferon Alpha Response,2.033067773728464,2221.3805763743403,5,3,2,17,~ disease + procedure,,,5646,18626935.0,2,up
+117351,CD,resection,B cells,KEGG_Leishmaniasis,2.025250361268649,2888.520123358675,5,3,2,17,~ disease + procedure,,,3591,8823244.0,12,up
+115284,CD,resection,B cells,Reactome_Cytosolic Sensors Of Pathogen-Associated DNA R-HSA-1834949,2.02301786234118,2081.9811812399666,5,3,2,17,~ disease + procedure,,,341,1325894.0,9,up
+1108156,normal,biopsy,B cells,KEGG_Glycerophospholipid metabolism,2.0228054467941465,-201.4323356646637,4,2,2,17,~ disease + procedure,,,746,2053202.0,10,up
+112584,CD,resection,B cells,KEGG_Platelet activation,2.0168385696599374,2015.8970626558375,5,3,2,17,~ disease + procedure,,,6738,10328408.0,11,up
+1108156,normal,biopsy,B cells,Reactome_Transcriptional Regulation Of Granulopoiesis R-HSA-9616222,2.0149299352171743,1848.8311767525975,4,2,2,17,~ disease + procedure,,,746,2053202.0,11,up
+115284,CD,resection,B cells,Reactome_Base Excision Repair R-HSA-73884,2.0125005507439693,910.957173157004,5,3,2,17,~ disease + procedure,,,341,1325894.0,10,up
+115284,CD,resection,B cells,Reactome_ZBP1(DAI) Mediated Induction Of Type I IFNs R-HSA-1606322,2.0091266128989513,644.771606102282,5,3,2,17,~ disease + procedure,,,341,1325894.0,11,up
+115284,CD,resection,B cells,Reactome_Gap-filling DNA Repair Synthesis And Ligation In GG-NER R-HSA-5696397,1.9955146173034015,1466.0705762435118,5,3,2,17,~ disease + procedure,,,341,1325894.0,12,up
+115284,CD,resection,B cells,Reactome_Signaling By CSF3 (G-CSF) R-HSA-9674555,1.9910739584699064,2980.8433981357985,5,3,2,17,~ disease + procedure,,,341,1325894.0,13,up
+112584,CD,resection,B cells,KEGG_Thyroid hormone signaling pathway,1.9857127287236236,1138.3316324159669,5,3,2,17,~ disease + procedure,,,6738,10328408.0,12,up
+144119,CD,resection,B cells,Reactome_RAC3 GTPase Cycle R-HSA-9013423,1.97167672226447,2039.4184143898874,5,3,2,17,~ disease + procedure,,,1268,2562861.0,7,up
+110748,CD,resection,B cells,KEGG_Morphine addiction,1.9528335733581539,1392.9040179940484,5,3,2,17,~ disease + procedure,,,5646,18626935.0,3,up
+117351,CD,resection,B cells,Reactome_DAP12 Signaling R-HSA-2424491,1.9503431024588818,1093.4376749829617,5,3,2,17,~ disease + procedure,,,3591,8823244.0,13,up
+117351,CD,resection,B cells,KEGG_Type I diabetes mellitus,1.9465594402981705,3609.105982319483,5,3,2,17,~ disease + procedure,,,3591,8823244.0,14,up
+112584,CD,resection,B cells,KEGG_Legionellosis,1.9302683604747086,1940.8685152184153,5,3,2,17,~ disease + procedure,,,6738,10328408.0,13,up
+110748,CD,resection,B cells,KEGG_Rap1 signaling pathway,1.9237708414282182,1200.0810818784284,5,3,2,17,~ disease + procedure,,,5646,18626935.0,4,up
+1108156,normal,biopsy,B cells,Reactome_Citric Acid Cycle (TCA Cycle) R-HSA-71403,1.9208377371797778,1332.7836161571813,4,2,2,17,~ disease + procedure,,,746,2053202.0,12,up
+115284,CD,resection,B cells,Reactome_Resolution Of AP Sites Via Multiple-Nucleotide Patch Replacement Pathway R-HSA-110373,1.9183258346017968,545.1477783814462,5,3,2,17,~ disease + procedure,,,341,1325894.0,14,up
+115284,CD,resection,B cells,Reactome_Energy Dependent Regulation Of mTOR By LKB1-AMPK R-HSA-380972,1.9174772395317248,774.2787359918093,5,3,2,17,~ disease + procedure,,,341,1325894.0,15,up
+115284,CD,resection,B cells,Reactome_mTORC1-mediated Signaling R-HSA-166208,1.908569556833604,2000.8463643446175,5,3,2,17,~ disease + procedure,,,341,1325894.0,16,up
+117351,CD,resection,B cells,Reactome_Translation Of Structural Proteins R-HSA-9683701,1.9058444233707352,2379.267354736762,5,3,2,17,~ disease + procedure,,,3591,8823244.0,15,up
+1108156,normal,biopsy,B cells,Reactome_Metabolism Of Nucleotides R-HSA-15869,1.9004839585271247,780.1722132072982,4,2,2,17,~ disease + procedure,,,746,2053202.0,13,up
+117351,CD,resection,B cells,KEGG_Graft-versus-host disease,1.8979487446609924,3677.6972105098257,5,3,2,17,~ disease + procedure,,,3591,8823244.0,16,up
+115284,CD,resection,B cells,Hallmark_IL-6/JAK/STAT3 Signaling,1.89676033178396,1566.8726743770494,5,3,2,17,~ disease + procedure,,,341,1325894.0,17,up
+1108156,normal,biopsy,B cells,Reactome_EPH-Ephrin Signaling R-HSA-2682334,1.8960704545139193,2060.425796171362,4,2,2,17,~ disease + procedure,,,746,2053202.0,14,up
+115284,CD,resection,B cells,Reactome_IKK Complex Recruitment Mediated By RIP1 R-HSA-937041,1.883221720474289,2345.8465478543294,5,3,2,17,~ disease + procedure,,,341,1325894.0,18,up
+117351,CD,resection,B cells,KEGG_ABC transporters,1.8807621799192487,-301.3072794129548,5,3,2,17,~ disease + procedure,,,3591,8823244.0,17,up
+117351,CD,resection,B cells,KEGG_Glycerophospholipid metabolism,1.8763152538744994,-41.57600791300047,5,3,2,17,~ disease + procedure,,,3591,8823244.0,18,up
+1108156,normal,biopsy,B cells,Reactome_Mitochondrial Translation Initiation R-HSA-5368286,1.8733456548785863,2476.2262874807075,4,2,2,17,~ disease + procedure,,,746,2053202.0,15,up
+1108156,normal,biopsy,B cells,KEGG_Dopaminergic synapse,1.8721080049723877,1633.5257946445827,4,2,2,17,~ disease + procedure,,,746,2053202.0,16,up
+117351,CD,resection,B cells,KEGG_Th1 and Th2 cell differentiation,1.8688119387778241,2061.9942809608683,5,3,2,17,~ disease + procedure,,,3591,8823244.0,19,up
+1108156,normal,biopsy,B cells,Reactome_Costimulation By CD28 Family R-HSA-388841,1.8652792471765776,1531.3128684931544,4,2,2,17,~ disease + procedure,,,746,2053202.0,17,up
+1108156,normal,biopsy,B cells,KEGG_Chemical carcinogenesis,1.8643197982853628,1279.365137225962,4,2,2,17,~ disease + procedure,,,746,2053202.0,18,up
+117351,CD,resection,B cells,KEGG_Fluid shear stress and atherosclerosis,1.8594397622263874,1766.7614587262433,5,3,2,17,~ disease + procedure,,,3591,8823244.0,20,up
+112584,CD,resection,B cells,KEGG_Longevity regulating pathway,1.8589108117338198,1163.4862909476387,5,3,2,17,~ disease + procedure,,,6738,10328408.0,14,up
+1108156,normal,biopsy,B cells,Reactome_ERK/MAPK Targets R-HSA-198753,1.851136724938638,1035.0318200199536,4,2,2,17,~ disease + procedure,,,746,2053202.0,19,up
+1108156,normal,biopsy,B cells,Reactome_Mitochondrial Translation Termination R-HSA-5419276,1.8448855278327505,2408.2381487965495,4,2,2,17,~ disease + procedure,,,746,2053202.0,20,up
+112584,CD,resection,B cells,KEGG_Amoebiasis,1.8319254663326032,1315.9204688155796,5,3,2,17,~ disease + procedure,,,6738,10328408.0,15,up
+115284,CD,resection,B cells,Reactome_Class B/2 (Secretin Family Receptors) R-HSA-373080,1.8276128381335965,2309.7732506583634,5,3,2,17,~ disease + procedure,,,341,1325894.0,19,up
+112584,CD,resection,B cells,KEGG_Fc gamma R-mediated phagocytosis,1.8232380168261613,1810.2835088797265,5,3,2,17,~ disease + procedure,,,6738,10328408.0,16,up
+115284,CD,resection,B cells,Reactome_Smooth Muscle Contraction R-HSA-445355,1.8134030129607102,2106.173919861899,5,3,2,17,~ disease + procedure,,,341,1325894.0,20,up
+112584,CD,resection,B cells,KEGG_Choline metabolism in cancer,1.803623308898861,1045.8891640911606,5,3,2,17,~ disease + procedure,,,6738,10328408.0,17,up
+144119,CD,resection,B cells,KEGG_Rap1 signaling pathway,1.7977504927992765,1190.780830735791,5,3,2,17,~ disease + procedure,,,1268,2562861.0,8,up
+112584,CD,resection,B cells,Reactome_Negative Epigenetic Regulation Of rRNA Expression R-HSA-5250941,1.771084754232711,1453.5842621396987,5,3,2,17,~ disease + procedure,,,6738,10328408.0,18,up
+110748,CD,resection,B cells,Reactome_Interferon Signaling R-HSA-913531,1.7258592048435932,2221.353536298704,5,3,2,17,~ disease + procedure,,,5646,18626935.0,5,up
+112584,CD,resection,B cells,KEGG_Yersinia infection,1.7103199930992485,1558.5260096366555,5,3,2,17,~ disease + procedure,,,6738,10328408.0,19,up
+112584,CD,resection,B cells,KEGG_Estrogen signaling pathway,1.7057499357807342,1926.1975359751204,5,3,2,17,~ disease + procedure,,,6738,10328408.0,20,up
+144119,CD,resection,B cells,Reactome_Cargo Recognition For Clathrin-Mediated Endocytosis R-HSA-8856825,1.7004303125784366,1573.970586127466,5,3,2,17,~ disease + procedure,,,1268,2562861.0,9,up
+144119,CD,resection,B cells,Reactome_Role Of Phospholipids In Phagocytosis R-HSA-2029485,1.696923224306707,1254.7746856321346,5,3,2,17,~ disease + procedure,,,1268,2562861.0,10,up
+144119,CD,resection,B cells,Reactome_Recycling Pathway Of L1 R-HSA-437239,1.6812426293909517,2575.642096769988,5,3,2,17,~ disease + procedure,,,1268,2562861.0,11,up
+110748,CD,resection,B cells,KEGG_Necroptosis,1.667161267982563,1820.2537161171613,5,3,2,17,~ disease + procedure,,,5646,18626935.0,6,up
+110748,CD,resection,B cells,Reactome_Mitochondrial Calcium Ion Transport R-HSA-8949215,1.6650160772086278,1702.9952608170415,5,3,2,17,~ disease + procedure,,,5646,18626935.0,7,up
+144119,CD,resection,B cells,Reactome_Processing Of Capped Intronless Pre-mRNA R-HSA-75067,1.6421657786772903,2095.644631245231,5,3,2,17,~ disease + procedure,,,1268,2562861.0,12,up
+144119,CD,resection,B cells,KEGG_Olfactory transduction,1.64182290104261,2588.92188683514,5,3,2,17,~ disease + procedure,,,1268,2562861.0,13,up
+110748,CD,resection,B cells,KEGG_Leishmaniasis,1.6290992723191546,2837.4295005881486,5,3,2,17,~ disease + procedure,,,5646,18626935.0,8,up
+110748,CD,resection,B cells,Hallmark_Interferon Gamma Response,1.6186189698790332,2041.409986566092,5,3,2,17,~ disease + procedure,,,5646,18626935.0,9,up
+144119,CD,resection,B cells,Reactome_Clathrin-mediated Endocytosis R-HSA-8856828,1.6153233999271794,1719.6629859392733,5,3,2,17,~ disease + procedure,,,1268,2562861.0,14,up
+110748,CD,resection,B cells,KEGG_Type I diabetes mellitus,1.583224098894712,3532.9827416782573,5,3,2,17,~ disease + procedure,,,5646,18626935.0,10,up
+110748,CD,resection,B cells,KEGG_NOD-like receptor signaling pathway,1.5780273252525305,1464.5838398926999,5,3,2,17,~ disease + procedure,,,5646,18626935.0,11,up
+110748,CD,resection,B cells,Reactome_Interleukin-2 Family Signaling R-HSA-451927,1.576212385231814,1174.846363796025,5,3,2,17,~ disease + procedure,,,5646,18626935.0,12,up
+144119,CD,resection,B cells,KEGG_Pentose phosphate pathway,1.5687551378220659,-194.33148967805118,5,3,2,17,~ disease + procedure,,,1268,2562861.0,15,up
+110748,CD,resection,B cells,KEGG_Inflammatory bowel disease,1.5545413709327631,2812.489420235236,5,3,2,17,~ disease + procedure,,,5646,18626935.0,13,up
+144119,CD,resection,B cells,Reactome_RNA Polymerase II Transcription Termination R-HSA-73856,1.5471717577622068,2558.416338042475,5,3,2,17,~ disease + procedure,,,1268,2562861.0,16,up
+144119,CD,resection,B cells,KEGG_Vasopressin-regulated water reabsorption,1.530279489699928,1919.3673686223647,5,3,2,17,~ disease + procedure,,,1268,2562861.0,17,up
+110748,CD,resection,B cells,KEGG_Purine metabolism,1.5298698318306165,517.639318084467,5,3,2,17,~ disease + procedure,,,5646,18626935.0,14,up
+144119,CD,resection,B cells,Reactome_RHO GTPases Activate Formins R-HSA-5663220,1.5263994073893223,1083.8030281117162,5,3,2,17,~ disease + procedure,,,1268,2562861.0,18,up
+110748,CD,resection,B cells,KEGG_Influenza A,1.5253833913590358,1862.8643154355086,5,3,2,17,~ disease + procedure,,,5646,18626935.0,15,up
+110748,CD,resection,B cells,KEGG_Graft-versus-host disease,1.5131022865761141,3593.8401564107317,5,3,2,17,~ disease + procedure,,,5646,18626935.0,16,up
+110748,CD,resection,B cells,Reactome_Growth Hormone Receptor Signaling R-HSA-982772,1.512091990069831,2443.7417848834148,5,3,2,17,~ disease + procedure,,,5646,18626935.0,17,up
+110748,CD,resection,B cells,Reactome_Regulation Of NF-kappa B Signaling R-HSA-9758274,1.5006201871909501,2107.6659406578683,5,3,2,17,~ disease + procedure,,,5646,18626935.0,18,up
+144119,CD,resection,B cells,Reactome_L1CAM Interactions R-HSA-373760,1.4921466060951991,1998.4135830410505,5,3,2,17,~ disease + procedure,,,1268,2562861.0,19,up
+144119,CD,resection,B cells,Reactome_mRNA 3-End Processing R-HSA-72187,1.4909256159029831,2393.285040834535,5,3,2,17,~ disease + procedure,,,1268,2562861.0,20,up
+110748,CD,resection,B cells,Hallmark_Allograft Rejection,1.4878004464464776,2262.2737840391665,5,3,2,17,~ disease + procedure,,,5646,18626935.0,19,up
+110748,CD,resection,B cells,KEGG_Antigen processing and presentation,1.481148227097232,3600.874480249482,5,3,2,17,~ disease + procedure,,,5646,18626935.0,20,up

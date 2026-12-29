@@ -1,0 +1,17 @@
+donor_id,procedure,n_overlap_with_population_top20,jaccard,overlapping_pathways
+100397,resection,0,0.0,
+100629,resection,0,0.0,
+103292,biopsy,0,0.0,
+105446,biopsy,0,0.0,
+105569,resection,0,0.0,
+110748,resection,0,0.0,
+112584,resection,0,0.0,
+115284,resection,0,0.0,
+117351,resection,1,0.02564102564102564,Hallmark_TNF-alpha Signaling via NF-kB
+127643,biopsy,0,0.0,
+143371,resection,0,0.0,
+144119,resection,0,0.0,
+161862,biopsy,3,0.08108108108108109,Reactome_Major Pathway Of rRNA Processing In Nucleolus And Cytosol R-HSA-6791226;Reactome_rRNA Processing In Nucleus And Cytosol R-HSA-8868773;Reactome_rRNA Processing R-HSA-72312
+178961,biopsy,0,0.0,
+182097,biopsy,0,0.0,
+197414,biopsy,0,0.0,

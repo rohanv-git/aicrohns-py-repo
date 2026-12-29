@@ -1,0 +1,80 @@
+tissue,cell_type,status,reason,min_donors_required_per_group,donors_CD_biopsy,donors_CD_resection,donors_normal_biopsy,donors_normal_resection,n_donors_CD,n_donors_normal,n_donors_CD_any,n_donors_normal_any,n_cells,n_donor_groups_lt_min_cells
+colon + ascending colon,CD63+CD81+ macrophage,dropped,"too few donors with >=10 cells: CD=4, normal=0 (need >=2 each)",2,2,2,0,0,4,0,5,1,658,2
+colon + ascending colon,CD69+ CD4 T cells,dropped,"too few donors with >=10 cells: CD=0, normal=1 (need >=2 each)",2,0,0,0,1,0,1,2,1,17,2
+colon + ascending colon,CXCR6-hi CD4 T cells,dropped,"too few donors with >=10 cells: CD=2, normal=0 (need >=2 each)",2,1,1,0,0,2,0,6,1,61,5
+colon + ascending colon,Collagen-hi tissue fibroblast,dropped,"too few donors with >=10 cells: CD=1, normal=0 (need >=2 each)",2,0,1,0,0,1,0,2,0,35,1
+colon + ascending colon,Colonocytes-CAECAM-hi,dropped,"too few donors with >=10 cells: CD=6, normal=1 (need >=2 each)",2,4,2,0,1,6,1,6,1,6928,0
+colon + ascending colon,Contractile pericytes,dropped,"too few donors with >=10 cells: CD=0, normal=0 (need >=2 each)",2,0,0,0,0,0,0,3,1,11,4
+colon + ascending colon,Cycling T cells,dropped,"too few donors with >=10 cells: CD=3, normal=0 (need >=2 each)",2,1,2,0,0,3,0,5,2,206,4
+colon + ascending colon,Cycling endothelium,dropped,"too few donors with >=10 cells: CD=0, normal=0 (need >=2 each)",2,0,0,0,0,0,0,3,0,5,3
+colon + ascending colon,Cycling myeloid,dropped,"too few donors with >=10 cells: CD=1, normal=0 (need >=2 each)",2,1,0,0,0,1,0,5,2,49,6
+colon + ascending colon,Dendritic cell - CCR7-hi,dropped,"too few donors with >=10 cells: CD=1, normal=0 (need >=2 each)",2,0,1,0,0,1,0,5,0,39,4
+colon + ascending colon,Dendritic cell - cDC1,dropped,"too few donors with >=10 cells: CD=3, normal=0 (need >=2 each)",2,2,1,0,0,3,0,5,2,68,4
+colon + ascending colon,Enteric glia,dropped,"too few donors with >=10 cells: CD=1, normal=0 (need >=2 each)",2,1,0,0,0,1,0,3,0,19,2
+colon + ascending colon,Enterocyte-ANPEP-hi,dropped,"too few donors with >=10 cells: CD=1, normal=1 (need >=2 each)",2,1,0,0,1,1,1,3,2,5449,3
+colon + ascending colon,Enterocyte-FABP-hi,dropped,"too few donors with >=10 cells: CD=1, normal=1 (need >=2 each)",2,1,0,0,1,1,1,6,1,1098,5
+colon + ascending colon,Follicular helper T cells,dropped,"too few donors with >=10 cells: CD=1, normal=1 (need >=2 each)",2,0,1,0,1,1,1,5,2,280,5
+colon + ascending colon,GZMB-hi B cell,dropped,"too few donors with >=10 cells: CD=1, normal=0 (need >=2 each)",2,1,0,0,0,1,0,3,1,28,3
+colon + ascending colon,ILCs,dropped,"too few donors with >=10 cells: CD=1, normal=0 (need >=2 each)",2,1,0,0,0,1,0,6,1,39,6
+colon + ascending colon,LP-associated NK-Tgd,dropped,"too few donors with >=10 cells: CD=6, normal=1 (need >=2 each)",2,4,2,0,1,6,1,6,2,442,1
+colon + ascending colon,Lymphatic endothelium,dropped,"too few donors with >=10 cells: CD=1, normal=2 (need >=2 each)",2,0,1,0,2,1,2,5,2,235,4
+colon + ascending colon,Lyve1 macrophage,dropped,"too few donors with >=10 cells: CD=1, normal=0 (need >=2 each)",2,0,1,0,0,1,0,1,1,30,1
+colon + ascending colon,M2-like macrophage,dropped,"too few donors with >=10 cells: CD=1, normal=1 (need >=2 each)",2,0,1,0,1,1,1,5,2,63,5
+colon + ascending colon,M2-like macrophage-A2M-hi,dropped,"too few donors with >=10 cells: CD=1, normal=0 (need >=2 each)",2,1,0,0,0,1,0,1,0,14,0
+colon + ascending colon,Mast cells,dropped,"too few donors with >=10 cells: CD=7, normal=0 (need >=2 each)",2,5,2,0,0,7,0,7,2,535,2
+colon + ascending colon,Mito-hi endothelium,dropped,"too few donors with >=10 cells: CD=3, normal=1 (need >=2 each)",2,1,2,0,1,3,1,4,2,291,2
+colon + ascending colon,Monocyte,dropped,"too few donors with >=10 cells: CD=2, normal=0 (need >=2 each)",2,0,2,0,0,2,0,3,0,117,1
+colon + ascending colon,Monocyte-FPR1-hi,dropped,"too few donors with >=10 cells: CD=0, normal=0 (need >=2 each)",2,0,0,0,0,0,0,2,0,7,2
+colon + ascending colon,Monocyte-HSP-hi,dropped,"too few donors with >=10 cells: CD=1, normal=0 (need >=2 each)",2,0,1,0,0,1,0,3,0,220,2
+colon + ascending colon,Monocyte-IL1B-hi,dropped,"too few donors with >=10 cells: CD=2, normal=1 (need >=2 each)",2,1,1,0,1,2,1,4,2,550,3
+colon + ascending colon,Myofibroblasts,dropped,"too few donors with >=10 cells: CD=3, normal=1 (need >=2 each)",2,2,1,0,1,3,1,5,2,148,3
+colon + ascending colon,NAMPThi-Neutrophils,dropped,"too few donors with >=10 cells: CD=1, normal=1 (need >=2 each)",2,0,1,0,1,1,1,5,2,207,5
+colon + ascending colon,Neutrophils,dropped,"too few donors with >=10 cells: CD=2, normal=0 (need >=2 each)",2,0,2,0,0,2,0,3,0,786,1
+colon + ascending colon,PLGC2-hi T cells,dropped,"too few donors with >=10 cells: CD=1, normal=1 (need >=2 each)",2,0,1,0,1,1,1,6,2,104,6
+colon + ascending colon,Paneth cells,dropped,"too few donors with >=10 cells: CD=2, normal=1 (need >=2 each)",2,2,0,0,1,2,1,4,1,592,2
+colon + ascending colon,Pericytes,dropped,"too few donors with >=10 cells: CD=2, normal=0 (need >=2 each)",2,1,1,0,0,2,0,5,1,250,4
+colon + ascending colon,Plasma cells-IgG,dropped,"too few donors with >=10 cells: CD=6, normal=0 (need >=2 each)",2,4,2,0,0,6,0,7,2,2808,3
+colon + ascending colon,Regulatory T cells,dropped,"too few donors with >=10 cells: CD=7, normal=1 (need >=2 each)",2,5,2,0,1,7,1,7,2,1176,1
+colon + ascending colon,Ribo-hi subset,dropped,"too few donors with >=10 cells: CD=0, normal=1 (need >=2 each)",2,0,0,0,1,0,1,0,1,1698,0
+colon + ascending colon,Telocyte,dropped,"too few donors with >=10 cells: CD=3, normal=1 (need >=2 each)",2,2,1,0,1,3,1,5,1,236,2
+colon + ascending colon,Tissue fibroblast,dropped,"too few donors with >=10 cells: CD=1, normal=2 (need >=2 each)",2,0,1,0,2,1,2,4,2,303,3
+colon + ascending colon,Tissue macrophage-KRT-hi,dropped,"too few donors with >=10 cells: CD=1, normal=0 (need >=2 each)",2,1,0,0,0,1,0,4,1,36,4
+colon + ascending colon,Trophocyte,dropped,"too few donors with >=10 cells: CD=3, normal=0 (need >=2 each)",2,2,1,0,0,3,0,5,2,546,4
+colon + ascending colon,Trophocyte-TGFBI hi,dropped,"too few donors with >=10 cells: CD=1, normal=0 (need >=2 each)",2,1,0,0,0,1,0,2,1,29,2
+small intestine,CD63+CD81+ macrophage,dropped,"too few donors with >=10 cells: CD=9, normal=1 (need >=3 each)",3,4,5,0,1,9,1,15,4,899,9
+small intestine,CD69+ CD4 T cells,dropped,"too few donors with >=10 cells: CD=5, normal=1 (need >=3 each)",3,0,5,0,1,5,1,13,7,1138,14
+small intestine,CXCR6-hi CD4 T cells,dropped,"too few donors with >=10 cells: CD=6, normal=0 (need >=3 each)",3,1,5,0,0,6,0,15,3,2201,12
+small intestine,Collagen-hi tissue fibroblast,dropped,"too few donors with >=10 cells: CD=2, normal=0 (need >=3 each)",3,0,2,0,0,2,0,7,1,74,6
+small intestine,Colonocytes-CAECAM-hi,dropped,"too few donors with >=10 cells: CD=9, normal=0 (need >=3 each)",3,3,6,0,0,9,0,15,0,7379,6
+small intestine,Contractile pericytes,dropped,"too few donors with >=10 cells: CD=7, normal=2 (need >=3 each)",3,2,5,0,2,7,2,10,3,244,4
+small intestine,Cycling B cells,dropped,"too few donors with >=10 cells: CD=8, normal=2 (need >=3 each)",3,2,6,1,1,8,2,14,5,4905,9
+small intestine,Cycling T cells,dropped,"too few donors with >=10 cells: CD=9, normal=0 (need >=3 each)",3,3,6,0,0,9,0,17,8,611,16
+small intestine,Cycling endothelium,dropped,"too few donors with >=10 cells: CD=0, normal=0 (need >=3 each)",3,0,0,0,0,0,0,4,2,9,6
+small intestine,Cycling myeloid,dropped,"too few donors with >=10 cells: CD=7, normal=1 (need >=3 each)",3,3,4,0,1,7,1,17,6,179,15
+small intestine,Dendritic cell - CCR7-hi,dropped,"too few donors with >=10 cells: CD=8, normal=1 (need >=3 each)",3,3,5,1,0,8,1,16,3,462,10
+small intestine,Dendritic cell - cDC1,dropped,"too few donors with >=10 cells: CD=14, normal=2 (need >=3 each)",3,6,8,2,0,14,2,18,7,436,9
+small intestine,Enteric glia,dropped,"too few donors with >=10 cells: CD=7, normal=1 (need >=3 each)",3,2,5,0,1,7,1,13,4,166,9
+small intestine,Enterocytes-COX-hi,dropped,"too few donors with >=10 cells: CD=1, normal=0 (need >=3 each)",3,1,0,0,0,1,0,3,0,95,2
+small intestine,Enterocytes-FTL-hi,dropped,"too few donors with >=10 cells: CD=0, normal=1 (need >=3 each)",3,0,0,1,0,0,1,0,1,43,0
+small intestine,Enterocytes-FTL-hi2,dropped,"too few donors with >=10 cells: CD=0, normal=0 (need >=3 each)",3,0,0,0,0,0,0,0,1,8,1
+small intestine,Enterocytes-MT-hi,dropped,"too few donors with >=10 cells: CD=0, normal=1 (need >=3 each)",3,0,0,0,1,0,1,1,1,890,1
+small intestine,GZMB-hi B cell,dropped,"too few donors with >=10 cells: CD=7, normal=0 (need >=3 each)",3,0,7,0,0,7,0,13,3,324,9
+small intestine,Goblet cells-DEF-hi,dropped,"too few donors with >=10 cells: CD=0, normal=0 (need >=3 each)",3,0,0,0,0,0,0,2,0,3,2
+small intestine,ILCs,dropped,"too few donors with >=10 cells: CD=12, normal=2 (need >=3 each)",3,4,8,1,1,12,2,17,6,606,9
+small intestine,Inflammatory fibroblasts,dropped,"too few donors with >=10 cells: CD=11, normal=2 (need >=3 each)",3,3,8,0,2,11,2,18,5,942,10
+small intestine,Lymphatic endothelium,dropped,"too few donors with >=10 cells: CD=12, normal=2 (need >=3 each)",3,3,9,0,2,12,2,15,6,589,7
+small intestine,Lyve1 macrophage,dropped,"too few donors with >=10 cells: CD=5, normal=2 (need >=3 each)",3,0,5,0,2,5,2,11,4,231,8
+small intestine,M2-like macrophage-A2M-hi,dropped,"too few donors with >=10 cells: CD=2, normal=0 (need >=3 each)",3,2,0,0,0,2,0,7,2,537,7
+small intestine,Mito-hi endothelium,dropped,"too few donors with >=10 cells: CD=4, normal=1 (need >=3 each)",3,0,4,0,1,4,1,13,6,685,14
+small intestine,Monocyte,dropped,"too few donors with >=10 cells: CD=7, normal=0 (need >=3 each)",3,1,6,0,0,7,0,11,1,2252,5
+small intestine,Monocyte-CCL3-4-hi,dropped,"too few donors with >=10 cells: CD=1, normal=0 (need >=3 each)",3,1,0,0,0,1,0,4,1,284,4
+small intestine,Monocyte-FPR1-hi,dropped,"too few donors with >=10 cells: CD=1, normal=0 (need >=3 each)",3,0,1,0,0,1,0,7,2,1233,8
+small intestine,Monocyte-HSP-hi,dropped,"too few donors with >=10 cells: CD=3, normal=0 (need >=3 each)",3,0,3,0,0,3,0,10,2,231,9
+small intestine,Monocyte-IL1B-hi,dropped,"too few donors with >=10 cells: CD=5, normal=1 (need >=3 each)",3,4,1,0,1,5,1,10,2,249,6
+small intestine,Myofibroblasts,dropped,"too few donors with >=10 cells: CD=9, normal=2 (need >=3 each)",3,4,5,0,2,9,2,14,6,512,9
+small intestine,Neutrophils,dropped,"too few donors with >=10 cells: CD=7, normal=0 (need >=3 each)",3,1,6,0,0,7,0,14,3,3130,10
+small intestine,Pericytes,dropped,"too few donors with >=10 cells: CD=5, normal=0 (need >=3 each)",3,1,4,0,0,5,0,14,5,235,14
+small intestine,Ribo-hi subset,dropped,"too few donors with >=10 cells: CD=1, normal=0 (need >=3 each)",3,1,0,0,0,1,0,1,0,4315,0
+small intestine,SIP syncytium fibroblast,dropped,"too few donors with >=10 cells: CD=2, normal=1 (need >=3 each)",3,0,2,0,1,2,1,7,1,72,5
+small intestine,Tissue macrophage-KRT-hi,dropped,"too few donors with >=10 cells: CD=5, normal=2 (need >=3 each)",3,1,4,2,0,5,2,16,9,213,18
+small intestine,Trophocyte-TGFBI hi,dropped,"too few donors with >=10 cells: CD=2, normal=0 (need >=3 each)",3,2,0,0,0,2,0,6,1,825,5

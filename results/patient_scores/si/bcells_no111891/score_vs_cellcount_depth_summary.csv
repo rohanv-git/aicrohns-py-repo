@@ -1,0 +1,2 @@
+cell_type,n_pathways,n_donors,median_abs_rho_n_cells,frac_abs_rho_n_cells_gt_0_5,median_abs_rho_library,frac_abs_rho_library_gt_0_5,median_abs_rho_n_cells_CD_only
+B cells,1203,21,0.187012987012987,0.02493765586034913,0.22987012987012984,0.08977556109725686,0.2088235294117647

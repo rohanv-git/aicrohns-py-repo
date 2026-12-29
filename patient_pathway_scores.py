@@ -92,8 +92,13 @@ def _sum_by(group_codes, n_groups, M):
     return np.asarray(out.todense()) if sp.issparse(out) else np.asarray(out)
 
 
+EXCLUDE_DONORS = ()   # set from --exclude-donors; "" when empty
+CACHE_SUFFIX = ""     # keeps excluded-donor runs in their own cache, main results untouched
+
+
 def build_inputs(cell_types):
-    todo = [ct for ct in cell_types if not (CKPT / "inputs" / f"{_safe(ct)}.pkl").exists()]
+    todo = [ct for ct in cell_types
+            if not (CKPT / "inputs" / f"{_safe(ct)}{CACHE_SUFFIX}.pkl").exists()]
     if not todo:
         return
     import anndata as ad
@@ -121,6 +126,10 @@ def build_inputs(cell_types):
     genes_all = np.asarray(adata.var_names).astype(str)
     del adata, full
     cobs[DONOR_COL] = cobs[DONOR_COL].astype(str)
+    if EXCLUDE_DONORS:
+        drop_cells = cobs[DONOR_COL].isin(EXCLUDE_DONORS).values
+        log.info("Excluding donors %s: %d cells dropped", ";".join(EXCLUDE_DONORS), int(drop_cells.sum()))
+        counts, cobs = counts[~drop_cells], cobs.loc[~drop_cells]
 
     for ct in todo:
         m = (cobs[CT_COL].astype(str) == ct).values
@@ -162,7 +171,7 @@ def build_inputs(cell_types):
             rec["halves"][seed] = dict(
                 A=S[0::2][:, gene_keep].astype(np.float64), B=S[1::2][:, gene_keep].astype(np.float64),
                 libA=S[0::2].sum(1), libB=S[1::2].sum(1), nA=hn[0::2], nB=hn[1::2])
-        p = _inside(CKPT / "inputs" / f"{_safe(ct)}.pkl")
+        p = _inside(CKPT / "inputs" / f"{_safe(ct)}{CACHE_SUFFIX}.pkl")
         with open(p, "wb") as f:
             pickle.dump(rec, f)
         log.info("%-28s donors=%d (CD %d, normal %d), genes=%d (%s)", ct, len(donors), n_cd, n_nm,
@@ -170,7 +179,7 @@ def build_inputs(cell_types):
 
 
 def load_input(ct):
-    with open(CKPT / "inputs" / f"{_safe(ct)}.pkl", "rb") as f:
+    with open(CKPT / "inputs" / f"{_safe(ct)}{CACHE_SUFFIX}.pkl", "rb") as f:
         return pickle.load(f)
 
 
@@ -194,7 +203,7 @@ def ssgsea_es(expr, genes, names, gene_sets):
 
 def score_inputs(rec, gene_sets):
     """ES for full pseudobulks and every split half, one ssGSEA run per cell type."""
-    p = CKPT / "es" / f"{_safe(rec['cell_type'])}.pkl"
+    p = CKPT / "es" / f"{_safe(rec['cell_type'])}{CACHE_SUFFIX}.pkl"
     if p.exists():
         with open(p, "rb") as f:
             return pickle.load(f)
@@ -394,7 +403,15 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawTextHelpFormatter)
     ap.add_argument("--cell-types", nargs="*")
     ap.add_argument("--tag", default=None, help="output subfolder (default: all, or 'test')")
+    ap.add_argument("--exclude-donors", nargs="*", default=[],
+                    help="donor_ids to leave out entirely (sensitivity runs; needs --tag)")
     args = ap.parse_args()
+    global EXCLUDE_DONORS, CACHE_SUFFIX
+    if args.exclude_donors:
+        if not args.tag:
+            raise SystemExit("--exclude-donors needs --tag so the main results are not overwritten")
+        EXCLUDE_DONORS = tuple(sorted(str(d) for d in args.exclude_donors))
+        CACHE_SUFFIX = "__no_" + "_".join(EXCLUDE_DONORS)
     logging.basicConfig(level=logging.INFO, stream=sys.stdout,
                         format="%(asctime)s %(name)s %(levelname)s %(message)s")
     logging.getLogger("gsea_utils").setLevel(logging.WARNING)

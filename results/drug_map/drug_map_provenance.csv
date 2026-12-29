@@ -1,0 +1,2 @@
+chembl_version,release_date,mechanism_rows_used,drug_gene_pairs,distinct_drugs,distinct_target_genes,pathways,pathways_with_no_drug,table_rows
+ChEMBL_37,2026-05-01,7557,12670,4380,1542,40,0,3211

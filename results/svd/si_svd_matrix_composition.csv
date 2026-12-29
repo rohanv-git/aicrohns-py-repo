@@ -1,0 +1,2 @@
+tissue,n_pathways,n_cell_types,n_cell_types_tested,n_entries,significant_up,significant_down,tested_not_significant_filled_0,not_tested_filled_0,pct_significant_up,pct_significant_down,pct_tested_not_significant_filled_0,pct_not_tested_filled_0,components_to_80pct,components_to_90pct,components_to_95pct,share_in_first_20,n_embedding_components_nonzero
+si,1151,31,31,35681,3295,2018,21499,8869,9.23460665340097,5.655671085451641,60.25335612791121,24.856366133236175,11,17,22,0.9352244522019434,20

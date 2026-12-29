@@ -19,6 +19,7 @@ import seaborn as sns
 from pathlib import Path
 import logging
 import pseudobulk_de as pbde
+import gsea_utils
 
 logging.basicConfig(level=logging.INFO, format='      %(levelname)s %(message)s')
 
@@ -45,7 +46,8 @@ os.makedirs(CHECKPOINT_DIR, exist_ok=True)
 
 # Parameters
 NES_THRESHOLD = 1.5
-FDR_THRESHOLD = 0.25
+FDR_THRESHOLD = 0.25   # main threshold (read downstream)
+FDR_STRICT = 0.05      # stricter threshold, saved alongside
 TISSUE = 'small intestine'
 
 # Pseudobulk DE (reviewer issue #2): CD vs normal within each annotation2v2 cell type
@@ -267,154 +269,73 @@ plt.savefig(f'figures/P2_GSEA/Step4_GeneRanking_{TISSUE.replace(" ", "")}.png', 
 plt.close()
 print("  ✓ Saved: Step4_GeneRanking.png")
 # ============================================================================
-# STEP 5: Hypergeometric tests (optional, not used currently)
+# STEP 5: Load gene sets (KEGG 2021, MSigDB Hallmark 2020, Reactome 2022)
 # ============================================================================
-print("[5/7] Running hypergeometric tests...")
-
-# Load MSigDB gene sets
-print("      Loading MSigDB gene sets...")
-gene_sets_dict = {}
-
-# KEGG 2021 Human
-try:
-    print("        - KEGG_2021_Human...")
-    kegg = gp.get_library(name='KEGG_2021_Human', organism='Human')
-    for pathway, genes in kegg.items():
-        gene_sets_dict[f"KEGG_{pathway}"] = genes
-    print(f"          ✓ Loaded {len(kegg)} KEGG pathways")
-except Exception as e:
-    print(f"          ⚠ Warning: {e}")
-
-# Hallmark gene sets
-try:
-    print("        - MSigDB_Hallmark_2020...")
-    hallmark = gp.get_library(name='MSigDB_Hallmark_2020', organism='Human')
-    for pathway, genes in hallmark.items():
-        gene_sets_dict[f"Hallmark_{pathway}"] = genes
-    print(f"          ✓ Loaded {len(hallmark)} Hallmark pathways")
-except Exception as e:
-    print(f"          ⚠ Warning: {e}")
-
-# Reactome (Canonical)
-try:
-    print("        - Reactome_2022...")
-    reactome = gp.get_library(name='Reactome_2022', organism='Human')
-    for pathway, genes in reactome.items():
-        gene_sets_dict[f"Reactome_{pathway}"] = genes
-    print(f"          ✓ Loaded {len(reactome)} Reactome pathways")
-except Exception as e:
-    print(f"          ⚠ Warning: {e}")
-
-print(f"      Total MSigDB gene sets: {len(gene_sets_dict)}")
-
-# Hypergeometric test (placeholder - not actively used)
-print(f"      ✓ 0 pathway-celltype associations tested")
+print("[5/7] Loading gene sets...")
+GSEA_RESULTS_DIR = 'results/gsea'
+os.makedirs(GSEA_RESULTS_DIR, exist_ok=True)
+GSEA_TAG = 'SI'
+gene_sets_dict, gene_set_libraries = gsea_utils.load_gene_sets()
+gene_set_libraries.to_csv(f'{GSEA_RESULTS_DIR}/{GSEA_TAG}_gene_set_libraries.csv', index=False)
+print(f"      Total gene sets: {len(gene_sets_dict)} (no library-side size filter; "
+      f"size filter applied per cell type in Step 6)")
 print()
 
 # ============================================================================
 # STEP 6: GSEA using gseapy.prerank
 # ============================================================================
-print("[6/7] Running GSEA (30-60 minutes with 2186 pathways)...")
+print(f"[6/7] Running GSEA ({gsea_utils.GSEA_PERMUTATIONS} permutations, seed {gsea_utils.GSEA_SEED}, "
+      f"gene-set size {gsea_utils.GSEA_MIN_SIZE}-{gsea_utils.GSEA_MAX_SIZE})...")
 checkpoint_path = f'{CHECKPOINT_DIR}/P2_gsea_results.pkl'
+GSEA_SETTINGS = dict(permutations=gsea_utils.GSEA_PERMUTATIONS, seed=gsea_utils.GSEA_SEED,
+                     min_size=gsea_utils.GSEA_MIN_SIZE, max_size=gsea_utils.GSEA_MAX_SIZE)
 
 if os.path.exists(checkpoint_path):
     with open(checkpoint_path, 'rb') as f:
         checkpoint_data = pickle.load(f)
-    # Refuse checkpoints built from the old marker-gene (Wilcoxon) ranking.
+    # Refuse checkpoints from the old marker-gene ranking or older GSEA settings.
     if not (isinstance(checkpoint_data, dict)
-            and checkpoint_data.get('ranking_method') == pbde.RANKING_METHOD):
+            and checkpoint_data.get('ranking_method') == pbde.RANKING_METHOD
+            and checkpoint_data.get('gsea_settings') == GSEA_SETTINGS):
         raise RuntimeError(
-            f"{checkpoint_path} was not built from pseudobulk CD-vs-normal DE "
-            f"(ranking_method != {pbde.RANKING_METHOD}). Move it aside and re-run."
+            f"{checkpoint_path} does not match the current DE ranking ({pbde.RANKING_METHOD}) "
+            f"and GSEA settings ({GSEA_SETTINGS}). Move it aside and re-run."
         )
     gsea_df = checkpoint_data['gsea_df']
     pathway_lookup = checkpoint_data.get('pathway_lookup', {})
+    size_filter_df = checkpoint_data['size_filter']
 else:
-    gsea_results_list = []
-    pathway_lookup = {}
-    
-    # Only cell types with an estimable CD-vs-normal model (see DE summary CSV)
-    cell_types = list(de['rankings'])
-    
-    for idx, celltype in enumerate(cell_types, 1):
-        print(f"      [{idx}/{len(cell_types)}] {celltype}...")
-        
-        try:
-            # Rank genes by signed Wald statistic (CD vs normal; positive = up in CD)
-            ranking = de['rankings'][celltype]
-            
-            # Run GSEA - FIXED: Pass gene_sets_dict instead of string
-            try:
-                gsea_res = gp.prerank(
-                    rnk=ranking,
-                    gene_sets=gene_sets_dict,  # ← FIXED: Use the dictionary variable
-                    processes=4,
-                    permutation_num=100,
-                    seed=42,
-                    outdir=None,
-                    verbose=False
-                )
-                
-                # Extract results
-                res_df = gsea_res.res2d
-                
-                for i in range(len(res_df)):
-                    nes = res_df.iloc[i]['NES']
-                    pval = res_df.iloc[i]['NOM p-val']
-                    fdr = res_df.iloc[i]['FDR q-val']
-                    leading_edge = res_df.iloc[i].get('Lead_genes', '')
-                    pathway_name = res_df.iloc[i].get('Term')
-                    
-                    # Extract pathway source (KEGG, Hallmark, Reactome)
-                    if '_' in str(pathway_name):
-                        pathway_source = pathway_name.split('_')[0]
-                    else:
-                        pathway_source = 'Unknown'
-                    
-                    gsea_results_list.append({
-                        'cell_type': celltype,
-                        'pathway': pathway_name,
-                        'pathway_name': pathway_name,
-                        'pathway_source': pathway_source,
-                        'nes': nes,
-                        'pval': pval,
-                        'fdr': fdr,
-                        'leading_edge': leading_edge
-                    })
-                    
-                    # Store in pathway lookup
-                    if pathway_name not in pathway_lookup:
-                        pathway_lookup[pathway_name] = {
-                            'name': pathway_name,
-                            'source': pathway_source,
-                            'genes': gene_sets_dict.get(pathway_name, [])
-                        }
-                        
-            except Exception as e:
-                print(f"        Warning: GSEA failed for {celltype}: {e}")
-                continue
-                
-        except Exception as e:
-            print(f"        Error processing {celltype}: {e}")
-            continue
-    
-    # Create pathway metadata lookup
-    print("      Creating pathway metadata lookup...")
-    gsea_df = pd.DataFrame(gsea_results_list)
+    # Only cell types with an estimable CD-vs-normal model (see DE summary CSV);
+    # genes ranked by signed Wald statistic (positive = up in CD).
+    gsea_df, pathway_lookup, size_filter_df, removed_sets_df = gsea_utils.run_gsea(
+        de['rankings'], gene_sets_dict, threads=4,
+        extra_cols={'exploratory': False},
+    )
     print(f"      ✓ {len(gsea_df)} total enrichments")
-    
-    # Save both dataframe and pathway lookup
+
     with open(checkpoint_path, 'wb') as f:
         pickle.dump({
             'gsea_df': gsea_df,
             'pathway_lookup': pathway_lookup,
+            'size_filter': size_filter_df,
             'ranking_method': pbde.RANKING_METHOD,
+            'gsea_settings': GSEA_SETTINGS,
+            'exploratory': False,
         }, f)
-    
-    # Also save pathway lookup separately for easy access
+    removed_sets_df.to_csv(f'{CHECKPOINT_DIR}/P2_gsea_removed_gene_sets.csv', index=False)
+
     with open(f'{CHECKPOINT_DIR}/P2_gsea_results_pathway_lookup.pkl', 'wb') as f:
         pickle.dump(pathway_lookup, f)
     print(f"      ✓ Saved pathway lookup: {CHECKPOINT_DIR}/P2_gsea_results_pathway_lookup.pkl")
+
+# Size-filter log: per cell type, gene sets removed because their overlap with the
+# ranked genes is < min_size or > max_size (full list: P2_gsea_removed_gene_sets.csv).
+size_filter_df.to_csv(f'{GSEA_RESULTS_DIR}/{GSEA_TAG}_gene_set_size_filter.csv', index=False)
+if len(size_filter_df):
+    print(f"      Size filter (median per cell type): "
+          f"{size_filter_df['n_removed_overlap_lt_min'].median():.0f} sets removed with overlap < "
+          f"{gsea_utils.GSEA_MIN_SIZE}, {size_filter_df['n_removed_overlap_gt_max'].median():.0f} with "
+          f"overlap > {gsea_utils.GSEA_MAX_SIZE}, {size_filter_df['n_tested_expected'].median():.0f} tested")
 
 print()
 # VISUALIZATION 3: GSEA Results Overview
@@ -515,26 +436,32 @@ if len(gsea_df) > 0:
 # ============================================================================
 # STEP 7: Filter GSEA results
 # ============================================================================
-print(f"[7/7] Filtering GSEA results (|NES| > {NES_THRESHOLD}, FDR < {FDR_THRESHOLD})...")
-checkpoint_path = f'{CHECKPOINT_DIR}/P2_gsea_results_filtered.pkl'
+print(f"[7/7] Filtering GSEA results (|NES| > {NES_THRESHOLD}; FDR < {FDR_THRESHOLD} and < {FDR_STRICT})...")
+gsea_by_fdr = {}
+for fdr_tag, fdr in [('fdr025', FDR_THRESHOLD), ('fdr005', FDR_STRICT)]:
+    sig_df = gsea_utils.significant(gsea_df, fdr=fdr, nes=NES_THRESHOLD)
+    gsea_by_fdr[fdr_tag] = sig_df
+    sig_df.to_csv(f'{GSEA_RESULTS_DIR}/{GSEA_TAG}_gsea_significant_{fdr_tag}.csv', index=False)
+    print(f"      FDR < {fdr}: {len(sig_df)} significant enrichments, "
+          f"{sig_df['pathway'].nunique() if len(sig_df) else 0} unique pathways")
 
-if os.path.exists(checkpoint_path):
-    with open(checkpoint_path, 'rb') as f:
-        gsea_filtered = pickle.load(f)
-else:
-    if len(gsea_df) > 0:
-        gsea_filtered = gsea_df[
-            (gsea_df['fdr'] < FDR_THRESHOLD) & 
-            (abs(gsea_df['nes']) > NES_THRESHOLD)
-        ].copy()
-    else:
-        print("      WARNING: No GSEA results to filter (all cell types failed)")
-        gsea_filtered = pd.DataFrame()
-    
-    with open(checkpoint_path, 'wb') as f:
-        pickle.dump(gsea_filtered, f)
+# FDR 0.25 is the main threshold read downstream (P3); FDR 0.05 saved alongside.
+gsea_filtered = gsea_by_fdr['fdr025']
+with open(f'{CHECKPOINT_DIR}/P2_gsea_results_filtered.pkl', 'wb') as f:
+    pickle.dump(gsea_filtered, f)
+with open(f'{CHECKPOINT_DIR}/P2_gsea_results_filtered_fdr005.pkl', 'wb') as f:
+    pickle.dump(gsea_by_fdr['fdr005'], f)
 
-print(f"      ✓ {len(gsea_filtered)} significant enrichments")
+# Top 30 heatmap: pathways ranked by # cell types significant (FDR < 0.25),
+# ties broken by mean |NES|; cells show signed NES.
+top_rank, top_nes, top_sig = gsea_utils.top_pathways(gsea_df, gsea_filtered, n=30)
+top_rank.to_csv(f'{GSEA_RESULTS_DIR}/{GSEA_TAG}_top30_pathways_fdr025.csv', index=False)
+gsea_utils.plot_top_heatmap(
+    top_nes, top_sig, top_rank,
+    FIG_DIR / f"Step7_Top30_Heatmap_{TISSUE.replace(' ', '')}.png",
+    title=f"P2 Top 30 Pathways - {TISSUE.title()}", fdr=FDR_THRESHOLD,
+)
+print(f"      ✓ {len(gsea_filtered)} significant enrichments (FDR < {FDR_THRESHOLD})")
 print()
 
 # ============================================================================

@@ -1,0 +1,37 @@
+donor_id,tissue_group,tissues,disease,procedures,status_codes,cells,cells_biopsy,cells_resection,cells_status_F,cells_status_H,cells_status_I,cells_status_N,cells_fraction_epi,cells_fraction_imu,n_biosamples,in_both_tissues
+102713,colon,colon,CD,biopsy,N,4827,4827,0,0,0,0,4827,0,4827,1,False
+105446,colon,colon,CD,biopsy,N,341,341,0,0,0,0,341,0,341,1,True
+110645,colon,colon,CD,resection,F;N,19337,0,19337,12966,0,0,6371,6915,12422,4,False
+117351,colon,colon,CD,biopsy,I;N,6755,6755,0,0,0,3830,2925,2598,4157,3,True
+161862,colon,colon,CD,biopsy,N,4449,4449,0,0,0,0,4449,0,4449,1,True
+178961,colon,ascending colon,CD,biopsy,N,7410,7410,0,0,0,0,7410,2099,5311,2,True
+181961,colon,colon,CD,resection,F;N,2483,0,2483,1596,0,0,887,0,2483,2,False
+110763,colon,colon,normal,resection,H,7040,0,7040,0,7040,0,0,2606,4434,2,True
+113916,colon,colon,normal,resection,H,9833,0,9833,0,9833,0,0,4534,5299,2,False
+100397,si,small intestine,CD,resection,F;N,10309,0,10309,3659,0,0,6650,1673,8636,4,False
+100629,si,small intestine,CD,resection,F;N,8396,0,8396,4416,0,0,3980,0,8396,2,False
+103292,si,small intestine,CD,biopsy,F,2089,2089,0,2089,0,0,0,0,2089,1,False
+105387,si,small intestine,CD,resection,F;N,13602,0,13602,6080,0,0,7522,7034,6568,4,False
+105446,si,small intestine,CD,biopsy,F,1097,1097,0,1097,0,0,0,0,1097,1,True
+105569,si,small intestine,CD,resection,F;N,10279,0,10279,6261,0,0,4018,2863,7416,6,False
+110201,si,small intestine,CD,resection,F;N,12056,0,12056,7478,0,0,4578,7660,4396,4,False
+110748,si,small intestine,CD,resection,F;N,33550,0,33550,22962,0,0,10588,13326,20224,6,False
+112584,si,small intestine,CD,resection,F;N,21236,0,21236,7636,0,0,13600,3785,17451,4,False
+115284,si,small intestine,CD,resection,F;N,7213,0,7213,126,0,0,7087,648,6565,3,False
+117351,si,small intestine,CD,resection,F;N,25675,0,25675,20886,0,0,4789,10088,15587,8,True
+127643,si,small intestine,CD,biopsy,F;N,9309,9309,0,2668,0,0,6641,3171,6138,4,False
+143371,si,small intestine,CD,resection,F;I;N,10505,0,10505,3099,0,3197,4209,721,9784,4,False
+144119,si,small intestine,CD,resection,F;N,23055,0,23055,8524,0,0,14531,12705,10350,4,False
+161862,si,small intestine,CD,biopsy,F,3744,3744,0,3744,0,0,0,103,3641,2,True
+178961,si,small intestine,CD,biopsy,F,7035,7035,0,7035,0,0,0,3899,3136,2,True
+182097,si,small intestine,CD,biopsy,F;N,8298,8298,0,5210,0,0,3088,0,8298,2,False
+197414,si,small intestine,CD,biopsy;resection,F;N,21986,14126,7860,2737,0,0,19249,9386,12600,6,False
+1107081,si,small intestine,normal,biopsy,H,2345,2345,0,0,2345,0,0,465,1880,2,False
+110763,si,small intestine,normal,resection,H,6186,0,6186,0,6186,0,0,2641,3545,2,True
+1108107,si,small intestine,normal,biopsy,H,3583,3583,0,0,3583,0,0,2679,904,2,False
+1108108,si,small intestine,normal,biopsy,H,8432,8432,0,0,8432,0,0,4138,4294,2,False
+1108121,si,small intestine,normal,biopsy,H,4798,4798,0,0,4798,0,0,0,4798,1,False
+1108152,si,small intestine,normal,biopsy,H,742,742,0,0,742,0,0,562,180,2,False
+1108156,si,small intestine,normal,biopsy,H,13823,13823,0,0,13823,0,0,4000,9823,2,False
+111891,si,small intestine,normal,resection,H,4948,0,4948,0,4948,0,0,2104,2844,2,False
+123696,si,small intestine,normal,resection,H,10251,0,10251,0,10251,0,0,4767,5484,2,False

@@ -1,0 +1,14 @@
+tissue_group,tissue,disease,procedure,status,donors,cells
+colon,ascending colon,CD,biopsy,N,1,7410
+colon,colon,CD,biopsy,I,1,3830
+colon,colon,CD,biopsy,N,4,12542
+colon,colon,CD,resection,F,2,14562
+colon,colon,CD,resection,N,2,7258
+colon,colon,normal,resection,H,2,16873
+si,small intestine,CD,biopsy,F,6,21843
+si,small intestine,CD,biopsy,N,3,23855
+si,small intestine,CD,resection,F,12,93864
+si,small intestine,CD,resection,I,1,3197
+si,small intestine,CD,resection,N,12,86675
+si,small intestine,normal,biopsy,H,6,33723
+si,small intestine,normal,resection,H,3,21385

@@ -1,0 +1,13 @@
+tissue_group,step,cells,donors,donors_CD,donors_normal,cell_types,note
+all,0 source object,347017,31,21,10,68,
+si,1 tissue filter,284542,27,18,9,68,small intestine
+si,2 Crohn's disease + normal,284542,27,18,9,68,
+si,3 one procedure per donor,276682,27,18,9,68,"donor 197414: kept biopsy, dropped 7860 resection cells"
+si,4 donor x cell type groups with >= 10 cells,275286,27,18,9,65,
+si,5 cell types modelled in DE (>= 3 donors per group),238999,27,18,9,31,"68 cell types considered, 31 kept"
+si,6 cell types with >= 1 significant pathway (SVD columns),238999,27,18,9,31,1151 pathways
+colon,1 tissue filter,62475,9,7,2,61,colon + ascending colon
+colon,2 Crohn's disease + normal,62475,9,7,2,61,
+colon,4 donor x cell type groups with >= 10 cells,61845,9,7,2,58,
+colon,5 cell types modelled in DE (>= 2 donors per group),35915,9,7,2,19,"61 cell types considered, 19 kept"
+colon,6 cell types with >= 1 significant pathway (SVD columns),35915,9,7,2,19,916 pathways

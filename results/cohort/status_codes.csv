@@ -1,0 +1,5 @@
+status_code,cells,meaning
+N,137740,not interpreted here (as stored in obs['status'])
+F,130269,not interpreted here (as stored in obs['status'])
+H,71981,not interpreted here (as stored in obs['status'])
+I,7027,not interpreted here (as stored in obs['status'])

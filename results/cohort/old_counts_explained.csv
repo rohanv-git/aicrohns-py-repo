@@ -1,0 +1,8 @@
+item,value,explanation
+si: cell types tested in v1 GSEA,68.0,103088 tests = 68 cell types x 1516 gene sets
+si: cell types with >= 1 significant enrichment in v1,65.0,"v1 SVD/P3 used only cell types with a significant enrichment; those without one dropped out, giving 65 (SI) / 60 (colon)"
+colon: cell types tested in v1 GSEA,61.0,92476 tests = 61 cell types x 1516 gene sets
+colon: cell types with >= 1 significant enrichment in v1,60.0,"v1 SVD/P3 used only cell types with a significant enrichment; those without one dropped out, giving 65 (SI) / 60 (colon)"
+Figure 3C: KEGG_Proteasome frequency,19.0,"counted over all top-20 rows of 18 patients; it is in 16 patients, and 3 of them (100397, 105387, 105569) have two different v1 pathway IDs (114, 156) that the v1 ID->name map labels with the same name (row-index IDs, reviewer issue #8)"
+v1 pathway IDs vs names,273.0,273 v1 IDs map to 726 distinct names in the filtered v1 GSEA table
+v1 colon definition,,"v1 colon used organ == 'colon' only; the revision includes ascending colon (one extra CD donor, 178961)"
